@@ -1,82 +1,253 @@
 {
-  "generated": "2026-12-01T22:16:25.357612+00:00",
-  "as_of": "2026-12-01",
+  "generated": "2026-12-02T22:16:27.706920+00:00",
+  "as_of": "2026-12-02",
   "holding_ranks": [],
   "market": {
-    "on": false,
-    "spy": 739.0499877929688,
-    "ma200": 731.5783074951172,
-    "vs200": 0.010213097109773805,
-    "ret_12m": 0.09311426021521418
+    "on": true,
+    "spy": 738.8599853515625,
+    "ma200": 731.8848159790039,
+    "vs200": 0.009530419569134363,
+    "ret_12m": 0.09784546996027155
   },
   "rebalance_day": true,
   "holdings": [],
-  "model": [],
-  "model_notes": [
-    "Market switch is OFF: the model holds cash."
+  "model": [
+    {
+      "ticker": "MPC",
+      "yf": "MPC",
+      "name": "Marathon Petroleum",
+      "sector": "Energy",
+      "industry": "Oil & Gas Refining & Marketing",
+      "theme": "Marathon Petroleum, Phillips 66, Valero Energy, APA Corporation",
+      "theme_rank_pct": 1.0,
+      "theme_rank": 1,
+      "industry_rank_pct": 0.988,
+      "momentum": 0.4551,
+      "score": 3.063,
+      "gbp": 1000.0,
+      "price": 378.74,
+      "owned": false
+    },
+    {
+      "ticker": "MRNA",
+      "yf": "MRNA",
+      "name": "Moderna",
+      "sector": "Health Care",
+      "industry": "Biotechnology",
+      "theme": "Moderna, Viatris, Merck & Co., Gilead Sciences",
+      "theme_rank_pct": 0.967,
+      "theme_rank": 2,
+      "industry_rank_pct": 1.0,
+      "momentum": 4.7613,
+      "score": 3.061,
+      "gbp": 1000.0,
+      "price": 252.67,
+      "owned": false
+    },
+    {
+      "ticker": "PSX",
+      "yf": "PSX",
+      "name": "Phillips 66",
+      "sector": "Energy",
+      "industry": "Oil & Gas Refining & Marketing",
+      "theme": "Marathon Petroleum, Phillips 66, Valero Energy, APA Corporation",
+      "theme_rank_pct": 1.0,
+      "theme_rank": 1,
+      "industry_rank_pct": 0.988,
+      "momentum": 0.4105,
+      "score": 3.007,
+      "gbp": 1000.0,
+      "price": 252.79,
+      "owned": false
+    },
+    {
+      "ticker": "VTRS",
+      "yf": "VTRS",
+      "name": "Viatris",
+      "sector": "Health Care",
+      "industry": "Pharmaceuticals",
+      "theme": "Moderna, Viatris, Merck & Co., Gilead Sciences",
+      "theme_rank_pct": 0.967,
+      "theme_rank": 2,
+      "industry_rank_pct": 0.915,
+      "momentum": 0.4508,
+      "score": 2.747,
+      "gbp": 1000.0,
+      "price": 19.76,
+      "owned": false
+    },
+    {
+      "ticker": "TGT",
+      "yf": "TGT",
+      "name": "Target Corporation",
+      "sector": "Consumer Staples",
+      "industry": "Consumer Staples Merchandise Retail",
+      "theme": "Target Corporation, Ball Corporation, eBay Inc., Hasbro",
+      "theme_rank_pct": 0.633,
+      "theme_rank": 12,
+      "industry_rank_pct": 0.963,
+      "momentum": 0.5054,
+      "score": 2.402,
+      "gbp": 1000.0,
+      "price": 176.26,
+      "owned": false
+    },
+    {
+      "ticker": "APA",
+      "yf": "APA",
+      "name": "APA Corporation",
+      "sector": "Energy",
+      "industry": "Oil & Gas Exploration & Production",
+      "theme": "Marathon Petroleum, Phillips 66, Valero Energy, APA Corporation",
+      "theme_rank_pct": 1.0,
+      "theme_rank": 1,
+      "industry_rank_pct": 0.512,
+      "momentum": 0.4339,
+      "score": 2.338,
+      "gbp": 1000.0,
+      "price": 48.02,
+      "owned": false
+    },
+    {
+      "ticker": "CSX",
+      "yf": "CSX",
+      "name": "CSX Corporation",
+      "sector": "Industrials",
+      "industry": "Rail Transportation",
+      "theme": "CSX Corporation, FedEx, Union Pacific Corporation, Expeditors International",
+      "theme_rank_pct": 0.933,
+      "theme_rank": 3,
+      "industry_rank_pct": 0.878,
+      "momentum": 0.2496,
+      "score": 2.098,
+      "gbp": 1000.0,
+      "price": 52.58,
+      "owned": false
+    },
+    {
+      "ticker": "NUE",
+      "yf": "NUE",
+      "name": "Nucor",
+      "sector": "Materials",
+      "industry": "Steel",
+      "theme": "Nucor, IDEX Corporation, Nordson Corporation, Steel Dynamics",
+      "theme_rank_pct": 0.867,
+      "theme_rank": 5,
+      "industry_rank_pct": 0.537,
+      "momentum": 0.2067,
+      "score": 2.03,
+      "gbp": 1000.0,
+      "price": 258.73,
+      "owned": false
+    },
+    {
+      "ticker": "CRL",
+      "yf": "CRL",
+      "name": "Charles River Laboratories",
+      "sector": "Health Care",
+      "industry": "Life Sciences Tools & Services",
+      "theme": "Charles River Laboratories, West Pharmaceutical Services, Quest Diagnostics, Illumina, Inc.",
+      "theme_rank_pct": 0.9,
+      "theme_rank": 4,
+      "industry_rank_pct": 0.976,
+      "momentum": 0.7724,
+      "score": 1.953,
+      "gbp": 1000.0,
+      "price": 362.55,
+      "owned": false
+    },
+    {
+      "ticker": "WST",
+      "yf": "WST",
+      "name": "West Pharmaceutical Services",
+      "sector": "Health Care",
+      "industry": "Health Care Supplies",
+      "theme": "Charles River Laboratories, West Pharmaceutical Services, Quest Diagnostics, Illumina, Inc.",
+      "theme_rank_pct": 0.9,
+      "theme_rank": 4,
+      "industry_rank_pct": 0.341,
+      "momentum": 0.1841,
+      "score": 1.926,
+      "gbp": 1000.0,
+      "price": 364.53,
+      "owned": false
+    }
   ],
+  "model_notes": [],
   "prev_model": [],
-  "changes": [],
+  "changes": [
+    "MARKET SWITCH \u2192 **ON**",
+    "Model: **BUY** MPC",
+    "Model: **BUY** MRNA",
+    "Model: **BUY** APA",
+    "Model: **BUY** CRL",
+    "Model: **BUY** CSX",
+    "Model: **BUY** NUE",
+    "Model: **BUY** VTRS",
+    "Model: **BUY** TGT",
+    "Model: **BUY** PSX",
+    "Model: **BUY** WST"
+  ],
   "top_industries": [
     [
       "Biotechnology",
-      0.7616011322967308
+      0.8258157427366932
     ],
     [
       "Oil & Gas Refining & Marketing",
-      0.452672964108912
+      0.44021021824295475
     ],
     [
       "Life Sciences Tools & Services",
-      0.26877273669348484
+      0.2954112740262516
     ],
     [
       "Consumer Staples Merchandise Retail",
-      0.24728217212313716
+      0.2586344507393704
     ],
     [
       "SECTOR:Financials",
-      0.21969459516945766
+      0.2286854143941281
     ],
     [
       "SECTOR:Information Technology",
-      0.20852354730420433
+      0.22665310574425876
     ],
     [
       "SECTOR:Energy",
-      0.19477461369837318
-    ],
-    [
-      "Trading Companies & Distributors",
-      0.18834571957458043
-    ],
-    [
-      "Technology Hardware, Storage & Peripherals",
-      0.18531130610447943
-    ],
-    [
-      "Electronic Equipment & Instruments",
-      0.17348571588232728
+      0.19434039590413688
     ],
     [
       "Pharmaceuticals",
-      0.17010877830882007
+      0.18573218152599594
     ],
     [
-      "Health Care Distributors",
-      0.1647770748757066
+      "Trading Companies & Distributors",
+      0.1831281198373289
+    ],
+    [
+      "Electronic Equipment & Instruments",
+      0.1815295571265524
     ],
     [
       "Rail Transportation",
-      0.16153292358217367
+      0.1814453516367757
+    ],
+    [
+      "Health Care Distributors",
+      0.17654853849910052
+    ],
+    [
+      "Managed Health Care",
+      0.17532624265114743
+    ],
+    [
+      "Systems Software",
+      0.17491819332681122
     ],
     [
       "Industrial Conglomerates",
-      0.15436436108527318
-    ],
-    [
-      "Property & Casualty Insurance",
-      0.14517520566443487
+      0.17205376177626894
     ]
   ],
   "universe": "S&P 500 only",
@@ -85,157 +256,157 @@
     "TECH",
     "VFITX"
   ],
-  "themes_total": 32,
+  "themes_total": 30,
   "themes": [
     {
-      "score": 1.451132656082304,
-      "n": 26,
-      "mom": 0.29744821291553425,
+      "score": 1.3513956702179497,
+      "n": 24,
+      "mom": 0.32613126956831884,
       "leaders": "Marathon Petroleum, Phillips 66, Valero Energy, APA Corporation",
-      "labels": "Oil & Gas Exploration & Production (9), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3)",
+      "labels": "Oil & Gas Exploration & Production (8), Oil & Gas Equipment & Services (3), Oil & Gas Storage & Transportation (3)",
       "pct": 1.0,
       "rank": 1,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 1.1740759680606376,
-      "n": 14,
-      "mom": 0.3105017259782681,
-      "leaders": "Viatris, Moderna, Merck & Co., Gilead Sciences",
-      "labels": "Biotechnology (8), Pharmaceuticals (6)",
-      "pct": 0.96875,
+      "score": 1.247815656006328,
+      "n": 15,
+      "mom": 0.33970832741230717,
+      "leaders": "Moderna, Viatris, Merck & Co., Gilead Sciences",
+      "labels": "Biotechnology (8), Pharmaceuticals (6), Personal Care Products (1)",
+      "pct": 0.9666666666666667,
       "rank": 2,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 1.0778545926194179,
-      "n": 12,
-      "mom": 0.35648281257276515,
-      "leaders": "Nucor, IDEX Corporation, Nordson Corporation, Steel Dynamics",
-      "labels": "Electrical Components & Equipment (3), Industrial Machinery & Supplies & Components (3), Steel (2)",
-      "pct": 0.9375,
-      "rank": 3,
-      "of": 32
-    },
-    {
-      "score": 0.9380194229478747,
-      "n": 12,
-      "mom": 0.258792724670589,
-      "leaders": "Charles River Laboratories, West Pharmaceutical Services, Quest Diagnostics, Illumina, Inc.",
-      "labels": "Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1)",
-      "pct": 0.90625,
-      "rank": 4,
-      "of": 32
-    },
-    {
-      "score": 0.8773783425510104,
+      "score": 0.9493785879810369,
       "n": 10,
-      "mom": 0.4362871042505002,
-      "leaders": "Okta, Inc., Palo Alto Networks, CrowdStrike, Fortinet",
-      "labels": "Systems Software (4), Application Software (3), Internet Services & Infrastructure (1)",
-      "pct": 0.875,
-      "rank": 5,
-      "of": 32
-    },
-    {
-      "score": 0.8721845505875646,
-      "n": 7,
-      "mom": 0.13563463569301826,
-      "leaders": "Centene Corporation, Humana, DaVita, UnitedHealth Group",
-      "labels": "Managed Health Care (4), Health Care Services (3)",
-      "pct": 0.84375,
-      "rank": 6,
-      "of": 32
-    },
-    {
-      "score": 0.8652449326403903,
-      "n": 10,
-      "mom": 0.36113065920014775,
-      "leaders": "CSX Corporation, FedEx, Expeditors International, Union Pacific Corporation",
+      "mom": 0.33151005788486065,
+      "leaders": "CSX Corporation, FedEx, Union Pacific Corporation, Expeditors International",
       "labels": "Air Freight & Logistics (4), Rail Transportation (3), Cargo Ground Transportation (3)",
-      "pct": 0.8125,
-      "rank": 7,
-      "of": 32
+      "pct": 0.9333333333333333,
+      "rank": 3,
+      "of": 30
     },
     {
-      "score": 0.8129719844868186,
-      "n": 10,
-      "mom": 0.1707823707064826,
-      "leaders": "Church & Dwight, Visa Inc., Monster Beverage, Air Products",
-      "labels": "Household Products (2), Transaction & Payment Processing Services (2), Publishing (2)",
-      "pct": 0.78125,
-      "rank": 8,
-      "of": 32
-    },
-    {
-      "score": 0.778921586724615,
+      "score": 0.8814503704093326,
       "n": 13,
-      "mom": 0.10625003460142324,
+      "mom": 0.23451158394720673,
+      "leaders": "Charles River Laboratories, West Pharmaceutical Services, Quest Diagnostics, Illumina, Inc.",
+      "labels": "Life Sciences Tools & Services (9), Health Care Services (2), Health Care Equipment (1)",
+      "pct": 0.9,
+      "rank": 4,
+      "of": 30
+    },
+    {
+      "score": 0.8731329288942817,
+      "n": 17,
+      "mom": 0.290785313913583,
+      "leaders": "Nucor, IDEX Corporation, Nordson Corporation, Steel Dynamics",
+      "labels": "Industrial Machinery & Supplies & Components (6), Electrical Components & Equipment (3), Steel (2)",
+      "pct": 0.8666666666666667,
+      "rank": 5,
+      "of": 30
+    },
+    {
+      "score": 0.8405323501241289,
+      "n": 6,
+      "mom": 0.164700874235858,
+      "leaders": "Centene Corporation, Humana, UnitedHealth Group, Elevance Health",
+      "labels": "Managed Health Care (4), Health Care Services (2)",
+      "pct": 0.8333333333333334,
+      "rank": 6,
+      "of": 30
+    },
+    {
+      "score": 0.8401397963973755,
+      "n": 13,
+      "mom": 0.11317543803135699,
       "leaders": "Fifth Third Bancorp, U.S. Bancorp, PNC Financial Services, M&T Bank",
       "labels": "Regional Banks (6), Diversified Banks (4), Consumer Finance (3)",
-      "pct": 0.75,
+      "pct": 0.8,
+      "rank": 7,
+      "of": 30
+    },
+    {
+      "score": 0.778806142558645,
+      "n": 21,
+      "mom": 0.16642340567888803,
+      "leaders": "Travelers Companies (The), Everest Group, Assurant, Principal Financial Group",
+      "labels": "Property & Casualty Insurance (8), Life & Health Insurance (5), Multi-line Insurance (3)",
+      "pct": 0.7666666666666667,
+      "rank": 8,
+      "of": 30
+    },
+    {
+      "score": 0.6754289704567445,
+      "n": 15,
+      "mom": 0.2166285750372441,
+      "leaders": "Coca-Cola Company (The), Church & Dwight, Philip Morris International, Colgate-Palmolive",
+      "labels": "Automotive Retail (2), Food Retail (2), Household Products (2)",
+      "pct": 0.7333333333333333,
       "rank": 9,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.6655465476360867,
-      "n": 14,
-      "mom": 0.2795264489438444,
-      "leaders": "Target Corporation, Hasbro, Keurig Dr Pepper, Darden Restaurants",
-      "labels": "Consumer Staples Merchandise Retail (3), Restaurants (2), Packaged Foods & Meats (2)",
-      "pct": 0.71875,
+      "score": 0.6576485077629244,
+      "n": 12,
+      "mom": 0.2905392136908693,
+      "leaders": "Okta, Inc., Palo Alto Networks, CrowdStrike, Fortinet",
+      "labels": "Application Software (5), Systems Software (4), Internet Services & Infrastructure (1)",
+      "pct": 0.7,
       "rank": 10,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.6406333940597534,
-      "n": 49,
-      "mom": 0.3768643869482471,
+      "score": 0.6265067772629169,
+      "n": 13,
+      "mom": 0.15573941581350415,
+      "leaders": "Fastenal, Deere & Company, Fortive, Illinois Tool Works",
+      "labels": "Industrial Machinery & Supplies & Components (5), Agricultural & Farm Machinery (1), Trading Companies & Distributors (1)",
+      "pct": 0.6666666666666666,
+      "rank": 11,
+      "of": 30
+    },
+    {
+      "score": 0.6079497578609365,
+      "n": 21,
+      "mom": 0.24274273423570425,
+      "leaders": "Target Corporation, Ball Corporation, eBay Inc., Hasbro",
+      "labels": "Consumer Staples Merchandise Retail (3), Packaged Foods & Meats (3), Distillers & Vintners (2)",
+      "pct": 0.6333333333333333,
+      "rank": 12,
+      "of": 30
+    },
+    {
+      "score": 0.5693000486358448,
+      "n": 52,
+      "mom": 0.34416666690736475,
       "leaders": "Micron Technology, Dell Technologies, Hewlett Packard Enterprise, Texas Instruments",
       "labels": "Semiconductors (13), Technology Hardware, Storage & Peripherals (7), Semiconductor Materials & Equipment (5)",
-      "pct": 0.6875,
-      "rank": 11,
-      "of": 32
-    },
-    {
-      "score": 0.5553573229426154,
-      "n": 22,
-      "mom": 0.14999016951887512,
-      "leaders": "Travelers Companies (The), Everest Group, Principal Financial Group, MetLife",
-      "labels": "Property & Casualty Insurance (8), Life & Health Insurance (5), Multi-line Insurance (3)",
-      "pct": 0.65625,
-      "rank": 12,
-      "of": 32
-    },
-    {
-      "score": 0.4763871943569127,
-      "n": 17,
-      "mom": 0.16208684159539333,
-      "leaders": "eBay Inc., Coca-Cola Company (The), Philip Morris International, Ross Stores",
-      "labels": "Automotive Retail (2), Consumer Staples Merchandise Retail (2), Health Care Facilities (2)",
-      "pct": 0.625,
+      "pct": 0.6,
       "rank": 13,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.42384476541381355,
-      "n": 16,
-      "mom": 0.12990787798798964,
-      "leaders": "State Street Corporation, Franklin Resources, BNY Mellon, Northern Trust",
-      "labels": "Asset Management & Custody Banks (7), Investment Banking & Brokerage (6), Diversified Banks (3)",
-      "pct": 0.59375,
-      "rank": 14,
-      "of": 32
-    },
-    {
-      "score": 0.4168326806587157,
-      "n": 22,
-      "mom": 0.1184535762567337,
-      "leaders": "Altria, Kimco Realty, Simon Property Group, Public Storage",
+      "score": 0.5261625824168148,
+      "n": 23,
+      "mom": 0.12532925250018945,
+      "leaders": "Kimco Realty, Altria, Simon Property Group, Public Storage",
       "labels": "Multi-Family Residential REITs (5), Retail REITs (5), Health Care REITs (3)",
-      "pct": 0.5625,
+      "pct": 0.5666666666666667,
+      "rank": 14,
+      "of": 30
+    },
+    {
+      "score": 0.4763353462012033,
+      "n": 9,
+      "mom": 0.20502896694413963,
+      "leaders": "Cboe Global Markets, Nasdaq, Inc., Apple Inc., CME Group",
+      "labels": "Financial Exchanges & Data (7), Technology Hardware, Storage & Peripherals (1), Systems Software (1)",
+      "pct": 0.5333333333333333,
       "rank": 15,
-      "of": 32
+      "of": 30
     }
   ],
   "universe_detail": {
@@ -245,37 +416,37 @@
   },
   "price_warning": "",
   "backtest": {
-    "to": "2026-10-30",
+    "to": "2026-12-01",
     "from": "1997-04-08",
     "themes": {
       "passes": false,
       "full": {
         "plan": {
           "start_gbp": 10001,
-          "end_gbp": 103,
-          "gbp_from_10k": 103,
-          "cagr": -0.1436,
-          "max_drawdown": -0.9954,
-          "calmar": -0.144
+          "end_gbp": 138,
+          "gbp_from_10k": 138,
+          "cagr": -0.1348,
+          "max_drawdown": -0.9938,
+          "calmar": -0.136
         },
         "spy": {
           "start_gbp": 48,
-          "end_gbp": 756,
-          "gbp_from_10k": 156530,
-          "cagr": 0.0977,
+          "end_gbp": 739,
+          "gbp_from_10k": 153077,
+          "cagr": 0.0966,
           "max_drawdown": -0.5519,
-          "calmar": 0.177
+          "calmar": 0.175
         }
       },
       "halves": {
         "1998-2012": {
           "plan": {
             "start_gbp": 10001,
-            "end_gbp": 6941,
-            "gbp_from_10k": 6941,
-            "cagr": -0.023,
-            "max_drawdown": -0.6743,
-            "calmar": -0.034
+            "end_gbp": 6907,
+            "gbp_from_10k": 6907,
+            "cagr": -0.0233,
+            "max_drawdown": -0.6758,
+            "calmar": -0.035
           },
           "spy": {
             "start_gbp": 48,
@@ -288,20 +459,20 @@
         },
         "2013-now": {
           "plan": {
-            "start_gbp": 7111,
-            "end_gbp": 103,
-            "gbp_from_10k": 145,
-            "cagr": -0.2637,
-            "max_drawdown": -0.9884,
-            "calmar": -0.267
+            "start_gbp": 7076,
+            "end_gbp": 138,
+            "gbp_from_10k": 195,
+            "cagr": -0.2466,
+            "max_drawdown": -0.9848,
+            "calmar": -0.25
           },
           "spy": {
             "start_gbp": 116,
-            "end_gbp": 756,
-            "gbp_from_10k": 65314,
-            "cagr": 0.1454,
+            "end_gbp": 739,
+            "gbp_from_10k": 63873,
+            "cagr": 0.1426,
             "max_drawdown": -0.3372,
-            "calmar": 0.431
+            "calmar": 0.423
           }
         }
       },
@@ -375,7 +546,7 @@
         {
           "year": 2008,
           "plan": 0.0201,
-          "spy": -0.368,
+          "spy": -0.3679,
           "beat": true
         },
         {
@@ -392,79 +563,79 @@
         },
         {
           "year": 2011,
-          "plan": -0.1243,
+          "plan": -0.1351,
           "spy": 0.0189,
           "beat": false
         },
         {
           "year": 2012,
-          "plan": -0.1065,
+          "plan": -0.0998,
           "spy": 0.1599,
           "beat": false
         },
         {
           "year": 2013,
-          "plan": 0.0886,
+          "plan": 0.1099,
           "spy": 0.3231,
           "beat": false
         },
         {
           "year": 2014,
-          "plan": -0.0545,
+          "plan": -0.0492,
           "spy": 0.1346,
           "beat": false
         },
         {
           "year": 2015,
-          "plan": -0.1411,
+          "plan": -0.1395,
           "spy": 0.0123,
           "beat": false
         },
         {
           "year": 2016,
-          "plan": -0.2198,
+          "plan": -0.2175,
           "spy": 0.12,
           "beat": false
         },
         {
           "year": 2017,
-          "plan": -0.157,
+          "plan": -0.153,
           "spy": 0.2171,
           "beat": false
         },
         {
           "year": 2018,
-          "plan": -0.3293,
+          "plan": -0.3252,
           "spy": -0.0457,
           "beat": false
         },
         {
           "year": 2019,
-          "plan": -0.159,
+          "plan": -0.1523,
           "spy": 0.3122,
           "beat": false
         },
         {
           "year": 2020,
-          "plan": -0.3432,
+          "plan": -0.3305,
           "spy": 0.1833,
           "beat": false
         },
         {
           "year": 2021,
-          "plan": -0.4635,
+          "plan": -0.4372,
           "spy": 0.2873,
           "beat": false
         },
         {
           "year": 2022,
-          "plan": -0.6987,
+          "plan": -0.6436,
           "spy": -0.1818,
           "beat": false
         },
         {
           "year": 2023,
-          "plan": -0.5961,
+          "plan": -0.5925,
           "spy": 0.2618,
           "beat": false
         },
@@ -482,320 +653,320 @@
         },
         {
           "year": 2026,
-          "plan": 0.0166,
-          "spy": 0.1169,
+          "plan": 0.0182,
+          "spy": 0.0922,
           "beat": false
         }
       ],
       "prediction": {
-        "months": 345,
+        "months": 346,
         "ic_12m_mean": 0.0094,
-        "ic_1m_mean": 0.0082,
-        "ic_1m_t": 0.75,
-        "top10_12m": 0.1173,
-        "bottom10_12m": 0.1199,
-        "all_12m": 0.1271,
+        "ic_1m_mean": 0.0083,
+        "ic_1m_t": 0.76,
+        "top10_12m": 0.1169,
+        "bottom10_12m": 0.1195,
+        "all_12m": 0.127,
         "picks_beat_spy_pct": 0.48
       },
       "prediction_by_year": [
         {
           "year": 1997,
-          "top": 0.08837258968944271,
-          "bottom": 0.1816097091239536,
+          "top": 0.0883726053681711,
+          "bottom": 0.1816096876104301,
           "ic": 0.025943961280798566
         },
         {
           "year": 1998,
-          "top": 0.21444401052265336,
-          "bottom": 0.1960043163428705,
-          "ic": 0.09413972229864863
+          "top": 0.21444404080868773,
+          "bottom": 0.196004281991309,
+          "ic": 0.09413030189449138
         },
         {
           "year": 1999,
-          "top": 0.35379878210583193,
-          "bottom": 0.005571641310040623,
+          "top": 0.35379878904357387,
+          "bottom": 0.005571666019231897,
           "ic": 0.09262826672210389
         },
         {
           "year": 2000,
-          "top": -0.28319226701799477,
-          "bottom": 0.30670980301585055,
-          "ic": -0.4605808542200876
+          "top": -0.2831922669772797,
+          "bottom": 0.3067097956455402,
+          "ic": -0.46059384761803673
         },
         {
           "year": 2001,
-          "top": 0.05285492654670143,
-          "bottom": -0.11619713470379399,
+          "top": 0.052854899684284425,
+          "bottom": -0.11619714572674589,
           "ic": 0.19181630265311655
         },
         {
           "year": 2002,
-          "top": 0.020290163397543515,
-          "bottom": 0.10761609278220974,
-          "ic": 0.02103129961489517
+          "top": 0.020290164912808602,
+          "bottom": 0.1076160968295179,
+          "ic": 0.021034387651519784
         },
         {
           "year": 2003,
-          "top": 0.2972455174059916,
-          "bottom": 0.3965532136770314,
+          "top": 0.29724550903524316,
+          "bottom": 0.3965532169909088,
           "ic": -0.12090875041090748
         },
         {
           "year": 2004,
-          "top": 0.23862540212286806,
-          "bottom": 0.08001220342523398,
-          "ic": 0.10688269629234586
+          "top": 0.2386254313244173,
+          "bottom": 0.0800121961372008,
+          "ic": 0.10688713647060376
         },
         {
           "year": 2005,
-          "top": 0.19107241436995584,
-          "bottom": 0.10169174021793931,
-          "ic": 0.0734764433173898
+          "top": 0.19107245465040215,
+          "bottom": 0.10169175415063798,
+          "ic": 0.07347545753240922
         },
         {
           "year": 2006,
-          "top": 0.10665428104838094,
-          "bottom": 0.15447647458266497,
-          "ic": -0.032794164440263826
+          "top": 0.10665426904139737,
+          "bottom": 0.15447647352493235,
+          "ic": -0.03279232241381255
         },
         {
           "year": 2007,
-          "top": -0.151249552478202,
-          "bottom": -0.2429063076872939,
-          "ic": 0.10042185984537101
+          "top": -0.15124954785907554,
+          "bottom": -0.24290628847096632,
+          "ic": 0.1004210590550138
         },
         {
           "year": 2008,
-          "top": -0.2652516449451628,
-          "bottom": -0.21115758661740022,
-          "ic": 0.005002845811481092
+          "top": -0.26525164621970093,
+          "bottom": -0.21115758257246361,
+          "ic": 0.0050018350775833205
         },
         {
           "year": 2009,
-          "top": 0.25920210277311007,
-          "bottom": 0.4516321004516906,
-          "ic": -0.11048897356053743
+          "top": 0.2592020955458683,
+          "bottom": 0.4516320767477158,
+          "ic": -0.11049393419147531
         },
         {
           "year": 2010,
-          "top": 0.20865149063694666,
-          "bottom": 0.13499100217573376,
-          "ic": 0.13068561719391603
+          "top": 0.20865148923416044,
+          "bottom": 0.1349910100340922,
+          "ic": 0.1306864201907
         },
         {
           "year": 2011,
-          "top": 0.10266817116658118,
-          "bottom": 0.019655148533465564,
-          "ic": 0.125988774861805
+          "top": 0.10266818073508759,
+          "bottom": 0.019655148220211107,
+          "ic": 0.12599294637689587
         },
         {
           "year": 2012,
-          "top": 0.1877193844545062,
-          "bottom": 0.34716382581557553,
-          "ic": -0.09465715093069517
+          "top": 0.18771938999165683,
+          "bottom": 0.34716383983691346,
+          "ic": -0.09465406462524968
         },
         {
           "year": 2013,
-          "top": 0.22356293369338195,
-          "bottom": 0.2071611768963634,
-          "ic": -0.011519911728813585
+          "top": 0.2235629285957287,
+          "bottom": 0.20716116891119382,
+          "ic": -0.011524604676834747
         },
         {
           "year": 2014,
-          "top": 0.09761674742066646,
-          "bottom": 0.0498772949339538,
-          "ic": 0.028499308342539737
+          "top": 0.09761676899296522,
+          "bottom": 0.04987728026909769,
+          "ic": 0.02850395434745377
         },
         {
           "year": 2015,
-          "top": 0.05449150903104425,
-          "bottom": -0.05654724065045258,
+          "top": 0.0544914981911282,
+          "bottom": -0.056547244989657575,
           "ic": 0.11471013212720309
         },
         {
           "year": 2016,
-          "top": 0.18661657329939108,
-          "bottom": 0.22764684512637934,
-          "ic": -0.1292941432554648
+          "top": 0.18661658011601454,
+          "bottom": 0.22764683254229576,
+          "ic": -0.12929205908339383
         },
         {
           "year": 2017,
-          "top": 0.197820446204116,
-          "bottom": 0.12841674911494688,
+          "top": 0.19782045331090967,
+          "bottom": 0.12841675823808762,
           "ic": 0.11213543244837083
         },
         {
           "year": 2018,
-          "top": 0.018877582525890002,
-          "bottom": 0.019001113329530285,
-          "ic": -0.001973045188978062
+          "top": 0.018877596725959345,
+          "bottom": 0.0190011309260593,
+          "ic": -0.001970400226165295
         },
         {
           "year": 2019,
-          "top": 0.09641387942738959,
-          "bottom": -0.10478971610222702,
-          "ic": 0.2188369355603399
+          "top": 0.09641388045839512,
+          "bottom": -0.10478969428092993,
+          "ic": 0.21884029401006763
         },
         {
           "year": 2020,
-          "top": 0.28853031223060427,
-          "bottom": 0.6685644490703274,
-          "ic": -0.27308137107759894
+          "top": 0.28853030854367706,
+          "bottom": 0.668564432529296,
+          "ic": -0.2730846668671234
         },
         {
           "year": 2021,
-          "top": -0.021665997254041638,
-          "bottom": 0.09294812476338903,
-          "ic": -0.13390578949780946
+          "top": -0.021665991034245186,
+          "bottom": 0.0929481291608907,
+          "ic": -0.1339060272567204
         },
         {
           "year": 2022,
-          "top": -0.007695617955341953,
-          "bottom": 0.019027360765735683,
+          "top": -0.00769562355833239,
+          "bottom": 0.01902736798086371,
           "ic": -0.04484477506113493
         },
         {
           "year": 2023,
-          "top": 0.26737599002715323,
-          "bottom": 0.10836629466604082,
-          "ic": 0.08214205708033083
+          "top": 0.2673759925576205,
+          "bottom": 0.10836630582207685,
+          "ic": 0.08214434730459663
         },
         {
           "year": 2024,
-          "top": 0.19165042931281076,
-          "bottom": -0.008268955638973506,
-          "ic": 0.18906734395389233
+          "top": 0.1924325732145535,
+          "bottom": -0.01874974970268088,
+          "ic": 0.19136428469162833
         },
         {
           "year": 2025,
-          "top": 0.16874105781876425,
-          "bottom": 0.24201677376886668,
-          "ic": -0.025957247056382957
+          "top": 0.16425136963848153,
+          "bottom": 0.2445254312180479,
+          "ic": -0.024335996650734635
         },
         {
           "year": 2026,
-          "top": 0.22316321355398,
-          "bottom": 0.017526119105984134,
-          "ic": 0.057569911327740135
+          "top": 0.12359057966051966,
+          "bottom": 0.03769828716696316,
+          "ic": 0.020348846096732195
         }
       ],
-      "costs_gbp": 33379
+      "costs_gbp": 33272
     }
   },
   "strategy": {
     "score": "trend_200",
     "pot": 10000.0,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "last_check": "2026-11-27",
     "is_check_day": false,
     "market_on": false,
-    "spy_vs_200d": 0.010213097109773805,
+    "spy_vs_200d": 0.009530419569134363,
     "holdings": [],
     "tracker_value": 0.0,
     "bond_value": 10000.0,
     "total_value": 10000.0,
-    "replay_total": 7468.257740938192,
+    "replay_total": 7413.801192579197,
     "this_week": [
       [
         "2026-11-27",
         "SELL (market switch off)",
         "MRNA",
-        1604.1224627706845
+        1615.9052136428093
       ],
       [
         "2026-11-27",
         "SELL (market switch off)",
         "OKTA",
-        1482.273427618654
+        1493.1611615213603
       ],
       [
         "2026-11-27",
         "SELL (market switch off)",
         "CRWD",
-        1202.4223468848704
+        1211.2544923633077
       ],
       [
         "2026-11-27",
         "SELL (market switch off)",
         "ILMN",
-        1063.1663067111215
+        1070.9755756530806
       ],
       [
         "2026-11-27",
         "SELL (market switch off)",
         "AMD",
-        938.639270786519
+        945.5338520564351
       ],
       [
         "2026-11-27",
         "SELL (market switch off)",
         "HPE",
-        948.0122734905214
+        954.9757022196235
       ],
       [
         "2026-11-27",
         "SELL (market switch off)",
         "CRL",
-        1022.99629512254
+        1030.5105035251304
       ],
       [
         "2026-11-27",
         "SELL (market switch off)",
         "PTC",
-        961.4022773533818
+        968.4640595956068
       ],
       [
         "2026-11-27",
         "MOVE ALL TO BONDS",
         "",
-        10041.163896759068
+        10114.919196249939
       ]
     ],
     "this_week_detail": [
       {
         "action": "SELL (market switch off)",
         "ticker": "MRNA",
-        "value": 1604.1224627706845
+        "value": 1615.9052136428093
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "OKTA",
-        "value": 1482.273427618654
+        "value": 1493.1611615213603
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "CRWD",
-        "value": 1202.4223468848704
+        "value": 1211.2544923633077
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "ILMN",
-        "value": 1063.1663067111215
+        "value": 1070.9755756530806
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "AMD",
-        "value": 938.639270786519
+        "value": 945.5338520564351
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "HPE",
-        "value": 948.0122734905214
+        "value": 954.9757022196235
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "CRL",
-        "value": 1022.99629512254
+        "value": 1030.5105035251304
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "PTC",
-        "value": 961.4022773533818
+        "value": 968.4640595956068
       },
       {
         "action": "MOVE ALL TO BONDS",
         "ticker": "",
-        "value": 10041.163896759068
+        "value": 10114.919196249939
       }
     ],
     "setup": {
@@ -812,11 +983,11 @@
       "invested": 10000.0,
       "charges": 0.0,
       "deposit": 10000.0,
-      "usd_per_gbp": 1.301456332206726
+      "usd_per_gbp": 1.3013207912445068
     },
-    "usd_per_gbp": 1.301456332206726,
+    "usd_per_gbp": 1.3013207912445068,
     "fx_source": "Yahoo Finance",
-    "fx_date": "2026-12-01",
+    "fx_date": "2026-12-02",
     "broker": "Trading 212",
     "deal": 0.0,
     "recent": [
@@ -954,28 +1125,28 @@
       }
     ],
     "replay_from": "2026-09-11",
-    "replay_vs_spy": -0.2594023522686121,
+    "replay_vs_spy": -0.2646940940180982,
     "replay_value_start": 10000.0,
-    "replay_value_now": 7468.257740938192,
-    "spy_since_replay": 0.006228126362431308
+    "replay_value_now": 7413.801192579197,
+    "spy_since_replay": 0.00607421327601787
   },
   "strategy_md": [
     "## \u25b6 THE STRATEGY \u2014 what to do\n",
     "_Momentum stocks held under commit rules, with the market switch. The only stock picker to beat the S&P 500 in both halves of 1997\u20132026 after HL costs and survive the stress tests (20 of 20 variations at a \u00a3100k pot; 15 of 20 at \u00a310k). Rules are checked on the last trading day of each week; nothing happens between checks except the market switch._\n",
     "**Market switch: OFF \u2014 everything in bonds** (S&P 500 +1.0% vs its 200-day average)\n",
-    "**Exchange rate: \u00a31 = $1.3015** (Yahoo Finance, rate of 2026-12-01). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
+    "**Exchange rate: \u00a31 = $1.3013** (Yahoo Finance, rate of 2026-12-02). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
     "### Last check: 2026-11-27. Actions from that check (nothing new until the next weekly check):\n",
     "| Action | Stock | Amount |",
     "|---|---|---|",
-    "| **SELL (market switch off)** | MRNA | \u00a31,604 |",
-    "| **SELL (market switch off)** | OKTA | \u00a31,482 |",
-    "| **SELL (market switch off)** | CRWD | \u00a31,202 |",
-    "| **SELL (market switch off)** | ILMN | \u00a31,063 |",
-    "| **SELL (market switch off)** | AMD | \u00a3939 |",
-    "| **SELL (market switch off)** | HPE | \u00a3948 |",
-    "| **SELL (market switch off)** | CRL | \u00a31,023 |",
-    "| **SELL (market switch off)** | PTC | \u00a3961 |",
-    "| **MOVE ALL TO BONDS** | \u2014 | \u00a310,041 |",
+    "| **SELL (market switch off)** | MRNA | \u00a31,616 |",
+    "| **SELL (market switch off)** | OKTA | \u00a31,493 |",
+    "| **SELL (market switch off)** | CRWD | \u00a31,211 |",
+    "| **SELL (market switch off)** | ILMN | \u00a31,071 |",
+    "| **SELL (market switch off)** | AMD | \u00a3946 |",
+    "| **SELL (market switch off)** | HPE | \u00a3955 |",
+    "| **SELL (market switch off)** | CRL | \u00a31,031 |",
+    "| **SELL (market switch off)** | PTC | \u00a3968 |",
+    "| **MOVE ALL TO BONDS** | \u2014 | \u00a310,115 |",
     "\n_Buys are paid for by selling the same amount of your S&P 500 tracker; sales go back into the tracker._\n",
     "### Holdings (\u00a310,000 pot, as the rules would hold it today)\n",
     "| Stock | Bought | Gain since | Value | Share of pot | Weeks weak (3 = SELL) |",
@@ -987,80 +1158,80 @@
     "| Bond fund | \u00a310,000 | \u00a30.00 | \u2014 | \u2014 | \u2014 |",
     "\n**On deck** (in the top 5%, not yet confirmed \u2014 a BUY if still there at 3 weekly checks): LLY (2 of 3), MRNA (2 of 3), OKTA (2 of 3), REGN (2 of 3), CRWD (2 of 3), LH (1 of 3), PANW (1 of 3), TGT (1 of 3), A (1 of 3), MCK (1 of 3)",
     "\n**Recent actions:** 2026-11-27 SELL (market switch off) OKTA; 2026-11-27 SELL (market switch off) CRWD; 2026-11-27 SELL (market switch off) ILMN; 2026-11-27 SELL (market switch off) AMD; 2026-11-27 SELL (market switch off) HPE; 2026-11-27 SELL (market switch off) CRL; 2026-11-27 SELL (market switch off) PTC; 2026-11-27 MOVE ALL TO BONDS",
-    "\n**Live record since 2026-09-25:** \u00a310,000 would now be \u00a37,238 (-27.6%).",
-    "\n**Trust checks (validation of 2026-11-01, \u00a310,000 pot): 5 of 5 passed.** Cleared for consideration \u2014 watch the live record.",
+    "\n**Live record since 2026-09-25:** \u00a310,000 would now be \u00a37,186 (-28.1%).",
+    "\n**Trust checks (validation of 2026-12-02, \u00a310,000 pot): 5 of 5 passed.** Cleared for consideration \u2014 watch the live record.",
     ""
   ],
   "paper_md": [
-    "## \ud83e\uddea Paper test \u2014 day 46 of about 65 (started 2026-09-28, ends 2026-12-28)\n",
+    "## \ud83e\uddea Paper test \u2014 day 47 of about 65 (started 2026-09-28, ends 2026-12-28)\n",
     "Pretend money, real prices, rules fixed in advance. Values after each broker's charges, in pounds at each day's pound/dollar rate (the S&P 500 tracker too).\n",
     "| Account | Started | Now | Change | vs S&P 500 tracker (same money) |",
     "|---|---|---|---|---|",
-    "| Hargreaves Lansdown | \u00a310,000 | \u00a37,114 | -28.9% | -27.0% (\u2212\u00a32,698) |",
-    "| Trading 212 | \u00a310,000 | \u00a37,357 | -26.4% | -24.6% (\u2212\u00a32,455) |",
-    "| Interactive Brokers | \u00a310,000 | \u00a37,347 | -26.5% | -24.7% (\u2212\u00a32,466) |",
-    "| *S&P 500 tracker* | \u00a310,000 | \u00a39,812 | -1.9% | \u2014 |",
-    "| Hargreaves Lansdown | \u00a3100,000 | \u00a372,627 | -27.4% | -25.5% (\u2212\u00a325,497) |",
-    "| Trading 212 | \u00a3100,000 | \u00a373,569 | -26.4% | -24.6% (\u2212\u00a324,554) |",
-    "| Interactive Brokers | \u00a3100,000 | \u00a373,670 | -26.3% | -24.5% (\u2212\u00a324,453) |",
-    "| *S&P 500 tracker* | \u00a3100,000 | \u00a398,123 | -1.9% | \u2014 |",
+    "| Hargreaves Lansdown | \u00a310,000 | \u00a37,062 | -29.4% | -27.5% (\u2212\u00a32,749) |",
+    "| Trading 212 | \u00a310,000 | \u00a37,303 | -27.0% | -25.1% (\u2212\u00a32,508) |",
+    "| Interactive Brokers | \u00a310,000 | \u00a37,293 | -27.1% | -25.2% (\u2212\u00a32,518) |",
+    "| *S&P 500 tracker* | \u00a310,000 | \u00a39,811 | -1.9% | \u2014 |",
+    "| Hargreaves Lansdown | \u00a3100,000 | \u00a372,097 | -27.9% | -26.0% (\u2212\u00a326,011) |",
+    "| Trading 212 | \u00a3100,000 | \u00a373,032 | -27.0% | -25.1% (\u2212\u00a325,076) |",
+    "| Interactive Brokers | \u00a3100,000 | \u00a373,133 | -26.9% | -25.0% (\u2212\u00a324,976) |",
+    "| *S&P 500 tracker* | \u00a3100,000 | \u00a398,108 | -1.9% | \u2014 |",
     "\nDaily history: data/paper_test.csv\n",
     "### UK tax so far (if held outside an ISA)\n",
     "| Account | Gains taken (realised) | Tax this year at 18% / 24% | Pay by | Gain not yet taken |",
     "|---|---|---|---|---|",
-    "| Hargreaves Lansdown \u00a310,000 | \u2212\u00a33,041 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a314 |",
-    "| Hargreaves Lansdown \u00a3100,000 | \u2212\u00a328,232 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a383 |",
-    "| Trading 212 \u00a310,000 | \u2212\u00a32,650 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a38 |",
-    "| Trading 212 \u00a3100,000 | \u2212\u00a326,505 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a377 |",
-    "| Interactive Brokers \u00a310,000 | \u2212\u00a32,658 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a39 |",
-    "| Interactive Brokers \u00a3100,000 | \u2212\u00a326,292 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a378 |",
+    "| Hargreaves Lansdown \u00a310,000 | \u2212\u00a33,041 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a366 |",
+    "| Hargreaves Lansdown \u00a3100,000 | \u2212\u00a328,232 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a3612 |",
+    "| Trading 212 \u00a310,000 | \u2212\u00a32,650 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a361 |",
+    "| Trading 212 \u00a3100,000 | \u2212\u00a326,505 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a3613 |",
+    "| Interactive Brokers \u00a310,000 | \u2212\u00a32,658 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a362 |",
+    "| Interactive Brokers \u00a3100,000 | \u2212\u00a326,292 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a3615 |",
     "\n_First \u00a33,000 of net gains each tax year is tax-free. Nothing is paid until 31 January after the tax year ends. In a Stocks & Shares ISA none of this is taxed. Estimate, not tax advice._\n"
   ],
   "paper_rows": {
-    "day": 46,
+    "day": 47,
     "start": "28 Sep 2026",
     "pots": {
       "10000": [
         [
           "Hargreaves Lansdown",
-          7113.83,
-          -2698.5
+          7061.96,
+          -2748.87
         ],
         [
           "Trading 212",
-          7356.88,
-          -2455.45
+          7303.24,
+          -2507.59
         ],
         [
           "Interactive Brokers",
-          7346.75,
-          -2465.58
+          7293.18,
+          -2517.6499999999996
         ],
         [
           "S&P 500 tracker",
-          9812.33,
+          9810.83,
           null
         ]
       ],
       "100000": [
         [
           "Hargreaves Lansdown",
-          72626.81,
-          -25496.520000000004
+          72097.23,
+          -26011.09000000001
         ],
         [
           "Trading 212",
-          73568.83,
-          -24554.5
+          73032.39,
+          -25075.930000000008
         ],
         [
           "Interactive Brokers",
-          73669.86,
-          -24453.47
+          73132.68,
+          -24975.640000000014
         ],
         [
           "S&P 500 tracker",
-          98123.33,
+          98108.32,
           null
         ]
       ]
@@ -1082,7 +1253,7 @@
           }
         ],
         "realised": -3041.3115095581716,
-        "unrealised": -14.359700939459799,
+        "unrealised": -66.23184768790361,
         "sales": 15
       },
       "Hargreaves Lansdown \u00a3100,000": {
@@ -1101,7 +1272,7 @@
           }
         ],
         "realised": -28232.191072186633,
-        "unrealised": -82.59743705271103,
+        "unrealised": -612.1727853699704,
         "sales": 15
       },
       "Trading 212 \u00a310,000": {
@@ -1120,7 +1291,7 @@
           }
         ],
         "realised": -2650.4540096003584,
-        "unrealised": -7.6628641797378805,
+        "unrealised": -61.30729848177907,
         "sales": 15
       },
       "Trading 212 \u00a3100,000": {
@@ -1139,7 +1310,7 @@
           }
         ],
         "realised": -26504.540096003584,
-        "unrealised": -76.62864179737517,
+        "unrealised": -613.0729848177871,
         "sales": 15
       },
       "Interactive Brokers \u00a310,000": {
@@ -1158,7 +1329,7 @@
           }
         ],
         "realised": -2657.6005285971396,
-        "unrealised": -8.652306652217703,
+        "unrealised": -62.22283222011265,
         "sales": 15
       },
       "Interactive Brokers \u00a3100,000": {
@@ -1177,7 +1348,7 @@
           }
         ],
         "realised": -26292.406132592034,
-        "unrealised": -77.73387242891476,
+        "unrealised": -614.9148900879227,
         "sales": 15
       }
     },

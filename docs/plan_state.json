@@ -1,7 +1,18 @@
 {
-  "as_of": "2026-12-01",
-  "model": [],
+  "as_of": "2026-12-02",
+  "model": [
+    "MPC",
+    "MRNA",
+    "PSX",
+    "VTRS",
+    "TGT",
+    "APA",
+    "CSX",
+    "NUE",
+    "CRL",
+    "WST"
+  ],
   "method": "risk_adjusted_12_1_themes_v3",
-  "market_on": false,
+  "market_on": true,
   "holdings": []
 }
