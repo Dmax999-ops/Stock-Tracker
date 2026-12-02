@@ -1,134 +1,134 @@
 {
-  "generated": "2026-11-01T16:33:06.709882+00:00",
+  "generated": "2026-12-02T13:42:25.253723+00:00",
   "pot_gbp": 10000.0,
   "broker": "Trading 212",
   "from": "1997-02-03",
-  "to": "2026-10-30",
+  "to": "2026-12-01",
   "base": {
-    "gbp": 971101,
-    "spy_gbp": 163354,
-    "cagr": 0.1664,
-    "spy_cagr": 0.0985,
+    "gbp": 828743,
+    "spy_gbp": 151592,
+    "cagr": 0.1597,
+    "spy_cagr": 0.0955,
     "worst": -0.308,
-    "first": 0.0905,
-    "second": 0.04770000000000002,
+    "first": 0.0832,
+    "second": 0.04450000000000001,
     "beats": true
   },
   "variants": [
     [
       "Trade 1 day after the signal",
       {
-        "gbp": 1262062,
-        "spy_gbp": 163354,
-        "cagr": 0.1767,
-        "spy_cagr": 0.0985,
+        "gbp": 1075806,
+        "spy_gbp": 151592,
+        "cagr": 0.1699,
+        "spy_cagr": 0.0955,
         "worst": -0.302,
-        "first": 0.10219999999999999,
-        "second": 0.05660000000000001,
+        "first": 0.095,
+        "second": 0.05300000000000002,
         "beats": true
       }
     ],
     [
       "Trade 2 days after the signal",
       {
-        "gbp": 1458561,
-        "spy_gbp": 163354,
-        "cagr": 0.1825,
-        "spy_cagr": 0.0985,
+        "gbp": 1249732,
+        "spy_gbp": 151592,
+        "cagr": 0.1758,
+        "spy_cagr": 0.0955,
         "worst": -0.307,
-        "first": 0.1149,
-        "second": 0.05510000000000001,
+        "first": 0.10700000000000001,
+        "second": 0.05260000000000001,
         "beats": true
       }
     ],
     [
       "Check every Monday, trade next day",
       {
-        "gbp": 968393,
-        "spy_gbp": 161887,
-        "cagr": 0.1663,
-        "spy_cagr": 0.0982,
+        "gbp": 936110,
+        "spy_gbp": 155023,
+        "cagr": 0.1644,
+        "spy_cagr": 0.0963,
         "worst": -0.338,
-        "first": 0.1058,
-        "second": 0.032399999999999984,
+        "first": 0.10320000000000001,
+        "second": 0.0363,
         "beats": true
       }
     ],
     [
       "Check every Tuesday, trade next day",
       {
-        "gbp": 750037,
-        "spy_gbp": 161797,
-        "cagr": 0.1563,
-        "spy_cagr": 0.0982,
-        "worst": -0.339,
-        "first": 0.09290000000000001,
-        "second": 0.025300000000000017,
+        "gbp": 652034,
+        "spy_gbp": 155363,
+        "cagr": 0.1504,
+        "spy_cagr": 0.0964,
+        "worst": -0.384,
+        "first": 0.0889,
+        "second": 0.01730000000000001,
         "beats": true
       }
     ],
     [
       "Check every Wednesday, trade next day",
       {
-        "gbp": 1272418,
-        "spy_gbp": 165459,
-        "cagr": 0.1771,
-        "spy_cagr": 0.099,
+        "gbp": 1085314,
+        "spy_gbp": 153545,
+        "cagr": 0.1703,
+        "spy_cagr": 0.096,
         "worst": -0.324,
-        "first": 0.0938,
-        "second": 0.06190000000000001,
+        "first": 0.0953,
+        "second": 0.0537,
         "beats": true
       }
     ],
     [
       "Check every Thursday, trade next day",
       {
-        "gbp": 950120,
-        "spy_gbp": 163739,
-        "cagr": 0.1656,
-        "spy_cagr": 0.0986,
+        "gbp": 762276,
+        "spy_gbp": 152355,
+        "cagr": 0.1566,
+        "spy_cagr": 0.0958,
         "worst": -0.312,
-        "first": 0.0804,
-        "second": 0.05249999999999999,
+        "first": 0.0814,
+        "second": 0.0398,
         "beats": true
       }
     ],
     [
       "Check every Friday, trade next day",
       {
-        "gbp": 762694,
-        "spy_gbp": 158679,
-        "cagr": 0.157,
-        "spy_cagr": 0.0975,
+        "gbp": 675274,
+        "spy_gbp": 152926,
+        "cagr": 0.1518,
+        "spy_cagr": 0.0958,
         "worst": -0.323,
-        "first": 0.09029999999999999,
-        "second": 0.032200000000000006,
+        "first": 0.0807,
+        "second": 0.03059999999999999,
         "beats": true
       }
     ],
     [
       "Check DAILY (15-day confirmation), trade next day",
       {
-        "gbp": 951423,
-        "spy_gbp": 159845,
-        "cagr": 0.1656,
-        "spy_cagr": 0.0977,
-        "worst": -0.336,
-        "first": 0.1122,
-        "second": 0.021600000000000008,
+        "gbp": 783677,
+        "spy_gbp": 156320,
+        "cagr": 0.1575,
+        "spy_cagr": 0.0966,
+        "worst": -0.438,
+        "first": 0.10720000000000002,
+        "second": 0.0126,
         "beats": true
       }
     ],
     [
       "Double costs, trade next day",
       {
-        "gbp": 852743,
-        "spy_gbp": 163354,
-        "cagr": 0.1613,
-        "spy_cagr": 0.0985,
+        "gbp": 779433,
+        "spy_gbp": 151592,
+        "cagr": 0.1574,
+        "spy_cagr": 0.0955,
         "worst": -0.302,
-        "first": 0.09639999999999999,
-        "second": 0.031200000000000006,
+        "first": 0.08910000000000001,
+        "second": 0.03340000000000001,
         "beats": true
       }
     ]
@@ -137,12 +137,12 @@
     "windows": 96,
     "beat": 74,
     "share": 0.7708333333333334,
-    "worst_gap": -0.09163949719738063
+    "worst_gap": -0.09163955529881163
   },
   "bootstrap": {
     "p_trail_10y": 0.1515,
-    "median_strategy_10y": 4.349313001658039,
-    "median_sp500_10y": 2.4542763394084526,
+    "median_strategy_10y": 4.349309715717423,
+    "median_sp500_10y": 2.4542749360373746,
     "p_loses_money_10y": 0.001
   },
   "n_candidates": 21,
@@ -151,141 +151,141 @@
       {
         "year": 2006,
         "picked": "mom_12_1",
-        "ret": 0.0065928915355832896,
-        "sp500": 0.14670545550399883
+        "ret": 0.0065920927619604885,
+        "sp500": 0.14670568463225608
       },
       {
         "year": 2007,
         "picked": "mom_12_1",
-        "ret": 0.07932066934923543,
-        "sp500": 0.07348336120266996
+        "ret": 0.0793217891654554,
+        "sp500": 0.0734837587707704
       },
       {
         "year": 2008,
         "picked": "mom_12_1",
-        "ret": 0.07001024542496825,
-        "sp500": -0.4035925143981419
+        "ret": 0.07000977824025201,
+        "sp500": -0.403592643142745
       },
       {
         "year": 2009,
         "picked": "mom_12_1",
-        "ret": 0.04420735355359051,
-        "sp500": 0.32417330182800486
+        "ret": 0.04420712034572327,
+        "sp500": 0.32417366377331613
       },
       {
         "year": 2010,
         "picked": "reversal_1m",
-        "ret": 0.18386057746670706,
-        "sp500": 0.13965124044801724
+        "ret": 0.1838604883645967,
+        "sp500": 0.13965111116395623
       },
       {
         "year": 2011,
         "picked": "reversal_1m",
-        "ret": -0.08644297553776892,
-        "sp500": 0.027232997724374375
+        "ret": -0.0864427703368521,
+        "sp500": 0.027232913422464033
       },
       {
         "year": 2012,
         "picked": "reversal_1m",
-        "ret": 0.2431288640141096,
-        "sp500": 0.14549129867247212
+        "ret": 0.24312928328886296,
+        "sp500": 0.14549105386515282
       },
       {
         "year": 2013,
         "picked": "reversal_1m",
-        "ret": 0.5196300348230491,
-        "sp500": 0.3292383688021372
+        "ret": 0.5196304343213667,
+        "sp500": 0.3292382776551295
       },
       {
         "year": 2014,
         "picked": "reversal_1m",
-        "ret": -0.062316803752825334,
-        "sp500": 0.15219253193408644
+        "ret": -0.06231704444660435,
+        "sp500": 0.15219297196428294
       },
       {
         "year": 2015,
         "picked": "rise_weak_peers",
-        "ret": -0.09478727606804903,
-        "sp500": 0.005770144466551663
+        "ret": -0.09478708336492901,
+        "sp500": 0.005769699817501417
       },
       {
         "year": 2016,
         "picked": "reversal_1m",
-        "ret": 0.030317918918985737,
-        "sp500": 0.11419537855657236
+        "ret": 0.030317471114843304,
+        "sp500": 0.11419549699421472
       },
       {
         "year": 2017,
         "picked": "rise_weak_peers",
-        "ret": 0.26430142346351504,
-        "sp500": 0.2146959068133425
+        "ret": 0.26430159342538606,
+        "sp500": 0.21469601998495058
       },
       {
         "year": 2018,
         "picked": "mom_12_1",
-        "ret": -0.0008032315880848011,
-        "sp500": -0.06158872182151709
+        "ret": -0.0008021261502324344,
+        "sp500": -0.06158879101654413
       },
       {
         "year": 2019,
         "picked": "mom_12_1",
-        "ret": 0.17068630155472286,
-        "sp500": 0.33217453418357934
+        "ret": 0.1706845051800674,
+        "sp500": 0.33217471924526953
       },
       {
         "year": 2020,
         "picked": "mom_12_1",
-        "ret": 0.2959667439408209,
-        "sp500": 0.17790399862686246
+        "ret": 0.29596759078932644,
+        "sp500": 0.17790389434849851
       },
       {
         "year": 2021,
         "picked": "mom_12_1",
-        "ret": 0.30534118444313685,
-        "sp500": 0.2932022494092035
+        "ret": 0.30534103623365816,
+        "sp500": 0.29320245242354104
       },
       {
         "year": 2022,
         "picked": "mom_12_1",
-        "ret": -0.184260763982099,
-        "sp500": -0.17959255762881388
+        "ret": -0.18426069296301584,
+        "sp500": -0.17959288761942238
       },
       {
         "year": 2023,
         "picked": "mom_12_1",
-        "ret": 0.17788198571919644,
-        "sp500": 0.2620879662798097
+        "ret": 0.1778818976906973,
+        "sp500": 0.262088220642559
       },
       {
         "year": 2024,
         "picked": "mom_12_1",
-        "ret": 0.6753010854056307,
-        "sp500": 0.27767221449119917
+        "ret": 0.6753009627696955,
+        "sp500": 0.2776722512076861
       },
       {
         "year": 2025,
         "picked": "mom_12_1",
-        "ret": 0.023617267443527323,
-        "sp500": 0.16143351290329888
+        "ret": 0.023617218535878948,
+        "sp500": 0.16143352961047053
       },
       {
         "year": 2026,
         "picked": "mom_12_1",
-        "ret": 0.06554840954177377,
-        "sp500": 0.1275256551971795
+        "ret": -0.24059053248971796,
+        "sp500": 0.04633854981258878
       }
     ],
-    "cagr": 0.11331315841823719,
-    "spy_cagr": 0.11010114530961035,
-    "gbp": 95271.75905790532,
-    "spy_gbp": 89663.06183450148,
+    "cagr": 0.09550083877135584,
+    "spy_cagr": 0.10615788081786426,
+    "gbp": 67899.56667909416,
+    "spy_gbp": 83206.92530506628,
     "years_ahead": 10,
     "n": 21,
     "fixed_main": null
   },
   "fixed_same_years": {
-    "gbp": 211393.71814665728,
-    "cagr": 0.15637747300530558,
+    "gbp": 180195.61361806843,
+    "cagr": 0.14761797934495924,
     "ahead": 11
   },
   "checks": {
@@ -295,5 +295,5 @@
     "beats S&P in 60%+ of 5-year periods": true,
     "under 25% chance of trailing over 10 years": true
   },
-  "verdict": "**5 of 5 trust checks passed.**\n\n- \u2705 survives a trading delay\n- \u2705 not tied to one check day\n- \u2705 survives double costs\n- \u2705 beats S&P in 60%+ of 5-year periods\n- \u2705 under 25% chance of trailing over 10 years\n- \u2705 re-selecting each year beat the S&P on unseen years (+11.3% vs +11.0%/yr)\n\nPassing these makes it a candidate for real money; the final check is the live forward record in data/strategy_log.jsonl, which no backtest can fake."
+  "verdict": "**5 of 5 trust checks passed.**\n\n- \u2705 survives a trading delay\n- \u2705 not tied to one check day\n- \u2705 survives double costs\n- \u2705 beats S&P in 60%+ of 5-year periods\n- \u2705 under 25% chance of trailing over 10 years\n- \u274c re-selecting each year beat the S&P on unseen years (+9.6% vs +10.6%/yr)\n\nPassing these makes it a candidate for real money; the final check is the live forward record in data/strategy_log.jsonl, which no backtest can fake."
 }
