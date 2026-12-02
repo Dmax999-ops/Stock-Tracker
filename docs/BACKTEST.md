@@ -1,17 +1,17 @@
 # Would the daily plan have worked? — year by year
 
-_Generated 2026-11-01 06:33 UTC. The exact daily-plan code, run every month from 1997-04-08 seeing only what was known at the time, and only stocks that were in the S&P 500 then. HL costs included (£6.95 a deal + tiered FX, 1% → 0.25% each way). 789 stocks ever in the index (170 from the delisted archive)._
+_Generated 2026-12-02 00:36 UTC. The exact daily-plan code, run every month from 1997-04-08 seeing only what was known at the time, and only stocks that were in the S&P 500 then. HL costs included (£6.95 a deal + tiered FX, 1% → 0.25% each way). 790 stocks ever in the index (170 from the delisted archive)._
 
 ## Current plan (with themes)
 
 **Verdict: DOES NOT PASS** the bar (beat the S&P 500 by 1%/yr after costs AND a better Calmar, in both halves).
 
-£10,000 → **£103** with the plan, £156,530 in the S&P 500. Yearly: -14.4% vs +9.8%. Worst fall: -100% vs -55%. Costs paid: £33,379.
+£10,000 → **£138** with the plan, £153,077 in the S&P 500. Yearly: -13.5% vs +9.7%. Worst fall: -99% vs -55%. Costs paid: £33,272.
 
-- 1998-2012: plan -2.3%/yr (worst -67%), S&P +5.6%/yr (worst -55%)
-- 2013-now: plan -26.4%/yr (worst -99%), S&P +14.5%/yr (worst -34%)
+- 1998-2012: plan -2.3%/yr (worst -68%), S&P +5.6%/yr (worst -55%)
+- 2013-now: plan -24.7%/yr (worst -98%), S&P +14.3%/yr (worst -34%)
 
-**Did the score predict the next 12 months?** Rank correlation +0.009 on average (t = +0.8 on non-overlapping months; above 2 means real). Top tenth by score went on to make +11.7% a year, bottom tenth +12.0%, the average stock +12.7%. Of the ten picked, on average 48% beat the S&P 500 over the following year.
+**Did the score predict the next 12 months?** Rank correlation +0.009 on average (t = +0.8 on non-overlapping months; above 2 means real). Top tenth by score went on to make +11.7% a year, bottom tenth +11.9%, the average stock +12.7%. Of the ten picked, on average 48% beat the S&P 500 over the following year.
 
 | Year | Plan | S&P 500 | Beat? | Top-10% by score, next 12m | Bottom-10% |
 |---|---|---|---|---|---|
@@ -29,33 +29,33 @@ _Generated 2026-11-01 06:33 UTC. The exact daily-plan code, run every month from
 | 2008 | +2.0% | -36.8% | yes | -27% | -21% |
 | 2009 | +9.8% | +26.4% | no | +26% | +45% |
 | 2010 | -13.0% | +15.1% | no | +21% | +13% |
-| 2011 | -12.4% | +1.9% | no | +10% | +2% |
-| 2012 | -10.7% | +16.0% | no | +19% | +35% |
-| 2013 | +8.9% | +32.3% | no | +22% | +21% |
-| 2014 | -5.5% | +13.5% | no | +10% | +5% |
-| 2015 | -14.1% | +1.2% | no | +5% | -6% |
-| 2016 | -22.0% | +12.0% | no | +19% | +23% |
-| 2017 | -15.7% | +21.7% | no | +20% | +13% |
-| 2018 | -32.9% | -4.6% | no | +2% | +2% |
-| 2019 | -15.9% | +31.2% | no | +10% | -10% |
-| 2020 | -34.3% | +18.3% | no | +29% | +67% |
-| 2021 | -46.4% | +28.7% | no | -2% | +9% |
-| 2022 | -69.9% | -18.2% | no | -1% | +2% |
-| 2023 | -59.6% | +26.2% | no | +27% | +11% |
-| 2024 | +2.0% | +24.9% | no | +19% | -1% |
-| 2025 | +2.0% | +17.7% | no | +17% | +24% |
-| 2026 | +1.7% | +11.7% | no | +22% | +2% |
+| 2011 | -13.5% | +1.9% | no | +10% | +2% |
+| 2012 | -10.0% | +16.0% | no | +19% | +35% |
+| 2013 | +11.0% | +32.3% | no | +22% | +21% |
+| 2014 | -4.9% | +13.5% | no | +10% | +5% |
+| 2015 | -14.0% | +1.2% | no | +5% | -6% |
+| 2016 | -21.8% | +12.0% | no | +19% | +23% |
+| 2017 | -15.3% | +21.7% | no | +20% | +13% |
+| 2018 | -32.5% | -4.6% | no | +2% | +2% |
+| 2019 | -15.2% | +31.2% | no | +10% | -10% |
+| 2020 | -33.1% | +18.3% | no | +29% | +67% |
+| 2021 | -43.7% | +28.7% | no | -2% | +9% |
+| 2022 | -64.4% | -18.2% | no | -1% | +2% |
+| 2023 | -59.2% | +26.2% | no | +27% | +11% |
+| 2024 | +2.0% | +24.9% | no | +19% | -2% |
+| 2025 | +2.0% | +17.7% | no | +16% | +24% |
+| 2026 | +1.8% | +9.2% | no | +12% | +4% |
 
 ## Official industries only
 
 **Verdict: DOES NOT PASS** the bar (beat the S&P 500 by 1%/yr after costs AND a better Calmar, in both halves).
 
-£10,000 → **£16,508** with the plan, £156,530 in the S&P 500. Yearly: +1.7% vs +9.8%. Worst fall: -68% vs -55%. Costs paid: £60,147.
+£10,000 → **£14,332** with the plan, £153,077 in the S&P 500. Yearly: +1.2% vs +9.7%. Worst fall: -68% vs -55%. Costs paid: £60,380.
 
 - 1998-2012: plan +5.0%/yr (worst -50%), S&P +5.6%/yr (worst -55%)
-- 2013-now: plan -2.1%/yr (worst -56%), S&P +14.5%/yr (worst -34%)
+- 2013-now: plan -3.0%/yr (worst -56%), S&P +14.3%/yr (worst -34%)
 
-**Did the score predict the next 12 months?** Rank correlation +0.009 on average (t = +0.8 on non-overlapping months; above 2 means real). Top tenth by score went on to make +11.7% a year, bottom tenth +12.0%, the average stock +12.7%. Of the ten picked, on average 50% beat the S&P 500 over the following year.
+**Did the score predict the next 12 months?** Rank correlation +0.009 on average (t = +0.8 on non-overlapping months; above 2 means real). Top tenth by score went on to make +11.7% a year, bottom tenth +11.9%, the average stock +12.7%. Of the ten picked, on average 51% beat the S&P 500 over the following year.
 
 | Year | Plan | S&P 500 | Beat? | Top-10% by score, next 12m | Bottom-10% |
 |---|---|---|---|---|---|
@@ -86,9 +86,9 @@ _Generated 2026-11-01 06:33 UTC. The exact daily-plan code, run every month from
 | 2021 | +1.1% | +28.7% | no | -2% | +9% |
 | 2022 | -20.0% | -18.2% | no | -1% | +2% |
 | 2023 | -15.5% | +26.2% | no | +27% | +11% |
-| 2024 | +15.7% | +24.9% | no | +19% | -1% |
-| 2025 | -12.1% | +17.7% | no | +17% | +24% |
-| 2026 | +15.1% | +11.7% | yes | +22% | +2% |
+| 2024 | +15.7% | +24.9% | no | +19% | -2% |
+| 2025 | -12.5% | +17.7% | no | +16% | +24% |
+| 2026 | +0.4% | +9.2% | no | +12% | +4% |
 
 ## The ten best stocks of each year — was the plan holding them in January?
 
@@ -125,7 +125,7 @@ Pure chance would catch about 0.2 of them a year (10 picks from ~500).
 | 2023 | NVDA +246%, META +184%, RCL +166%, CCL +133%, AMD +130%, TSLA +130%, PHM +125%, AVGO +106%, CRM +95%, ANET +95% | — |
 | 2024 | NVDA +179%, UAL +138%, AXON +136%, AVGO +116%, TRGP +111%, HWM +104%, CEG +95%, RCL +93%, ANET +91%, NFLX +90% | NVDA, RCL |
 | 2025 | WDC +270%, MU +228%, STX +225%, NEM +165%, LRCX +138%, PLTR +136%, TPR +98%, APH +97%, GEV +93%, KLAC +92% | PLTR |
-| 2026 | MRNA +618%, DELL +236%, MU +181%, MPC +172%, VLO +145%, HPE +131%, AMD +126%, STX +125%, PSX +121%, CRWD +121% | MU, STX |
+| 2026 | MRNA +673%, DELL +179%, MPC +133%, MU +132%, PANW +122%, VLO +117%, AMD +107%, STX +107%, CRWD +105%, PSX +97% | MU, STX |
 
 ---
 _Known bias: most bankrupt or taken-over companies have no Yahoo prices; those in the delisted archive are included, the rest are missing. That flatters any stock picker, so a pass here is necessary, not sufficient._
