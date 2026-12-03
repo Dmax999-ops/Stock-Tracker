@@ -1,6 +1,6 @@
 # Daily plan — 2026-12-03
 
-_Generated 2026-12-03 21:31 UTC from closing prices of 2026-12-03. Tested rules, not personal financial advice._
+_Generated 2026-12-03 22:16 UTC from closing prices of 2026-12-03. Tested rules, not personal financial advice._
 
 ## Market: **RISK ON — invested**
 
@@ -12,7 +12,7 @@ _Momentum stocks held under commit rules, with the market switch. The only stock
 
 **Market switch: ON — invested** (S&P 500 +1.0% vs its 200-day average)
 
-**Exchange rate: £1 = $1.2969** (Yahoo Finance, rate of 2026-12-03). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
+**Exchange rate: £1 = $1.2968** (Yahoo Finance, rate of 2026-12-03). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
 
 ### Last check: 2026-11-27. Actions from that check (nothing new until the next weekly check):
 
@@ -42,7 +42,7 @@ _Buys are paid for by selling the same amount of your S&P 500 tracker; sales go 
 |---|---|---|---|---|---|
 | Bond fund | £10,000 | £0.00 | — | — | — |
 
-**On deck** (in the top 5%, not yet confirmed — a BUY if still there at 3 weekly checks): LLY (2 of 3), MRNA (2 of 3), OKTA (2 of 3), REGN (2 of 3), CRWD (2 of 3), LH (1 of 3), PANW (1 of 3), TGT (1 of 3), A (1 of 3), MCK (1 of 3)
+**On deck** (in the top 5%, not yet confirmed — a BUY if still there at 3 weekly checks): OKTA (2 of 3), CRWD (2 of 3), REGN (2 of 3), MRNA (2 of 3), LLY (2 of 3), MCK (1 of 3), AIZ (1 of 3), PANW (1 of 3), VLTO (1 of 3), ALLE (1 of 3)
 
 **Recent actions:** 2026-11-27 SELL (market switch off) OKTA; 2026-11-27 SELL (market switch off) CRWD; 2026-11-27 SELL (market switch off) ILMN; 2026-11-27 SELL (market switch off) AMD; 2026-11-27 SELL (market switch off) HPE; 2026-11-27 SELL (market switch off) CRL; 2026-11-27 SELL (market switch off) PTC; 2026-11-27 MOVE ALL TO BONDS
 
@@ -87,20 +87,20 @@ Stocks that move together form a theme, whatever their official industry. This i
 
 | # | Theme (its strongest stocks) | Official labels it spans | Stocks | Median 12m | Score |
 |---|---|---|---|---|---|
-| 1 | Marathon Petroleum, Phillips 66, Valero Energy, Targa Resources | Oil & Gas Exploration & Production (7), Oil & Gas Storage & Transportation (4), Oil & Gas Refining & Marketing (3) | 18 | +38% | 1.45 |
-| 2 | Moderna, Viatris, Merck & Co., Gilead Sciences | Biotechnology (8), Pharmaceuticals (6), Personal Care Products (1) | 15 | +36% | 1.19 |
-| 3 | Charles River Laboratories, West Pharmaceutical Services, Quest Diagnostics, Illumina, Inc. | Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1) | 12 | +29% | 0.99 |
-| 4 | CF Industries, Dow Inc., LyondellBasell, Schlumberger | Agricultural Products & Services (2), Oil & Gas Exploration & Production (2), Fertilizers & Agricultural Chemicals (1) | 8 | +18% | 0.97 |
+| 1 | Moderna, Charles River Laboratories, West Pharmaceutical Services, Quest Diagnostics | Life Sciences Tools & Services (8), Health Care Services (2), Biotechnology (1) | 13 | +34% | 1.30 |
+| 2 | Marathon Petroleum, Phillips 66, Valero Energy, Targa Resources | Oil & Gas Exploration & Production (9), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3) | 26 | +29% | 1.25 |
+| 3 | Viatris, Merck & Co., Gilead Sciences, Johnson & Johnson | Biotechnology (7), Pharmaceuticals (6) | 13 | +36% | 1.19 |
+| 4 | Coca-Cola Company (The), Church & Dwight, Philip Morris International, Linde plc | Industrial Gases (2), Household Products (2), Soft Drinks & Non-alcoholic Beverages (2) | 13 | +24% | 1.03 |
 | 5 | Humana, Centene Corporation, DaVita, UnitedHealth Group | Managed Health Care (4), Health Care Services (3) | 7 | +19% | 0.93 |
-| 6 | Nucor, IDEX Corporation, Nordson Corporation, Iron Mountain | Industrial Machinery & Supplies & Components (4), Industrial Conglomerates (2), Electrical Components & Equipment (2) | 15 | +30% | 0.89 |
-| 7 | CSX Corporation, FedEx, Expeditors International, Union Pacific Corporation | Air Freight & Logistics (4), Rail Transportation (3), Cargo Ground Transportation (3) | 14 | +32% | 0.81 |
-| 8 | State Street Corporation, Franklin Resources, BNY Mellon, Principal Financial Group | Asset Management & Custody Banks (7), Diversified Banks (7), Regional Banks (6) | 25 | +12% | 0.77 |
-| 9 | Okta, Inc., Palo Alto Networks, CrowdStrike, Fortinet | Systems Software (4), Application Software (4), Internet Services & Infrastructure (1) | 11 | +48% | 0.73 |
-| 10 | Micron Technology, Seagate Technology, Western Digital, Lumentum | Semiconductor Materials & Equipment (4), Technology Hardware, Storage & Peripherals (2), Electrical Components & Equipment (1) | 13 | +40% | 0.68 |
+| 6 | Nucor, IDEX Corporation, Nordson Corporation, Wabtec | Industrial Machinery & Supplies & Components (6), Electrical Components & Equipment (3), Aerospace & Defense (2) | 19 | +24% | 0.89 |
+| 7 | Fifth Third Bancorp, PNC Financial Services, U.S. Bancorp, M&T Bank | Regional Banks (6), Consumer Finance (3), Diversified Banks (3) | 12 | +10% | 0.82 |
+| 8 | Okta, Inc., Palo Alto Networks, CrowdStrike, Fortinet | Systems Software (4), Application Software (3), Interactive Media & Services (2) | 11 | +48% | 0.73 |
+| 9 | Assurant, Travelers Companies (The), Principal Financial Group, MetLife | Property & Casualty Insurance (8), Life & Health Insurance (4), Multi-line Insurance (3) | 23 | +25% | 0.73 |
+| 10 | FedEx, Expeditors International, Old Dominion, United Parcel Service | Air Freight & Logistics (4), Cargo Ground Transportation (3) | 7 | +32% | 0.72 |
 
 ## Strongest official industries today
 
-Biotechnology +82%, Oil & Gas Refining & Marketing +44%, Life Sciences Tools & Services +29%, Consumer Staples Merchandise Retail +26%, Information Technology (sector) +26%, Systems Software +23%, Technology Hardware, Storage & Peripherals +21%, Financials (sector) +21%, Energy (sector) +19%, Trading Companies & Distributors +19%
+Biotechnology +82%, Oil & Gas Refining & Marketing +44%, Life Sciences Tools & Services +29%, Consumer Staples Merchandise Retail +26%, Information Technology (sector) +26%, Systems Software +23%, Technology Hardware, Storage & Peripherals +22%, Financials (sector) +21%, Energy (sector) +19%, Trading Companies & Distributors +19%
 
 
 ---
