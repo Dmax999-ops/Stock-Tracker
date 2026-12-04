@@ -1,26 +1,26 @@
 # Health check — is the live strategy inside what the tests saw?
 
-_Run 2026-11-10. Live rules, £10,000, Trading 212 costs, one-day delay, 1997-01-10 to 2026-11-10, 790 companies (including ones that later failed)._
+_Run 2026-12-04. Live rules, £10,000, Trading 212 costs, one-day delay, 1997-01-10 to 2026-12-02, 788 companies (including ones that later failed)._
 
 ## 1. The worst falls from a high
 
 | From high | Lowest point | Fall | £10,000 at the high became | Back at the old high | Months |
 |---|---|---|---|---|---|
-| 2018-09-27 | 2020-03-19 | **-40%** | £6,039 | 2023-07-14 | 58 |
+| 2018-09-27 | 2020-03-19 | **-31%** | £6,854 | 2021-02-09 | 28 |
 | 2000-03-28 | 2000-05-10 | **-28%** | £7,156 | 2002-09-04 | 29 |
 | 2011-05-02 | 2011-12-23 | **-27%** | £7,312 | 2013-04-29 | 24 |
 | 1998-04-20 | 1998-09-02 | **-26%** | £7,362 | 1999-04-09 | 12 |
 | 2010-04-21 | 2010-08-13 | **-26%** | £7,397 | 2011-05-02 | 12 |
-| 2026-06-18 | 2026-07-27 | **-22%** | £7,759 | 2026-09-29 | 3 |
+| 2026-09-29 | 2026-11-24 | **-23%** | £7,720 | **not yet** | 2 |
 
 _The S&P 500's own worst falls over the same years: -53% (2009), -47% (2002), -29% (2020), -24% (2022)._
 
 ## 2. Any 7 weeks: strategy compared with the S&P 500
 
-- Typical 7 weeks: +0.5% against the S&P 500
+- Typical 7 weeks: +0.7% against the S&P 500
 - 1 stretch in 20 was worse than -11%; 1 in 100 worse than -15%
 - Worst ever: **-25%**
-- Trailed by 10 points or more in 6.2% of stretches, by 15 or more in 1.2%, by 20 or more in 0.3%
+- Trailed by 10 points or more in 6.2% of stretches, by 15 or more in 1.3%, by 20 or more in 0.3%
 
 **The worst stretches, and the 12 months that followed:**
 
@@ -32,8 +32,8 @@ _The S&P 500's own worst falls over the same years: -53% (2009), -47% (2002), -2
 | 2009-04-30 | +1% | **-20%** | +64% | +39% |
 | 2025-05-29 | -0% | **-19%** | +75% | +29% |
 | 2020-05-08 | +3% | **-19%** | +38% | +46% |
-| 1998-11-27 | +7% | **-17%** | +37% | +20% |
-| 2018-11-08 | -20% | **-16%** | +5% | +12% |
+| 1998-11-27 | +7% | **-17%** | +34% | +20% |
+| 2018-11-08 | -20% | **-16%** | +10% | +12% |
 
 ## 3. A brand-new account: its first 7 weeks (388 different start dates)
 
