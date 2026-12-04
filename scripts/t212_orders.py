@@ -564,7 +564,23 @@ def send(api: T212, o: dict, log: list) -> bool:
             return False
         low = str(res).lower()
         if o["side"] == "BUY" and ("insufficient" in low or "funds" in low):
-            # cash not yet updated or the price moved up: try 90%, then 75% of the amount
+            # Not enough cash for the planned amount (a sale paid slightly less than its quoted value,
+            # or prices moved). Buy with the cash that is ACTUALLY there, so nothing is left behind.
+            try:
+                summ = api.get("/equity/account/summary", wait=2)
+                have = float((summ.get("cash") or {}).get("availableToTrade") or 0)
+                px = o.get("gbp_price") or (abs(o["gbp"]) / abs(q) if q else 0)
+                if have > 0 and px:
+                    q2 = math.floor(have * 0.995 / px * 100) / 100
+                    if 0 < q2 < q:
+                        ok, res = api.market_order(o["ticker"], q2)
+                        log.append({"side": "BUY", "ticker": o["ticker"], "qty": q2, "gbp": q2 * px, "ok": ok,
+                                    "result": res if isinstance(res, str) else res.get("status")})
+                        if ok:
+                            return True
+            except Exception:                                  # noqa: BLE001
+                pass
+            # still refused: try 90%, then 75% of the amount
             for f in (0.9, 0.75):
                 q2 = math.floor(q * f * 100) / 100
                 if q2 <= 0:
