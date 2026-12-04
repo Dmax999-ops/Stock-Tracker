@@ -67,3 +67,4 @@
 {"run": "2026-12-02T14:46:09.650950+00:00", "plan": "2026-12-01", "real_account": true, "total": null, "orders": [], "checks_ok": true}
 {"run": "2026-12-03T14:46:13.289688+00:00", "plan": "2026-12-02", "real_account": true, "total": null, "orders": [], "checks_ok": true}
 {"run": "2026-12-03T16:51:54.528999+00:00", "plan": "2026-12-02", "real_account": true, "total": null, "orders": [], "checks_ok": true}
+{"run": "2026-12-04T14:46:11.842736+00:00", "plan": "2026-12-03", "real_account": true, "total": null, "orders": [{"side": "SELL", "ticker": "IGTMl_EQ"}, {"side": "BUY", "ticker": "VUAGl_EQ"}], "checks_ok": true}
