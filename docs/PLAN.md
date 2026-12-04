@@ -1,32 +1,34 @@
-# Daily plan — 2026-12-03
+# Daily plan — 2026-12-04
 
-_Generated 2026-12-03 22:16 UTC from closing prices of 2026-12-03. Tested rules, not personal financial advice._
+_Generated 2026-12-04 22:16 UTC from closing prices of 2026-12-04. Tested rules, not personal financial advice._
 
 ## Market: **RISK ON — invested**
 
-S&P 500 +1.0% vs its 200-day average, +9.6% over 12 months.
+S&P 500 -0.6% vs its 200-day average, +7.6% over 12 months.
 
 ## ▶ THE STRATEGY — what to do
 
 _Momentum stocks held under commit rules, with the market switch. The only stock picker to beat the S&P 500 in both halves of 1997–2026 after HL costs and survive the stress tests (20 of 20 variations at a £100k pot; 15 of 20 at £10k). Rules are checked on the last trading day of each week; nothing happens between checks except the market switch._
 
-**Market switch: ON — invested** (S&P 500 +1.0% vs its 200-day average)
+**Market switch: ON — invested** (S&P 500 -0.6% vs its 200-day average)
 
-**Exchange rate: £1 = $1.2968** (Yahoo Finance, rate of 2026-12-03). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
+**Exchange rate: £1 = $1.2988** (Yahoo Finance, rate of 2026-12-04). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
 
-### Last check: 2026-11-27. Actions from that check (nothing new until the next weekly check):
+### Today is a check day. Actions:
 
 | Action | Stock | Amount |
 |---|---|---|
-| **SELL (market switch off)** | MRNA | £1,618 |
-| **SELL (market switch off)** | OKTA | £1,495 |
-| **SELL (market switch off)** | CRWD | £1,213 |
-| **SELL (market switch off)** | ILMN | £1,072 |
-| **SELL (market switch off)** | AMD | £947 |
-| **SELL (market switch off)** | HPE | £956 |
-| **SELL (market switch off)** | CRL | £1,032 |
-| **SELL (market switch off)** | PTC | £969 |
-| **MOVE ALL TO BONDS** | — | £10,126 |
+| **MOVE BONDS BACK TO S&P TRACKER** | — | £10,015 |
+| **BUY** | MRNA | £1,002 |
+| **BUY** | OKTA | £1,002 |
+| **BUY** | CRL | £1,002 |
+| **BUY** | CRWD | £1,002 |
+| **BUY** | BBY | £1,002 |
+| **BUY** | REGN | £1,002 |
+| **BUY** | RVTY | £1,002 |
+| **BUY** | ROP | £1,002 |
+| **BUY** | PTC | £1,002 |
+| **BUY** | ADP | £1,002 |
 
 _Buys are paid for by selling the same amount of your S&P 500 tracker; sales go back into the tracker._
 
@@ -34,36 +36,54 @@ _Buys are paid for by selling the same amount of your S&P 500 tracker; sales go 
 
 | Stock | Bought | Gain since | Value | Share of pot | Weeks weak (3 = SELL) |
 |---|---|---|---|---|---|
-| Bond fund | | | £10,000 | 100% | |
+| **MRNA** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **OKTA** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **CRL** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **CRWD** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **BBY** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **REGN** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **RVTY** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **ROP** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **PTC** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
+| **ADP** | 2026-12-04 | +0% | £1,000 | 10% | 0 |
 
-**Starting from scratch at Trading 212:** put in £10,000 so that exactly £10,000 is invested (£0 of charges):
+**Starting from scratch at Trading 212:** put in £10,015 so that exactly £10,000 is invested (£15 of charges):
 
 | Buy | Invest | Charges | In dollars | Share price | ≈ Shares |
 |---|---|---|---|---|---|
-| Bond fund | £10,000 | £0.00 | — | — | — |
+| MRNA | £1,000 | £1.50 | $1,299 | $253.34 | 5.13 |
+| OKTA | £1,000 | £1.50 | $1,299 | $228.41 | 5.69 |
+| CRL | £1,000 | £1.50 | $1,299 | $363.49 | 3.57 |
+| CRWD | £1,000 | £1.50 | $1,299 | $267.31 | 4.86 |
+| BBY | £1,000 | £1.50 | $1,299 | $105.61 | 12.30 |
+| REGN | £1,000 | £1.50 | $1,299 | $1,018.84 | 1.27 |
+| RVTY | £1,000 | £1.50 | $1,299 | $157.53 | 8.25 |
+| ROP | £1,000 | £1.50 | $1,299 | $492.57 | 2.64 |
+| PTC | £1,000 | £1.50 | $1,299 | $196.50 | 6.61 |
+| ADP | £1,000 | £1.50 | $1,299 | $320.06 | 4.06 |
 
-**On deck** (in the top 5%, not yet confirmed — a BUY if still there at 3 weekly checks): OKTA (2 of 3), CRWD (2 of 3), REGN (2 of 3), MRNA (2 of 3), LLY (2 of 3), MCK (1 of 3), AIZ (1 of 3), PANW (1 of 3), VLTO (1 of 3), ALLE (1 of 3)
+**On deck** (in the top 5%, not yet confirmed — a BUY if still there at 3 weekly checks): PANW (2 of 3), A (2 of 3), TGT (2 of 3), LH (2 of 3), GEN (1 of 3), BIIB (1 of 3), FTNT (1 of 3), DLTR (1 of 3), CDW (1 of 3), ACN (1 of 3)
 
-**Recent actions:** 2026-11-27 SELL (market switch off) OKTA; 2026-11-27 SELL (market switch off) CRWD; 2026-11-27 SELL (market switch off) ILMN; 2026-11-27 SELL (market switch off) AMD; 2026-11-27 SELL (market switch off) HPE; 2026-11-27 SELL (market switch off) CRL; 2026-11-27 SELL (market switch off) PTC; 2026-11-27 MOVE ALL TO BONDS
+**Recent actions:** 2026-12-04 BUY CRL; 2026-12-04 BUY CRWD; 2026-12-04 BUY BBY; 2026-12-04 BUY REGN; 2026-12-04 BUY RVTY; 2026-12-04 BUY ROP; 2026-12-04 BUY PTC; 2026-12-04 BUY ADP
 
-**Live record since 2026-09-25:** £10,000 would now be £7,178 (-28.2%).
+**Live record since 2026-09-25:** £10,000 would now be £7,167 (-28.3%).
 
 **Trust checks (validation of 2026-12-02, £10,000 pot): 5 of 5 passed.** Cleared for consideration — watch the live record.
 
-## 🧪 Paper test — day 48 of about 65 (started 2026-09-28, ends 2026-12-28)
+## 🧪 Paper test — day 49 of about 65 (started 2026-09-28, ends 2026-12-28)
 
 Pretend money, real prices, rules fixed in advance. Values after each broker's charges, in pounds at each day's pound/dollar rate (the S&P 500 tracker too).
 
 | Account | Started | Now | Change | vs S&P 500 tracker (same money) |
 |---|---|---|---|---|
-| Hargreaves Lansdown | £10,000 | £6,942 | -30.6% | -29.1% (−£2,907) |
-| Trading 212 | £10,000 | £7,182 | -28.2% | -26.7% (−£2,667) |
-| Interactive Brokers | £10,000 | £7,171 | -28.3% | -26.8% (−£2,677) |
-| *S&P 500 tracker* | £10,000 | £9,849 | -1.5% | — |
-| Hargreaves Lansdown | £100,000 | £70,892 | -29.1% | -27.6% (−£27,593) |
-| Trading 212 | £100,000 | £71,817 | -28.2% | -26.7% (−£26,669) |
-| Interactive Brokers | £100,000 | £71,915 | -28.1% | -26.6% (−£26,570) |
-| *S&P 500 tracker* | £100,000 | £98,485 | -1.5% | — |
+| Hargreaves Lansdown | £10,000 | £6,721 | -32.8% | -29.6% (−£2,965) |
+| Trading 212 | £10,000 | £7,171 | -28.3% | -25.2% (−£2,515) |
+| Interactive Brokers | £10,000 | £7,150 | -28.5% | -25.4% (−£2,537) |
+| *S&P 500 tracker* | £10,000 | £9,686 | -3.1% | — |
+| Hargreaves Lansdown | £100,000 | £70,086 | -29.9% | -26.8% (−£26,776) |
+| Trading 212 | £100,000 | £71,709 | -28.3% | -25.2% (−£25,153) |
+| Interactive Brokers | £100,000 | £71,871 | -28.1% | -25.0% (−£24,990) |
+| *S&P 500 tracker* | £100,000 | £96,862 | -3.1% | — |
 
 Daily history: data/paper_test.csv
 
@@ -71,12 +91,12 @@ Daily history: data/paper_test.csv
 
 | Account | Gains taken (realised) | Tax this year at 18% / 24% | Pay by | Gain not yet taken |
 |---|---|---|---|---|
-| Hargreaves Lansdown £10,000 | −£3,155 | £0 / £0 | 31 Jan 2028 | −£73 |
-| Hargreaves Lansdown £100,000 | −£29,372 | £0 / £0 | 31 Jan 2028 | −£677 |
-| Trading 212 £10,000 | −£2,765 | £0 / £0 | 31 Jan 2028 | −£68 |
-| Trading 212 £100,000 | −£27,654 | £0 / £0 | 31 Jan 2028 | −£679 |
-| Interactive Brokers £10,000 | −£2,773 | £0 / £0 | 31 Jan 2028 | −£69 |
-| Interactive Brokers £100,000 | −£27,444 | £0 / £0 | 31 Jan 2028 | −£681 |
+| Hargreaves Lansdown £10,000 | −£3,711 | £0 / £0 | 31 Jan 2028 | £263 |
+| Hargreaves Lansdown £100,000 | −£34,197 | £0 / £0 | 31 Jan 2028 | £3,342 |
+| Trading 212 £10,000 | −£3,243 | £0 / £0 | 31 Jan 2028 | £399 |
+| Trading 212 £100,000 | −£32,429 | £0 / £0 | 31 Jan 2028 | £3,988 |
+| Interactive Brokers £10,000 | −£3,282 | £0 / £0 | 31 Jan 2028 | £419 |
+| Interactive Brokers £100,000 | −£32,238 | £0 / £0 | 31 Jan 2028 | £4,069 |
 
 _First £3,000 of net gains each tax year is tax-free. Nothing is paid until 31 January after the tax year ends. In a Stocks & Shares ISA none of this is taxed. Estimate, not tax advice._
 
@@ -87,20 +107,20 @@ Stocks that move together form a theme, whatever their official industry. This i
 
 | # | Theme (its strongest stocks) | Official labels it spans | Stocks | Median 12m | Score |
 |---|---|---|---|---|---|
-| 1 | Moderna, Charles River Laboratories, West Pharmaceutical Services, Quest Diagnostics | Life Sciences Tools & Services (8), Health Care Services (2), Biotechnology (1) | 13 | +34% | 1.30 |
-| 2 | Marathon Petroleum, Phillips 66, Valero Energy, Targa Resources | Oil & Gas Exploration & Production (9), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3) | 26 | +29% | 1.25 |
-| 3 | Viatris, Merck & Co., Gilead Sciences, Johnson & Johnson | Biotechnology (7), Pharmaceuticals (6) | 13 | +36% | 1.19 |
-| 4 | Coca-Cola Company (The), Church & Dwight, Philip Morris International, Linde plc | Industrial Gases (2), Household Products (2), Soft Drinks & Non-alcoholic Beverages (2) | 13 | +24% | 1.03 |
-| 5 | Humana, Centene Corporation, DaVita, UnitedHealth Group | Managed Health Care (4), Health Care Services (3) | 7 | +19% | 0.93 |
-| 6 | Nucor, IDEX Corporation, Nordson Corporation, Wabtec | Industrial Machinery & Supplies & Components (6), Electrical Components & Equipment (3), Aerospace & Defense (2) | 19 | +24% | 0.89 |
-| 7 | Fifth Third Bancorp, PNC Financial Services, U.S. Bancorp, M&T Bank | Regional Banks (6), Consumer Finance (3), Diversified Banks (3) | 12 | +10% | 0.82 |
-| 8 | Okta, Inc., Palo Alto Networks, CrowdStrike, Fortinet | Systems Software (4), Application Software (3), Interactive Media & Services (2) | 11 | +48% | 0.73 |
-| 9 | Assurant, Travelers Companies (The), Principal Financial Group, MetLife | Property & Casualty Insurance (8), Life & Health Insurance (4), Multi-line Insurance (3) | 23 | +25% | 0.73 |
-| 10 | FedEx, Expeditors International, Old Dominion, United Parcel Service | Air Freight & Logistics (4), Cargo Ground Transportation (3) | 7 | +32% | 0.72 |
+| 1 | Centene Corporation, Humana, DaVita, Elevance Health | Managed Health Care (4), Health Care Services (2) | 6 | +30% | 1.25 |
+| 2 | Moderna, Viatris, Merck & Co., Gilead Sciences | Biotechnology (8), Pharmaceuticals (6) | 14 | +40% | 1.25 |
+| 3 | Marathon Petroleum, Valero Energy, Phillips 66, Targa Resources | Oil & Gas Exploration & Production (7), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3) | 19 | +32% | 1.14 |
+| 4 | Quest Diagnostics, West Pharmaceutical Services, Charles River Laboratories, Labcorp | Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1) | 12 | +27% | 1.06 |
+| 5 | Travelers Companies (The), Assurant, Everest Group, Principal Financial Group | Property & Casualty Insurance (8), Life & Health Insurance (5), Multi-line Insurance (3) | 21 | +18% | 1.00 |
+| 6 | Okta, Inc., Palo Alto Networks, CrowdStrike, Twilio | Systems Software (4), Application Software (2), Communications Equipment (1) | 8 | +84% | 1.00 |
+| 7 | Host Hotels & Resorts, Marriott International, Hilton Worldwide, GE Aerospace | Aerospace & Defense (3), Hotels, Resorts & Cruise Lines (2), Hotel & Resort REITs (1) | 6 | +25% | 0.99 |
+| 8 | Nucor, Nordson Corporation, IDEX Corporation, Fastenal | Industrial Machinery & Supplies & Components (7), Trading Companies & Distributors (3), Steel (2) | 20 | +22% | 0.92 |
+| 9 | CSX Corporation, FedEx, Union Pacific Corporation, Expeditors International | Air Freight & Logistics (4), Rail Transportation (3), Cargo Ground Transportation (3) | 10 | +29% | 0.85 |
+| 10 | Dow Inc., LyondellBasell, CF Industries, Archer Daniels Midland | Agricultural Products & Services (2), Oil & Gas Exploration & Production (2), Fertilizers & Agricultural Chemicals (1) | 7 | +14% | 0.74 |
 
 ## Strongest official industries today
 
-Biotechnology +82%, Oil & Gas Refining & Marketing +44%, Life Sciences Tools & Services +29%, Consumer Staples Merchandise Retail +26%, Information Technology (sector) +26%, Systems Software +23%, Technology Hardware, Storage & Peripherals +22%, Financials (sector) +21%, Energy (sector) +19%, Trading Companies & Distributors +19%
+Biotechnology +85%, Oil & Gas Refining & Marketing +45%, Life Sciences Tools & Services +31%, Information Technology (sector) +30%, Consumer Staples Merchandise Retail +28%, Systems Software +26%, Technology Hardware, Storage & Peripherals +23%, Financials (sector) +20%, Health Care Distributors +20%, Pharmaceuticals +20%
 
 
 ---

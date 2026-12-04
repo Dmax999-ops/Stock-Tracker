@@ -1,34 +1,104 @@
 {
- "last_check": "2026-11-27",
- "tracker_units": 0.0,
- "bond_units": 777.943483768365,
- "holdings": [],
+ "last_check": "2026-12-04",
+ "tracker_units": 3.1086244689504383e-15,
+ "bond_units": 0.0,
+ "holdings": [
+  {
+   "ticker": "MRNA",
+   "units": 3.7912613263794923,
+   "bought": "2026-12-04",
+   "bought_at": 195.05153170669385,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "OKTA",
+   "units": 4.205061578484179,
+   "bought": "2026-12-04",
+   "bought_at": 175.8574315758867,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "CRL",
+   "units": 2.6423784872911065,
+   "bought": "2026-12-04",
+   "bought_at": 279.85821575802254,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "CRWD",
+   "units": 3.5931246093047164,
+   "bought": "2026-12-04",
+   "bought_at": 205.80731514172734,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "BBY",
+   "units": 9.094575560932473,
+   "bought": "2026-12-04",
+   "bought_at": 81.3112523895344,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "REGN",
+   "units": 0.942717311083047,
+   "bought": "2026-12-04",
+   "bought_at": 784.4253204188032,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "RVTY",
+   "units": 6.09711253719121,
+   "bought": "2026-12-04",
+   "bought_at": 121.28549773354474,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "ROP",
+   "units": 1.9499322253877351,
+   "bought": "2026-12-04",
+   "bought_at": 379.2395033953691,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "PTC",
+   "units": 4.887929417511281,
+   "bought": "2026-12-04",
+   "bought_at": 151.28928133892492,
+   "weeks_weak": 0
+  },
+  {
+   "ticker": "ADP",
+   "units": 3.0009315061784037,
+   "bought": "2026-12-04",
+   "bought_at": 246.42059550115883,
+   "weeks_weak": 0
+  }
+ ],
  "streak": {
-  "A": 1,
-  "ADP": 3,
-  "AIZ": 1,
-  "ALLE": 1,
-  "BBY": 5,
-  "BDX": 3,
-  "CRL": 7,
-  "CRWD": 2,
-  "FDS": 4,
-  "HUM": 7,
-  "LH": 1,
-  "LLY": 2,
-  "MCK": 1,
-  "MRNA": 2,
-  "MTD": 3,
-  "OKTA": 2,
-  "PANW": 1,
-  "PTC": 4,
-  "REGN": 2,
-  "ROP": 3,
-  "RVTY": 10,
-  "SWK": 3,
-  "TGT": 1,
-  "VEEV": 7,
-  "VLTO": 1
+  "A": 2,
+  "ACN": 1,
+  "ADP": 4,
+  "BBY": 6,
+  "BDX": 4,
+  "BIIB": 1,
+  "CDW": 1,
+  "CRL": 8,
+  "CRWD": 3,
+  "DLTR": 1,
+  "FDS": 5,
+  "FTNT": 1,
+  "GEN": 1,
+  "HUM": 8,
+  "LH": 2,
+  "MRNA": 3,
+  "OKTA": 3,
+  "PANW": 2,
+  "PTC": 5,
+  "REGN": 3,
+  "ROP": 4,
+  "RVTY": 11,
+  "TGT": 2,
+  "WAT": 1
  },
  "replay_from": "2026-09-11",
  "actions": [
@@ -181,6 +251,72 @@
    "MOVE ALL TO BONDS",
    "",
    7499
+  ],
+  [
+   "2026-12-04",
+   "MOVE BONDS BACK TO S&P TRACKER",
+   "",
+   7406
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "MRNA",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "OKTA",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "CRL",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "CRWD",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "BBY",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "REGN",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "RVTY",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "ROP",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "PTC",
+   741
+  ],
+  [
+   "2026-12-04",
+   "BUY",
+   "ADP",
+   741
   ]
  ]
 }
