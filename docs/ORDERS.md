@@ -3,18 +3,18 @@
 **Trading: ON, automatic** — orders are placed without asking you  
 **New money: INVESTED** — cash in the account is put into the strategy
 
-_Fri 04 Dec 2026 22:10 UK time. Plan of 2026-12-03._
+_Mon 07 Dec 2026 14:46 UK time. Plan of 2026-12-04._
 
 Your real account was read. Its figures are sent only by email and are not published here.
 
-**1 order(s) worked out** — see your email.
+**11 order(s) worked out** — see your email.
 
 | Check | Result |
 |---|---|
 | Plan is up to date | ✅ |
 | Strategy ran without errors | ✅ |
 | Account is in pounds | ✅ |
-| No orders already waiting | ➖ |
+| No orders already waiting | ✅ |
 | Every ticker found on Trading 212 | ✅ |
 | No stock order above 30% of the account | ✅ |
 | Buys covered by cash + sales | ✅ |
