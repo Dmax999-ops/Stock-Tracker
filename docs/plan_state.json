@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "model": [
     "MRNA",
     "VTRS",
@@ -7,10 +7,10 @@
     "PSX",
     "TGT",
     "CSX",
-    "NUE",
-    "WST",
     "APA",
-    "CRL"
+    "WST",
+    "CRL",
+    "NUE"
   ],
   "method": "risk_adjusted_12_1_themes_v3",
   "market_on": true,

@@ -46,3 +46,4 @@
 {"as_of": "2026-12-02", "value": 7413.8, "market_on": false, "basis": "fresh", "usd_per_gbp": 1.30132, "holdings": []}
 {"as_of": "2026-12-03", "value": 7406.02, "market_on": true, "basis": "fresh", "usd_per_gbp": 1.2968, "holdings": []}
 {"as_of": "2026-12-04", "value": 7394.91, "market_on": true, "basis": "fresh", "usd_per_gbp": 1.29884, "holdings": ["MRNA", "OKTA", "CRL", "CRWD", "BBY", "REGN", "RVTY", "ROP", "PTC", "ADP"]}
+{"as_of": "2026-12-07", "value": 7225.55, "market_on": true, "basis": "fresh", "usd_per_gbp": 1.29988, "holdings": ["MRNA", "REGN", "ADP", "RVTY", "PTC", "ROP", "BBY", "CRL", "CRWD", "OKTA"]}
