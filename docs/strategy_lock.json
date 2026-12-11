@@ -1,79 +1,8 @@
 {
- "last_check": "2026-12-04",
- "tracker_units": 3.1086244689504383e-15,
- "bond_units": 0.0,
- "holdings": [
-  {
-   "ticker": "MRNA",
-   "units": 3.7912613263794923,
-   "bought": "2026-12-04",
-   "bought_at": 195.05153170669385,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "OKTA",
-   "units": 4.205061578484179,
-   "bought": "2026-12-04",
-   "bought_at": 175.8574315758867,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "CRL",
-   "units": 2.6423784872911065,
-   "bought": "2026-12-04",
-   "bought_at": 279.85821575802254,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "CRWD",
-   "units": 3.5931246093047164,
-   "bought": "2026-12-04",
-   "bought_at": 205.80731514172734,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "BBY",
-   "units": 9.094575560932473,
-   "bought": "2026-12-04",
-   "bought_at": 81.3112523895344,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "REGN",
-   "units": 0.942717311083047,
-   "bought": "2026-12-04",
-   "bought_at": 784.4253204188032,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "RVTY",
-   "units": 6.09711253719121,
-   "bought": "2026-12-04",
-   "bought_at": 121.28549773354474,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "ROP",
-   "units": 1.9499322253877351,
-   "bought": "2026-12-04",
-   "bought_at": 379.2395033953691,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "PTC",
-   "units": 4.887929417511281,
-   "bought": "2026-12-04",
-   "bought_at": 151.28928133892492,
-   "weeks_weak": 0
-  },
-  {
-   "ticker": "ADP",
-   "units": 3.0009315061784037,
-   "bought": "2026-12-04",
-   "bought_at": 246.42059550115883,
-   "weeks_weak": 0
-  }
- ],
+ "last_check": "2026-12-11",
+ "tracker_units": 0.0,
+ "bond_units": 723.1374563671474,
+ "holdings": [],
  "streak": {
   "A": 2,
   "ACN": 1,
@@ -317,6 +246,72 @@
    "BUY",
    "ADP",
    741
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "MRNA",
+   690
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "OKTA",
+   636
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "CRL",
+   668
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "CRWD",
+   644
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "BBY",
+   687
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "REGN",
+   760
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "RVTY",
+   697
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "ROP",
+   706
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "PTC",
+   742
+  ],
+  [
+   "2026-12-11",
+   "SELL (market switch off)",
+   "ADP",
+   723
+  ],
+  [
+   "2026-12-11",
+   "MOVE ALL TO BONDS",
+   "",
+   6942
   ]
  ]
 }
