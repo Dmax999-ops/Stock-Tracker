@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-14T22:16:19.994462+00:00",
-  "as_of": "2026-12-14",
+  "generated": "2026-12-15T22:16:24.436037+00:00",
+  "as_of": "2026-12-15",
   "holding_ranks": [],
   "market": {
     "on": false,
-    "spy": 697.4299926757812,
-    "ma200": 733.3246343994141,
-    "vs200": -0.04894781934201653,
-    "ret_12m": 0.02290346600551696
+    "spy": 688.5700073242188,
+    "ma200": 733.3621817016601,
+    "vs200": -0.06107783506576203,
+    "ret_12m": 0.02088521902708007
   },
   "rebalance_day": true,
   "holdings": [],
@@ -20,220 +20,220 @@
   "top_industries": [
     [
       "Biotechnology",
-      0.7156477084226394
+      0.6553591448724634
     ],
     [
       "Oil & Gas Refining & Marketing",
-      0.3518116406924719
+      0.33631469635250816
     ],
     [
       "Life Sciences Tools & Services",
-      0.23815500648361806
-    ],
-    [
-      "Consumer Staples Merchandise Retail",
-      0.1909792565234413
-    ],
-    [
-      "Health Care Distributors",
-      0.17288879386700517
+      0.24172391630111187
     ],
     [
       "SECTOR:Information Technology",
-      0.16745761510443935
+      0.22014763553718542
     ],
     [
-      "Household Products",
-      0.1555102823018051
-    ],
-    [
-      "Pharmaceuticals",
-      0.14269768023814575
-    ],
-    [
-      "Health Care REITs",
-      0.14089690556514534
+      "Consumer Staples Merchandise Retail",
+      0.16894962656840837
     ],
     [
       "Systems Software",
-      0.1363377632712645
+      0.16263450187115716
     ],
     [
-      "Internet Services & Infrastructure",
-      0.1339134004397584
+      "Health Care Distributors",
+      0.16035210141426148
+    ],
+    [
+      "Household Products",
+      0.14225559047550793
+    ],
+    [
+      "Communications Equipment",
+      0.13451093497221814
+    ],
+    [
+      "Health Care REITs",
+      0.12515612038491214
     ],
     [
       "Electronic Equipment & Instruments",
-      0.12152010256999214
+      0.11572473556812564
     ],
     [
-      "Restaurants",
-      0.11618286142291871
+      "Pharmaceuticals",
+      0.10891376024462028
     ],
     [
       "Oil & Gas Storage & Transportation",
-      0.1151186160018114
+      0.10703045896918216
     ],
     [
-      "Industrial Conglomerates",
-      0.11112420313983712
+      "SECTOR:Health Care",
+      0.10288594026981257
+    ],
+    [
+      "Trading Companies & Distributors",
+      0.09752796075927615
     ]
   ],
   "universe": "S&P 500 only",
   "excluded_takeovers": [
     "VFITX"
   ],
-  "themes_total": 32,
+  "themes_total": 30,
   "themes": [
     {
-      "score": 1.3334687501859448,
-      "n": 13,
-      "mom": 0.3275284730604522,
-      "leaders": "Viatris, Amgen, Merck & Co., Johnson & Johnson",
-      "labels": "Biotechnology (7), Pharmaceuticals (6)",
+      "score": 1.607572242099643,
+      "n": 17,
+      "mom": 0.26675301032894305,
+      "leaders": "Valero Energy, Marathon Petroleum, Phillips 66, APA Corporation",
+      "labels": "Oil & Gas Exploration & Production (6), Oil & Gas Refining & Marketing (3), Agricultural Products & Services (2)",
       "pct": 1.0,
       "rank": 1,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 1.0709155483904111,
-      "n": 26,
-      "mom": 0.193303421948687,
-      "leaders": "Marathon Petroleum, Valero Energy, Phillips 66, APA Corporation",
-      "labels": "Oil & Gas Exploration & Production (9), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3)",
-      "pct": 0.96875,
-      "rank": 2,
-      "of": 32
-    },
-    {
-      "score": 1.0006178291522478,
-      "n": 11,
-      "mom": 0.20620645667964732,
-      "leaders": "Nucor, Nordson Corporation, Equinix, IDEX Corporation",
-      "labels": "Industrial Machinery & Supplies & Components (3), Data Center REITs (2), Steel (2)",
-      "pct": 0.9375,
-      "rank": 3,
-      "of": 32
-    },
-    {
-      "score": 0.9613778799743861,
-      "n": 7,
-      "mom": 0.06187341147176473,
-      "leaders": "Assurant, Air Products, MetLife, Aflac",
-      "labels": "Life & Health Insurance (5), Industrial Gases (1), Multi-line Insurance (1)",
-      "pct": 0.90625,
-      "rank": 4,
-      "of": 32
-    },
-    {
-      "score": 0.8907761649623136,
+      "score": 1.3715011073767027,
       "n": 12,
-      "mom": 0.28839814635299654,
+      "mom": 0.3040575199822968,
+      "leaders": "Viatris, Amgen, Merck & Co., Gilead Sciences",
+      "labels": "Biotechnology (6), Pharmaceuticals (6)",
+      "pct": 0.9666666666666667,
+      "rank": 2,
+      "of": 30
+    },
+    {
+      "score": 0.9500015689324381,
+      "n": 24,
+      "mom": 0.0828879561928152,
+      "leaders": "Assurant, Cardinal Health, Travelers Companies (The), Altria",
+      "labels": "Property & Casualty Insurance (8), Life & Health Insurance (5), Multi-line Insurance (3)",
+      "pct": 0.9333333333333333,
+      "rank": 3,
+      "of": 30
+    },
+    {
+      "score": 0.9339223179116776,
+      "n": 12,
+      "mom": 0.3223534328138087,
       "leaders": "West Pharmaceutical Services, Quest Diagnostics, Labcorp, Charles River Laboratories",
       "labels": "Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1)",
-      "pct": 0.875,
+      "pct": 0.9,
+      "rank": 4,
+      "of": 30
+    },
+    {
+      "score": 0.881804065763386,
+      "n": 9,
+      "mom": 0.5634825891108706,
+      "leaders": "Okta, Inc., CrowdStrike, Palo Alto Networks, Fortinet",
+      "labels": "Systems Software (4), Application Software (2), Internet Services & Infrastructure (1)",
+      "pct": 0.8666666666666667,
       "rank": 5,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.8690861178691769,
-      "n": 11,
-      "mom": 0.4058117586672527,
-      "leaders": "Okta, Inc., NetApp, CrowdStrike, Palo Alto Networks",
-      "labels": "Application Software (4), Systems Software (4), Communications Equipment (1)",
-      "pct": 0.84375,
+      "score": 0.8779195073118302,
+      "n": 9,
+      "mom": 0.3093276065196058,
+      "leaders": "Nucor, Equinix, Iron Mountain, NetApp",
+      "labels": "Application Software (2), Data Center REITs (2), Steel (2)",
+      "pct": 0.8333333333333334,
       "rank": 6,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.8335491254741811,
-      "n": 27,
-      "mom": 0.14640494289303296,
-      "leaders": "Coca-Cola Company (The), Church & Dwight, Altria, Colgate-Palmolive",
-      "labels": "Tobacco (2), Integrated Telecommunication Services (2), Health Care Distributors (2)",
-      "pct": 0.8125,
+      "score": 0.8013891718058964,
+      "n": 8,
+      "mom": 0.2283345459825603,
+      "leaders": "Centene Corporation, Humana, DaVita, Casey's",
+      "labels": "Managed Health Care (4), Health Care Services (2), Food Retail (1)",
+      "pct": 0.8,
       "rank": 7,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.7765321652682415,
-      "n": 12,
-      "mom": 0.0858306669335166,
-      "leaders": "Travelers Companies (The), Cardinal Health, Everest Group, Allstate",
-      "labels": "Property & Casualty Insurance (8), Multi-line Insurance (2), Health Care Distributors (1)",
-      "pct": 0.78125,
+      "score": 0.7248512548463628,
+      "n": 15,
+      "mom": 0.12014683792634906,
+      "leaders": "IDEX Corporation, Nordson Corporation, Wabtec, DuPont",
+      "labels": "Industrial Machinery & Supplies & Components (6), Electrical Components & Equipment (3), Industrial Conglomerates (1)",
+      "pct": 0.7666666666666667,
       "rank": 8,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.7528837965456839,
-      "n": 7,
-      "mom": 0.035764076343824724,
-      "leaders": "Centene Corporation, Humana, DaVita, UnitedHealth Group",
-      "labels": "Managed Health Care (4), Health Care Services (3)",
-      "pct": 0.75,
-      "rank": 9,
-      "of": 32
-    },
-    {
-      "score": 0.6482056274103092,
-      "n": 24,
-      "mom": 0.291352542547612,
-      "leaders": "Sandisk, Micron Technology, Advanced Micro Devices, Seagate Technology",
-      "labels": "Semiconductors (6), Semiconductor Materials & Equipment (5), Communications Equipment (4)",
-      "pct": 0.71875,
-      "rank": 10,
-      "of": 32
-    },
-    {
-      "score": 0.6304011152050989,
+      "score": 0.6462589255430969,
       "n": 26,
-      "mom": 0.07730681415154339,
-      "leaders": "Consolidated Edison, Pinnacle West Capital, Evergy, Entergy",
+      "mom": 0.060170241873109265,
+      "leaders": "Consolidated Edison, Evergy, Pinnacle West Capital, Entergy",
       "labels": "Electric Utilities (13), Multi-Utilities (12), Gas Utilities (1)",
-      "pct": 0.6875,
-      "rank": 11,
-      "of": 32
+      "pct": 0.7333333333333333,
+      "rank": 9,
+      "of": 30
     },
     {
-      "score": 0.6037349988928908,
+      "score": 0.5843314931344021,
+      "n": 9,
+      "mom": 0.08315176160255477,
+      "leaders": "Targa Resources, Oneok, Kinder Morgan, Schlumberger",
+      "labels": "Oil & Gas Storage & Transportation (4), Oil & Gas Exploration & Production (3), Oil & Gas Equipment & Services (2)",
+      "pct": 0.7,
+      "rank": 10,
+      "of": 30
+    },
+    {
+      "score": 0.5625473180945417,
       "n": 11,
-      "mom": 0.12232967998148592,
+      "mom": 0.10057332087928517,
       "leaders": "CSX Corporation, FedEx, Union Pacific Corporation, Expeditors International",
       "labels": "Air Freight & Logistics (4), Rail Transportation (3), Cargo Ground Transportation (3)",
-      "pct": 0.65625,
+      "pct": 0.6666666666666666,
+      "rank": 11,
+      "of": 30
+    },
+    {
+      "score": 0.4931468318664898,
+      "n": 10,
+      "mom": -0.008287039612147884,
+      "leaders": "Franklin Resources, State Street Corporation, BNY Mellon, Northern Trust",
+      "labels": "Asset Management & Custody Banks (5), Diversified Banks (3), Investment Banking & Brokerage (2)",
+      "pct": 0.6333333333333333,
       "rank": 12,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.5797072555877315,
-      "n": 11,
-      "mom": 0.08002706284097938,
-      "leaders": "W. W. Grainger, Fastenal, Deere & Company, Fortive",
-      "labels": "Industrial Machinery & Supplies & Components (6), Trading Companies & Distributors (2), Agricultural & Farm Machinery (1)",
-      "pct": 0.625,
+      "score": 0.4614050351995683,
+      "n": 13,
+      "mom": 0.0616960689584336,
+      "leaders": "Fastenal, Packaging Corporation of America, Fortive, Illinois Tool Works",
+      "labels": "Industrial Machinery & Supplies & Components (4), Building Products (2), Trading Companies & Distributors (2)",
+      "pct": 0.6,
       "rank": 13,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.5460786026967943,
-      "n": 6,
-      "mom": 0.14575754878570946,
-      "leaders": "Cboe Global Markets, Casey's, CME Group, American Tower",
-      "labels": "Telecom Tower REITs (3), Financial Exchanges & Data (2), Food Retail (1)",
-      "pct": 0.59375,
+      "score": 0.4040391419641056,
+      "n": 46,
+      "mom": 0.130166414872246,
+      "leaders": "Sandisk, Micron Technology, Advanced Micro Devices, Dell Technologies",
+      "labels": "Semiconductors (7), Technology Hardware, Storage & Peripherals (7), Semiconductor Materials & Equipment (5)",
+      "pct": 0.5666666666666667,
       "rank": 14,
-      "of": 32
+      "of": 30
     },
     {
-      "score": 0.514018988420436,
-      "n": 21,
-      "mom": 0.1398658269833042,
-      "leaders": "Simon Property Group, Kimco Realty, Welltower, Hasbro",
-      "labels": "Multi-Family Residential REITs (5), Retail REITs (5), Health Care REITs (3)",
-      "pct": 0.5625,
+      "score": 0.40359173390365566,
+      "n": 11,
+      "mom": 0.07736724906092607,
+      "leaders": "Texas Instruments, Deere & Company, Analog Devices, Skyworks Solutions",
+      "labels": "Semiconductors (7), Specialty Chemicals (1), Agricultural & Farm Machinery (1)",
+      "pct": 0.5333333333333333,
       "rank": 15,
-      "of": 32
+      "of": 30
     }
   ],
   "universe_detail": {
@@ -683,139 +683,139 @@
   "strategy": {
     "score": "trend_200",
     "pot": 10000.0,
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "last_check": "2026-12-11",
     "is_check_day": false,
     "market_on": false,
-    "spy_vs_200d": -0.04894781934201653,
+    "spy_vs_200d": -0.06107783506576203,
     "holdings": [],
     "tracker_value": 0.0,
     "bond_value": 10000.0,
     "total_value": 10000.0,
-    "replay_total": 6949.350707418743,
+    "replay_total": 6971.045327648843,
     "this_week": [
       [
         "2026-12-11",
         "SELL (market switch off)",
         "MRNA",
-        992.8985153438782
+        989.8085115919329
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "OKTA",
-        915.193414143053
+        912.3452367716947
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "CRL",
-        961.2408815213198
+        958.2493996281321
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "CRWD",
-        926.7052809876196
+        923.821277485804
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "BBY",
-        988.5815652771657
+        985.5049963241419
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "REGN",
-        1093.627350233837
+        1090.2238678403899
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "RVTY",
-        1002.9713988328741
+        999.8500472167785
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "ROP",
-        1015.9222490330117
+        1012.7605930201516
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "PTC",
-        1067.7256498335619
+        1064.4027762336436
       ],
       [
         "2026-12-11",
         "SELL (market switch off)",
         "ADP",
-        1040.384966077716
+        1037.147179537634
       ],
       [
         "2026-12-11",
         "MOVE ALL TO BONDS",
         "",
-        9989.422454372758
+        9958.334329668403
       ]
     ],
     "this_week_detail": [
       {
         "action": "SELL (market switch off)",
         "ticker": "MRNA",
-        "value": 992.8985153438782
+        "value": 989.8085115919329
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "OKTA",
-        "value": 915.193414143053
+        "value": 912.3452367716947
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "CRL",
-        "value": 961.2408815213198
+        "value": 958.2493996281321
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "CRWD",
-        "value": 926.7052809876196
+        "value": 923.821277485804
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "BBY",
-        "value": 988.5815652771657
+        "value": 985.5049963241419
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "REGN",
-        "value": 1093.627350233837
+        "value": 1090.2238678403899
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "RVTY",
-        "value": 1002.9713988328741
+        "value": 999.8500472167785
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "ROP",
-        "value": 1015.9222490330117
+        "value": 1012.7605930201516
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "PTC",
-        "value": 1067.7256498335619
+        "value": 1064.4027762336436
       },
       {
         "action": "SELL (market switch off)",
         "ticker": "ADP",
-        "value": 1040.384966077716
+        "value": 1037.147179537634
       },
       {
         "action": "MOVE ALL TO BONDS",
         "ticker": "",
-        "value": 9989.422454372758
+        "value": 9958.334329668403
       }
     ],
     "setup": {
@@ -832,11 +832,11 @@
       "invested": 10000.0,
       "charges": 0.0,
       "deposit": 10000.0,
-      "usd_per_gbp": 1.2850167751312256
+      "usd_per_gbp": 1.2852314710617065
     },
-    "usd_per_gbp": 1.2850167751312256,
+    "usd_per_gbp": 1.2852314710617065,
     "fx_source": "Yahoo Finance",
-    "fx_date": "2026-12-14",
+    "fx_date": "2026-12-15",
     "broker": "Trading 212",
     "deal": 0.0,
     "recent": [
@@ -974,30 +974,30 @@
       }
     ],
     "replay_from": "2026-09-11",
-    "replay_vs_spy": -0.26677477495235813,
+    "replay_vs_spy": -0.2522293676971633,
     "replay_value_start": 10000.0,
-    "replay_value_now": 6949.350707418743,
-    "spy_since_replay": -0.03829015430576754
+    "replay_value_now": 6971.045327648843,
+    "spy_since_replay": -0.050666099537952314
   },
   "strategy_md": [
     "## \u25b6 THE STRATEGY \u2014 what to do\n",
     "_Momentum stocks held under commit rules, with the market switch. The only stock picker to beat the S&P 500 in both halves of 1997\u20132026 after HL costs and survive the stress tests (20 of 20 variations at a \u00a3100k pot; 15 of 20 at \u00a310k). Rules are checked on the last trading day of each week; nothing happens between checks except the market switch._\n",
-    "**Market switch: OFF \u2014 everything in bonds** (S&P 500 -4.9% vs its 200-day average)\n",
-    "**Exchange rate: \u00a31 = $1.2850** (Yahoo Finance, rate of 2026-12-14). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
+    "**Market switch: OFF \u2014 everything in bonds** (S&P 500 -6.1% vs its 200-day average)\n",
+    "**Exchange rate: \u00a31 = $1.2852** (Yahoo Finance, rate of 2026-12-15). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
     "### Last check: 2026-12-11. Actions from that check (nothing new until the next weekly check):\n",
     "| Action | Stock | Amount |",
     "|---|---|---|",
-    "| **SELL (market switch off)** | MRNA | \u00a3993 |",
-    "| **SELL (market switch off)** | OKTA | \u00a3915 |",
-    "| **SELL (market switch off)** | CRL | \u00a3961 |",
-    "| **SELL (market switch off)** | CRWD | \u00a3927 |",
-    "| **SELL (market switch off)** | BBY | \u00a3989 |",
-    "| **SELL (market switch off)** | REGN | \u00a31,094 |",
-    "| **SELL (market switch off)** | RVTY | \u00a31,003 |",
-    "| **SELL (market switch off)** | ROP | \u00a31,016 |",
-    "| **SELL (market switch off)** | PTC | \u00a31,068 |",
-    "| **SELL (market switch off)** | ADP | \u00a31,040 |",
-    "| **MOVE ALL TO BONDS** | \u2014 | \u00a39,989 |",
+    "| **SELL (market switch off)** | MRNA | \u00a3990 |",
+    "| **SELL (market switch off)** | OKTA | \u00a3912 |",
+    "| **SELL (market switch off)** | CRL | \u00a3958 |",
+    "| **SELL (market switch off)** | CRWD | \u00a3924 |",
+    "| **SELL (market switch off)** | BBY | \u00a3986 |",
+    "| **SELL (market switch off)** | REGN | \u00a31,090 |",
+    "| **SELL (market switch off)** | RVTY | \u00a31,000 |",
+    "| **SELL (market switch off)** | ROP | \u00a31,013 |",
+    "| **SELL (market switch off)** | PTC | \u00a31,064 |",
+    "| **SELL (market switch off)** | ADP | \u00a31,037 |",
+    "| **MOVE ALL TO BONDS** | \u2014 | \u00a39,958 |",
     "\n_Buys are paid for by selling the same amount of your S&P 500 tracker; sales go back into the tracker._\n",
     "### Holdings (\u00a310,000 pot, as the rules would hold it today)\n",
     "| Stock | Bought | Gain since | Value | Share of pot | Weeks weak (3 = SELL) |",
@@ -1009,80 +1009,80 @@
     "| Bond fund | \u00a310,000 | \u00a30.00 | \u2014 | \u2014 | \u2014 |",
     "\n**On deck** (in the top 5%, not yet confirmed \u2014 a BUY if still there at 3 weekly checks): PANW (2 of 3), A (2 of 3), TGT (2 of 3), LH (2 of 3), GEN (1 of 3), BIIB (1 of 3), FTNT (1 of 3), DLTR (1 of 3), CDW (1 of 3), ACN (1 of 3)",
     "\n**Recent actions:** 2026-12-11 SELL (market switch off) CRWD; 2026-12-11 SELL (market switch off) BBY; 2026-12-11 SELL (market switch off) REGN; 2026-12-11 SELL (market switch off) RVTY; 2026-12-11 SELL (market switch off) ROP; 2026-12-11 SELL (market switch off) PTC; 2026-12-11 SELL (market switch off) ADP; 2026-12-11 MOVE ALL TO BONDS",
-    "\n**Live record since 2026-09-25:** \u00a310,000 would now be \u00a36,735 (-32.6%).",
+    "\n**Live record since 2026-09-25:** \u00a310,000 would now be \u00a36,756 (-32.4%).",
     "\n**Trust checks (validation of 2026-12-02, \u00a310,000 pot): 5 of 5 passed.** Cleared for consideration \u2014 watch the live record.",
     ""
   ],
   "paper_md": [
-    "## \ud83e\uddea Paper test \u2014 day 55 of about 65 (started 2026-09-28, ends 2026-12-28)\n",
+    "## \ud83e\uddea Paper test \u2014 day 56 of about 65 (started 2026-09-28, ends 2026-12-28)\n",
     "Pretend money, real prices, rules fixed in advance. Values after each broker's charges, in pounds at each day's pound/dollar rate (the S&P 500 tracker too).\n",
     "| Account | Started | Now | Change | vs S&P 500 tracker (same money) |",
     "|---|---|---|---|---|",
-    "| Hargreaves Lansdown | \u00a310,000 | \u00a36,184 | -38.2% | -31.9% (\u2212\u00a33,194) |",
-    "| Trading 212 | \u00a310,000 | \u00a36,743 | -32.6% | -26.4% (\u2212\u00a32,635) |",
-    "| Interactive Brokers | \u00a310,000 | \u00a36,713 | -32.9% | -26.7% (\u2212\u00a32,665) |",
-    "| *S&P 500 tracker* | \u00a310,000 | \u00a39,378 | -6.2% | \u2014 |",
-    "| Hargreaves Lansdown | \u00a3100,000 | \u00a365,305 | -34.7% | -28.5% (\u2212\u00a328,477) |",
-    "| Trading 212 | \u00a3100,000 | \u00a367,429 | -32.6% | -26.4% (\u2212\u00a326,353) |",
-    "| Interactive Brokers | \u00a3100,000 | \u00a367,651 | -32.3% | -26.1% (\u2212\u00a326,131) |",
-    "| *S&P 500 tracker* | \u00a3100,000 | \u00a393,782 | -6.2% | \u2014 |",
+    "| Hargreaves Lansdown | \u00a310,000 | \u00a36,331 | -36.7% | -29.3% (\u2212\u00a32,926) |",
+    "| Trading 212 | \u00a310,000 | \u00a36,896 | -31.0% | -23.6% (\u2212\u00a32,361) |",
+    "| Interactive Brokers | \u00a310,000 | \u00a36,867 | -31.3% | -23.9% (\u2212\u00a32,391) |",
+    "| *S&P 500 tracker* | \u00a310,000 | \u00a39,258 | -7.4% | \u2014 |",
+    "| Hargreaves Lansdown | \u00a3100,000 | \u00a366,805 | -33.2% | -25.8% (\u2212\u00a325,770) |",
+    "| Trading 212 | \u00a3100,000 | \u00a368,964 | -31.0% | -23.6% (\u2212\u00a323,611) |",
+    "| Interactive Brokers | \u00a3100,000 | \u00a369,192 | -30.8% | -23.4% (\u2212\u00a323,383) |",
+    "| *S&P 500 tracker* | \u00a3100,000 | \u00a392,575 | -7.4% | \u2014 |",
     "\nDaily history: data/paper_test.csv\n",
     "### UK tax so far (if held outside an ISA)\n",
     "| Account | Gains taken (realised) | Tax this year at 18% / 24% | Pay by | Gain not yet taken |",
     "|---|---|---|---|---|",
-    "| Hargreaves Lansdown \u00a310,000 | \u2212\u00a33,979 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a36 |",
-    "| Hargreaves Lansdown \u00a3100,000 | \u2212\u00a335,630 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a36 |",
-    "| Trading 212 \u00a310,000 | \u2212\u00a33,272 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a30 |",
-    "| Trading 212 \u00a3100,000 | \u2212\u00a332,721 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a30 |",
-    "| Interactive Brokers \u00a310,000 | \u2212\u00a33,299 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a31 |",
-    "| Interactive Brokers \u00a3100,000 | \u2212\u00a332,388 | \u00a30 / \u00a30 | 31 Jan 2028 | \u2212\u00a31 |",
+    "| Hargreaves Lansdown \u00a310,000 | \u2212\u00a33,875 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a337 |",
+    "| Hargreaves Lansdown \u00a3100,000 | \u2212\u00a334,580 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a3444 |",
+    "| Trading 212 \u00a310,000 | \u2212\u00a33,165 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a347 |",
+    "| Trading 212 \u00a3100,000 | \u2212\u00a331,651 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a3465 |",
+    "| Interactive Brokers \u00a310,000 | \u2212\u00a33,192 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a345 |",
+    "| Interactive Brokers \u00a3100,000 | \u2212\u00a331,314 | \u00a30 / \u00a30 | 31 Jan 2028 | \u00a3466 |",
     "\n_First \u00a33,000 of net gains each tax year is tax-free. Nothing is paid until 31 January after the tax year ends. In a Stocks & Shares ISA none of this is taxed. Estimate, not tax advice._\n"
   ],
   "paper_rows": {
-    "day": 55,
+    "day": 56,
     "start": "28 Sep 2026",
     "pots": {
       "10000": [
         [
           "Hargreaves Lansdown",
-          6184.04,
-          -3194.169999999999
+          6331.48,
+          -2926.040000000001
         ],
         [
           "Trading 212",
-          6742.93,
-          -2635.279999999999
+          6896.42,
+          -2361.1000000000004
         ],
         [
           "Interactive Brokers",
-          6713.09,
-          -2665.119999999999
+          6866.83,
+          -2390.6900000000005
         ],
         [
           "S&P 500 tracker",
-          9378.21,
+          9257.52,
           null
         ]
       ],
       "100000": [
         [
           "Hargreaves Lansdown",
-          65305.02,
-          -28477.060000000005
+          66805.49,
+          -25769.73999999999
         ],
         [
           "Trading 212",
-          67429.26,
-          -26352.820000000007
+          68964.25,
+          -23610.979999999996
         ],
         [
           "Interactive Brokers",
-          67650.91,
-          -26131.17
+          69191.95,
+          -23383.28
         ],
         [
           "S&P 500 tracker",
-          93782.08,
+          92575.23,
           null
         ]
       ]
@@ -1092,114 +1092,114 @@
         "years": [
           {
             "tax_year": "2026/27",
-            "gains": 161.57636148183076,
-            "losses": 4140.959986227873,
-            "net": -3979.383624746042,
+            "gains": 164.54499731543103,
+            "losses": 4039.1785365632827,
+            "net": -3874.633539247852,
             "taxable": 0.0,
             "tax_basic": 0.0,
             "tax_higher": 0.0,
             "due": "31 Jan 2028",
-            "losses_carried": 3979.383624746042,
+            "losses_carried": 3874.633539247852,
             "sales": 37
           }
         ],
-        "realised": -3979.383624746042,
-        "unrealised": -6.072853368756114,
+        "realised": -3874.633539247852,
+        "unrealised": 36.6147142073678,
         "sales": 37
       },
       "Hargreaves Lansdown \u00a3100,000": {
         "years": [
           {
             "tax_year": "2026/27",
-            "gains": 2199.3057589551554,
-            "losses": 37829.19096584252,
-            "net": -35629.88520688737,
+            "gains": 2229.6746384836124,
+            "losses": 36809.9512002019,
+            "net": -34580.27656171828,
             "taxable": 0.0,
             "tax_basic": 0.0,
             "tax_higher": 0.0,
             "due": "31 Jan 2028",
-            "losses_carried": 35629.88520688737,
+            "losses_carried": 34580.27656171828,
             "sales": 37
           }
         ],
-        "realised": -35629.88520688736,
-        "unrealised": -6.2799308960093185,
+        "realised": -34580.27656171828,
+        "unrealised": 444.1748728930834,
         "sales": 37
       },
       "Trading 212 \u00a310,000": {
         "years": [
           {
             "tax_year": "2026/27",
-            "gains": 261.1525836384417,
-            "losses": 3533.2267714261093,
-            "net": -3272.0741877876676,
+            "gains": 264.6872109687147,
+            "losses": 3429.7633853493153,
+            "net": -3165.0761743806006,
             "taxable": 0.0,
             "tax_basic": 0.0,
             "tax_higher": 0.0,
             "due": "31 Jan 2028",
-            "losses_carried": 3272.0741877876676,
+            "losses_carried": 3165.0761743806006,
             "sales": 37
           }
         ],
-        "realised": -3272.0741877876676,
-        "unrealised": 0.0,
+        "realised": -3165.0761743806006,
+        "unrealised": 46.50117136173867,
         "sales": 37
       },
       "Trading 212 \u00a3100,000": {
         "years": [
           {
             "tax_year": "2026/27",
-            "gains": 2611.5258363844177,
-            "losses": 35332.267714261085,
-            "net": -32720.741877876666,
+            "gains": 2646.8721096871614,
+            "losses": 34297.633853493164,
+            "net": -31650.761743806004,
             "taxable": 0.0,
             "tax_basic": 0.0,
             "tax_higher": 0.0,
             "due": "31 Jan 2028",
-            "losses_carried": 32720.741877876666,
+            "losses_carried": 31650.761743806004,
             "sales": 37
           }
         ],
-        "realised": -32720.741877876662,
-        "unrealised": 0.0,
+        "realised": -31650.761743806,
+        "unrealised": 465.011713617394,
         "sales": 37
       },
       "Interactive Brokers \u00a310,000": {
         "years": [
           {
             "tax_year": "2026/27",
-            "gains": 237.77835877312486,
-            "losses": 3536.7751113226595,
-            "net": -3298.996752549535,
+            "gains": 241.58407648413765,
+            "losses": 3433.1422741647384,
+            "net": -3191.5581976806006,
             "taxable": 0.0,
             "tax_basic": 0.0,
             "tax_higher": 0.0,
             "due": "31 Jan 2028",
-            "losses_carried": 3298.996752549535,
+            "losses_carried": 3191.5581976806006,
             "sales": 35
           }
         ],
-        "realised": -3298.996752549534,
-        "unrealised": -0.9181363430188867,
+        "realised": -3191.558197680601,
+        "unrealised": 45.38337138051702,
         "sales": 35
       },
       "Interactive Brokers \u00a3100,000": {
         "years": [
           {
             "tax_year": "2026/27",
-            "gains": 2671.8393746651327,
-            "losses": 35060.00888747608,
-            "net": -32388.169512810942,
+            "gains": 2708.5971060678194,
+            "losses": 34022.272618447416,
+            "net": -31313.675512379596,
             "taxable": 0.0,
             "tax_basic": 0.0,
             "tax_higher": 0.0,
             "due": "31 Jan 2028",
-            "losses_carried": 32388.169512810942,
+            "losses_carried": 31313.675512379596,
             "sales": 37
           }
         ],
-        "realised": -32388.169512810935,
-        "unrealised": -0.9226695331017254,
+        "realised": -31313.675512379603,
+        "unrealised": 465.62436211502063,
         "sales": 37
       }
     },
@@ -1209,117 +1209,117 @@
         "rows": [
           [
             "MRNA",
-            999.9580856028864,
-            16.949580856028888
+            1003.3463833579863,
+            16.98346383357989
           ],
           [
             "DELL",
-            973.2175228522668,
-            16.682175228522738
+            976.5152118208159,
+            16.715152118208152
           ],
           [
             "OKTA",
-            1044.1682146693113,
-            17.391682146693256
+            1047.7063157843972,
+            17.42706315784403
           ],
           [
             "HPE",
-            1003.1030635660536,
-            16.981030635660545
+            1006.5020178895895,
+            17.015020178895952
           ],
           [
             "AMD",
-            971.6859840744102,
-            16.66685984074411
+            974.9784835160407,
+            16.69978483516047
+          ],
+          [
+            "ILMN",
+            1018.6016811872397,
+            17.136016811872537
           ],
           [
             "CRWD",
-            1036.5352946170253,
-            17.31535294617038
+            1040.0475320421722,
+            17.350475320421765
           ],
           [
             "MU",
-            981.7085082707813,
-            16.76708508270781
+            985.0349684320897,
+            16.800349684320963
           ],
           [
             "MRVL",
-            969.4294268975171,
-            16.644294268975273
+            972.7142801310447,
+            16.677142801310538
           ],
           [
             "SNDK",
-            971.262062828604,
-            16.66262062828605
-          ],
-          [
-            "TWLO",
-            1048.9318366211423,
-            17.43931836621141
+            974.5531258386218,
+            16.695531258386268
           ],
           [
             "S&P 500 tracker",
-            1.205472009527291e-12,
+            1.2095566788374593e-12,
             6.95
           ]
         ]
       },
       "Hargreaves Lansdown \u00a3100,000": {
-        "deposit": 100948.13153976318,
+        "deposit": 100948.54490174347,
         "rows": [
           [
             "MRNA",
-            9999.580856028864,
-            94.44685642021796
+            10033.463833579863,
+            94.61731916790086
           ],
           [
             "DELL",
-            9732.175228522668,
-            92.44131421392012
+            9765.15211820816,
+            92.68864088656119
           ],
           [
             "OKTA",
-            10441.682146693114,
-            96.65841073346564
+            10477.063157843973,
+            96.83531578921975
           ],
           [
             "HPE",
-            10031.030635660536,
-            94.60515317830323
+            10065.020178895895,
+            94.77510089447969
           ],
           [
             "AMD",
-            9716.859840744102,
-            92.3264488055811
+            9749.784835160406,
+            92.57338626370438
+          ],
+          [
+            "ILMN",
+            10186.016811872398,
+            95.38008405936307
           ],
           [
             "CRWD",
-            10365.352946170253,
-            96.27676473085194
+            10400.475320421721,
+            96.45237660211023
           ],
           [
             "MU",
-            9817.085082707814,
-            93.07813812030872
+            9850.349684320898,
+            93.32762263240693
           ],
           [
             "MRVL",
-            9694.294268975173,
-            92.15720701731516
+            9727.142801310447,
+            92.40357100982874
           ],
           [
             "SNDK",
-            9712.62062828604,
-            92.29465471214644
-          ],
-          [
-            "TWLO",
-            10489.318366211424,
-            96.89659183105869
+            9745.531258386218,
+            92.54148443789745
           ],
           [
             "S&P 500 tracker",
-            1.205472009527291e-11,
+            1.2095566788374594e-11,
             6.95
           ]
         ]
@@ -1329,57 +1329,57 @@
         "rows": [
           [
             "MRNA",
-            999.9580856028864,
-            1.4999371284043264
+            1003.3463833579863,
+            1.505019575036954
           ],
           [
             "DELL",
-            973.2175228522668,
-            1.4598262842783924
+            976.5152118208159,
+            1.4647728177312729
           ],
           [
             "OKTA",
-            1044.1682146693113,
-            1.5662523220039475
+            1047.7063157843972,
+            1.5715594736766434
           ],
           [
             "HPE",
-            1003.1030635660536,
-            1.5046545953490522
+            1006.5020178895895,
+            1.5097530268343462
           ],
           [
             "AMD",
-            971.6859840744102,
-            1.4575289761115755
+            974.9784835160407,
+            1.4624677252741094
+          ],
+          [
+            "ILMN",
+            1018.6016811872397,
+            1.5279025217809021
           ],
           [
             "CRWD",
-            1036.5352946170253,
-            1.5548029419255727
+            1040.0475320421722,
+            1.5600712980633489
           ],
           [
             "MU",
-            981.7085082707813,
-            1.4725627624061417
+            985.0349684320897,
+            1.4775524526481831
           ],
           [
             "MRVL",
-            969.4294268975171,
-            1.4541441403463296
+            972.7142801310447,
+            1.4590714201965511
           ],
           [
             "SNDK",
-            971.262062828604,
-            1.4568930942429006
-          ],
-          [
-            "TWLO",
-            1048.9318366211423,
-            1.5733977549316478
+            974.5531258386218,
+            1.4618296887579163
           ],
           [
             "S&P 500 tracker",
-            1.205472009527291e-12,
+            1.2095566788374593e-12,
             0.0
           ]
         ]
@@ -1389,117 +1389,117 @@
         "rows": [
           [
             "MRNA",
-            9999.580856028864,
-            14.999371284044173
+            10033.463833579863,
+            15.050195750369312
           ],
           [
             "DELL",
-            9732.175228522668,
-            14.598262842784607
+            9765.15211820816,
+            14.647728177311365
           ],
           [
             "OKTA",
-            10441.682146693114,
-            15.662523220040384
+            10477.063157843973,
+            15.715594736766434
           ],
           [
             "HPE",
-            10031.030635660536,
-            15.046545953491659
+            10065.020178895895,
+            15.09753026834369
           ],
           [
             "AMD",
-            9716.859840744102,
-            14.575289761116437
+            9749.784835160406,
+            14.624677252741094
+          ],
+          [
+            "ILMN",
+            10186.016811872398,
+            15.279025217809249
           ],
           [
             "CRWD",
-            10365.352946170253,
-            15.548029419254817
+            10400.475320421721,
+            15.600712980633034
           ],
           [
             "MU",
-            9817.085082707814,
-            14.725627624062327
+            9850.349684320898,
+            14.775524526481604
           ],
           [
             "MRVL",
-            9694.294268975173,
-            14.541441403462159
+            9727.142801310447,
+            14.590714201965966
           ],
           [
             "SNDK",
-            9712.62062828604,
-            14.568930942428779
-          ],
-          [
-            "TWLO",
-            10489.318366211424,
-            15.733977549316478
+            9745.531258386218,
+            14.618296887580073
           ],
           [
             "S&P 500 tracker",
-            1.205472009527291e-11,
+            1.2095566788374594e-11,
             0.0
           ]
         ]
       },
       "Interactive Brokers \u00a310,000": {
-        "deposit": 10014.000000000002,
+        "deposit": 10014.0,
         "rows": [
           [
             "MRNA",
-            999.9580856028864,
-            1.2999874256809107
+            1003.3463833579863,
+            1.3010039150074135
           ],
           [
             "DELL",
-            973.2175228522668,
-            1.291965256855633
+            976.5152118208159,
+            1.2929545635462318
           ],
           [
             "OKTA",
-            1044.1682146693113,
-            1.3132504644008804
+            1047.7063157843972,
+            1.3143118947352832
           ],
           [
             "HPE",
-            1003.1030635660536,
-            1.300930919069856
+            1006.5020178895895,
+            1.3019506053668692
           ],
           [
             "AMD",
-            971.6859840744102,
-            1.2915057952222924
+            974.9784835160407,
+            1.2924935450548674
+          ],
+          [
+            "ILMN",
+            1018.6016811872397,
+            1.3055805043561577
           ],
           [
             "CRWD",
-            1036.5352946170253,
-            1.3109605883851145
+            1040.0475320421722,
+            1.3120142596126243
           ],
           [
             "MU",
-            981.7085082707813,
-            1.294512552481251
+            985.0349684320897,
+            1.2955104905296366
           ],
           [
             "MRVL",
-            969.4294268975171,
-            1.290828828069266
+            972.7142801310447,
+            1.291814284039333
           ],
           [
             "SNDK",
-            971.262062828604,
-            1.2913786188486256
-          ],
-          [
-            "TWLO",
-            1048.9318366211423,
-            1.314679550986284
+            974.5531258386218,
+            1.2923659377515833
           ],
           [
             "S&P 500 tracker",
-            1.205472009527291e-12,
+            1.2095566788374593e-12,
             1.0
           ]
         ]
@@ -1509,57 +1509,57 @@
         "rows": [
           [
             "MRNA",
-            9999.580856028864,
-            3.999874256809562
+            10033.463833579863,
+            4.01003915007459
           ],
           [
             "DELL",
-            9732.175228522668,
-            3.9196525685565575
+            9765.15211820816,
+            3.9295456354630005
           ],
           [
             "OKTA",
-            10441.682146693114,
-            4.1325046440088045
+            10477.063157843973,
+            4.143118947353287
           ],
           [
             "HPE",
-            10031.030635660536,
-            4.009309190698332
+            10065.020178895895,
+            4.01950605366801
           ],
           [
             "AMD",
-            9716.859840744102,
-            3.9150579522229236
+            9749.784835160406,
+            3.924935450548219
+          ],
+          [
+            "ILMN",
+            10186.016811872398,
+            4.055805043561122
           ],
           [
             "CRWD",
-            10365.352946170253,
-            4.109605883850236
+            10400.475320421721,
+            4.120142596126243
           ],
           [
             "MU",
-            9817.085082707814,
-            3.945125524813193
+            9850.349684320898,
+            3.9551049052970484
           ],
           [
             "MRVL",
-            9694.294268975173,
-            3.9082882806924317
+            9727.142801310447,
+            3.918142840393557
           ],
           [
             "SNDK",
-            9712.62062828604,
-            3.9137861884864833
-          ],
-          [
-            "TWLO",
-            10489.318366211424,
-            4.146795509863296
+            9745.531258386218,
+            3.923659377516742
           ],
           [
             "S&P 500 tracker",
-            1.205472009527291e-11,
+            1.2095566788374594e-11,
             1.0
           ]
         ]
