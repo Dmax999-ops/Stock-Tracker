@@ -1,20 +1,20 @@
-# Daily plan — 2026-12-18
+# Daily plan — 2026-12-21
 
-_Generated 2026-12-18 22:16 UTC from closing prices of 2026-12-18. Tested rules, not personal financial advice._
+_Generated 2026-12-21 22:16 UTC from closing prices of 2026-12-21. Tested rules, not personal financial advice._
 
 ## Market: **RISK OFF — cash**
 
-S&P 500 -0.9% vs its 200-day average, +9.5% over 12 months.
+S&P 500 -0.1% vs its 200-day average, +9.7% over 12 months.
 
 ## ▶ THE STRATEGY — what to do
 
 _Momentum stocks held under commit rules, with the market switch. The only stock picker to beat the S&P 500 in both halves of 1997–2026 after HL costs and survive the stress tests (20 of 20 variations at a £100k pot; 15 of 20 at £10k). Rules are checked on the last trading day of each week; nothing happens between checks except the market switch._
 
-**Market switch: OFF — everything in bonds** (S&P 500 -0.9% vs its 200-day average)
+**Market switch: OFF — everything in bonds** (S&P 500 -0.1% vs its 200-day average)
 
-**Exchange rate: £1 = $1.2770** (Yahoo Finance, rate of 2026-12-18). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
+**Exchange rate: £1 = $1.2777** (Yahoo Finance, rate of 2026-12-21). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
 
-### Today is a check day. Actions:
+### Last check: 2026-12-18. Actions from that check (nothing new until the next weekly check):
 
 **No trades. HOLD everything.**
 
@@ -38,20 +38,20 @@ _Momentum stocks held under commit rules, with the market switch. The only stock
 
 **Trust checks (validation of 2026-12-02, £10,000 pot): 5 of 5 passed.** Cleared for consideration — watch the live record.
 
-## 🧪 Paper test — day 59 of about 65 (started 2026-09-28, ends 2026-12-28)
+## 🧪 Paper test — day 60 of about 65 (started 2026-09-28, ends 2026-12-28)
 
 Pretend money, real prices, rules fixed in advance. Values after each broker's charges, in pounds at each day's pound/dollar rate (the S&P 500 tracker too).
 
 | Account | Started | Now | Change | vs S&P 500 tracker (same money) |
 |---|---|---|---|---|
-| Hargreaves Lansdown | £10,000 | £6,286 | -37.1% | -35.6% (−£3,557) |
-| Trading 212 | £10,000 | £6,846 | -31.5% | -30.0% (−£2,996) |
-| Interactive Brokers | £10,000 | £6,817 | -31.8% | -30.3% (−£3,025) |
-| *S&P 500 tracker* | £10,000 | £9,842 | -1.6% | — |
-| Hargreaves Lansdown | £100,000 | £66,320 | -33.7% | -32.1% (−£32,104) |
-| Trading 212 | £100,000 | £68,463 | -31.5% | -30.0% (−£29,961) |
-| Interactive Brokers | £100,000 | £68,690 | -31.3% | -29.7% (−£29,735) |
-| *S&P 500 tracker* | £100,000 | £98,424 | -1.6% | — |
+| Hargreaves Lansdown | £10,000 | £6,286 | -37.1% | -36.4% (−£3,639) |
+| Trading 212 | £10,000 | £6,846 | -31.5% | -30.8% (−£3,078) |
+| Interactive Brokers | £10,000 | £6,817 | -31.8% | -31.1% (−£3,107) |
+| *S&P 500 tracker* | £10,000 | £9,924 | -0.8% | — |
+| Hargreaves Lansdown | £100,000 | £66,320 | -33.7% | -32.9% (−£32,923) |
+| Trading 212 | £100,000 | £68,463 | -31.5% | -30.8% (−£30,780) |
+| Interactive Brokers | £100,000 | £68,690 | -31.3% | -30.6% (−£30,554) |
+| *S&P 500 tracker* | £100,000 | £99,243 | -0.8% | — |
 
 Daily history: data/paper_test.csv
 
@@ -75,20 +75,20 @@ Stocks that move together form a theme, whatever their official industry. This i
 
 | # | Theme (its strongest stocks) | Official labels it spans | Stocks | Median 12m | Score |
 |---|---|---|---|---|---|
-| 1 | Viatris, Moderna, Labcorp, Amgen | Biotechnology (4), Health Care Services (1), Pharmaceuticals (1) | 6 | +50% | 1.54 |
-| 2 | Gilead Sciences, AbbVie, Johnson & Johnson, Merck & Co. | Pharmaceuticals (5), Biotechnology (4) | 9 | +31% | 1.07 |
-| 3 | Quest Diagnostics, West Pharmaceutical Services, Charles River Laboratories, Revvity | Life Sciences Tools & Services (8), Health Care Services (1), Health Care Equipment (1) | 11 | +36% | 1.03 |
-| 4 | Marathon Petroleum, Valero Energy, Phillips 66, APA Corporation | Oil & Gas Exploration & Production (9), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3) | 26 | +26% | 1.00 |
-| 5 | Okta, Inc., CrowdStrike, Palo Alto Networks, Fortinet | Systems Software (4), Application Software (2), Communications Equipment (1) | 8 | +97% | 0.86 |
-| 6 | W. W. Grainger, Cardinal Health, Assurant, Travelers Companies (The) | Property & Casualty Insurance (8), Life & Health Insurance (5), Multi-line Insurance (3) | 23 | +11% | 0.84 |
-| 7 | Dell Technologies, Equinix, Iron Mountain, Hewlett Packard Enterprise | Technology Hardware, Storage & Peripherals (4), Communications Equipment (2), Application Software (2) | 12 | +61% | 0.83 |
-| 8 | Evergy, Consolidated Edison, Pinnacle West Capital, Entergy | Electric Utilities (13), Multi-Utilities (12), Gas Utilities (1) | 26 | +9% | 0.65 |
-| 9 | Nucor, IDEX Corporation, Nordson Corporation, Wabtec | Industrial Machinery & Supplies & Components (6), Electrical Components & Equipment (3), Industrial Conglomerates (2) | 19 | +25% | 0.64 |
-| 10 | SharkNinja, Fastenal, Linde plc, Air Products | Industrial Machinery & Supplies & Components (5), Building Products (3), Industrial Gases (2) | 16 | +11% | 0.62 |
+| 1 | Viatris, Moderna, Gilead Sciences, AbbVie | Biotechnology (8), Pharmaceuticals (6), Managed Health Care (2) | 16 | +32% | 1.05 |
+| 2 | Marathon Petroleum, Valero Energy, Phillips 66, APA Corporation | Oil & Gas Exploration & Production (9), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3) | 26 | +30% | 1.01 |
+| 3 | Quest Diagnostics, West Pharmaceutical Services, Labcorp, Revvity | Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1) | 12 | +39% | 0.95 |
+| 4 | Nucor, IDEX Corporation, Nordson Corporation, Wabtec | Industrial Machinery & Supplies & Components (4), Steel (2), Industrial Conglomerates (1) | 10 | +26% | 0.78 |
+| 5 | Target Corporation, Coca-Cola Company (The), Church & Dwight, J.M. Smucker Company (The) | Household Products (4), Soft Drinks & Non-alcoholic Beverages (4), Distillers & Vintners (2) | 28 | +19% | 0.77 |
+| 6 | CSX Corporation, FedEx, Fastenal, Union Pacific Corporation | Rail Transportation (3), Industrial Machinery & Supplies & Components (3), Air Freight & Logistics (2) | 15 | +18% | 0.68 |
+| 7 | Centene Corporation, Assurant, Travelers Companies (The), Everest Group | Property & Casualty Insurance (8), Life & Health Insurance (5), Multi-line Insurance (3) | 22 | +10% | 0.68 |
+| 8 | Evergy, Pinnacle West Capital, Entergy, Ameren | Electric Utilities (9), Multi-Utilities (8) | 17 | +9% | 0.62 |
+| 9 | Dell Technologies, Equinix, Hewlett Packard Enterprise, Iron Mountain | Technology Hardware, Storage & Peripherals (5), Semiconductors (5), Application Software (3) | 19 | +26% | 0.58 |
+| 10 | Consolidated Edison, Philip Morris International, WEC Energy Group, Duke Energy | Multi-Utilities (4), Electric Utilities (4), Water Utilities (1) | 12 | +10% | 0.57 |
 
 ## Strongest official industries today
 
-Biotechnology +68%, Oil & Gas Refining & Marketing +49%, Information Technology (sector) +37%, Life Sciences Tools & Services +33%, Communications Equipment +27%, Systems Software +27%, Technology Hardware, Storage & Peripherals +25%, Consumer Staples Merchandise Retail +22%, Health Care Distributors +20%, Electronic Equipment & Instruments +19%
+Biotechnology +67%, Oil & Gas Refining & Marketing +53%, Life Sciences Tools & Services +33%, Information Technology (sector) +33%, Systems Software +28%, Communications Equipment +28%, Technology Hardware, Storage & Peripherals +26%, Electronic Equipment & Instruments +19%, Energy (sector) +19%, Health Care Distributors +19%
 
 
 ---
