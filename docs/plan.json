@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-22T22:16:25.360152+00:00",
-  "as_of": "2026-12-22",
+  "generated": "2026-12-23T22:16:23.335347+00:00",
+  "as_of": "2026-12-23",
   "holding_ranks": [],
   "market": {
     "on": false,
-    "spy": 728.7000122070312,
-    "ma200": 732.1696026611328,
-    "vs200": -0.004738779705536822,
-    "ret_12m": 0.0825694653563418
+    "spy": 734.4400024414062,
+    "ma200": 732.1983038330078,
+    "vs200": 0.0030616003842993678,
+    "ret_12m": 0.09109699403631177
   },
   "rebalance_day": true,
   "holdings": [],
@@ -20,220 +20,220 @@
   "top_industries": [
     [
       "Biotechnology",
-      0.6374902283049899
+      0.6311682489888636
     ],
     [
       "Oil & Gas Refining & Marketing",
-      0.5484939494372542
+      0.5481755497942554
     ],
     [
       "SECTOR:Information Technology",
-      0.33543261570564864
+      0.34775319912695407
     ],
     [
       "Life Sciences Tools & Services",
-      0.2887572395544322
+      0.29066313096567137
     ],
     [
       "Systems Software",
-      0.27363974841133104
+      0.27933882965137946
     ],
     [
       "Technology Hardware, Storage & Peripherals",
-      0.22968448228241742
+      0.25659241612363926
     ],
     [
       "Communications Equipment",
-      0.22175847056384343
-    ],
-    [
-      "SECTOR:Energy",
-      0.21312569605289405
+      0.23341375380154886
     ],
     [
       "Oil & Gas Storage & Transportation",
-      0.1895558784288001
+      0.2308719389300101
     ],
     [
-      "Consumer Staples Merchandise Retail",
-      0.18601373513405478
+      "SECTOR:Energy",
+      0.21565768338271551
     ],
     [
       "Health Care Distributors",
-      0.17743799354234002
+      0.2070232451410467
+    ],
+    [
+      "Consumer Staples Merchandise Retail",
+      0.18808305094328334
     ],
     [
       "SECTOR:Health Care",
-      0.16438821082893218
-    ],
-    [
-      "Electronic Equipment & Instruments",
-      0.16272513905723512
-    ],
-    [
-      "Internet Services & Infrastructure",
-      0.159103498118523
+      0.17071262641882057
     ],
     [
       "Health Care REITs",
-      0.1554217450012528
+      0.16987259600925678
+    ],
+    [
+      "Electronic Equipment & Instruments",
+      0.1560764870863661
+    ],
+    [
+      "Internet Services & Infrastructure",
+      0.14868762944706157
     ]
   ],
   "universe": "S&P 500 only",
   "excluded_takeovers": [
     "VFITX"
   ],
-  "themes_total": 30,
+  "themes_total": 31,
   "themes": [
     {
-      "score": 1.453326991688762,
-      "n": 6,
-      "mom": 0.5253809078894521,
-      "leaders": "Marathon Petroleum, Phillips 66, Valero Energy, CVS Health",
-      "labels": "Oil & Gas Refining & Marketing (3), Health Care Services (1), Transaction & Payment Processing Services (1)",
+      "score": 1.3534037845177829,
+      "n": 17,
+      "mom": 0.400275369959171,
+      "leaders": "Marathon Petroleum, Phillips 66, Valero Energy, APA Corporation",
+      "labels": "Oil & Gas Exploration & Production (6), Oil & Gas Refining & Marketing (3), Agricultural Products & Services (2)",
       "pct": 1.0,
       "rank": 1,
-      "of": 30
+      "of": 31
     },
     {
-      "score": 0.9940767522003702,
-      "n": 13,
-      "mom": 0.3085025495190925,
-      "leaders": "Viatris, Johnson & Johnson, AbbVie, Gilead Sciences",
-      "labels": "Biotechnology (7), Pharmaceuticals (6)",
-      "pct": 0.9666666666666667,
+      "score": 0.9937881661837678,
+      "n": 15,
+      "mom": 0.3201721231978176,
+      "leaders": "Viatris, Moderna, Johnson & Johnson, AbbVie",
+      "labels": "Biotechnology (8), Pharmaceuticals (6), Personal Care Products (1)",
+      "pct": 0.967741935483871,
       "rank": 2,
-      "of": 30
+      "of": 31
     },
     {
-      "score": 0.8085056734320286,
-      "n": 9,
-      "mom": 0.7259000265329778,
-      "leaders": "Dell Technologies, Equinix, Hewlett Packard Enterprise, Iron Mountain",
-      "labels": "Technology Hardware, Storage & Peripherals (4), Communications Equipment (2), Data Center REITs (2)",
-      "pct": 0.9333333333333333,
-      "rank": 3,
-      "of": 30
-    },
-    {
-      "score": 0.8026068484006675,
+      "score": 0.8020348101482757,
       "n": 12,
-      "mom": 0.3731568195416871,
+      "mom": 0.37183632909986786,
       "leaders": "Quest Diagnostics, Labcorp, West Pharmaceutical Services, Revvity",
       "labels": "Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1)",
-      "pct": 0.9,
-      "rank": 4,
-      "of": 30
+      "pct": 0.9354838709677419,
+      "rank": 3,
+      "of": 31
     },
     {
-      "score": 0.7753026504000766,
-      "n": 23,
-      "mom": 0.2424144712252172,
-      "leaders": "APA Corporation, Chevron Corporation, Targa Resources, ConocoPhillips",
-      "labels": "Oil & Gas Exploration & Production (9), Oil & Gas Storage & Transportation (4), Oil & Gas Equipment & Services (3)",
-      "pct": 0.8666666666666667,
-      "rank": 5,
-      "of": 30
-    },
-    {
-      "score": 0.7330242575579202,
-      "n": 36,
-      "mom": 0.17971823649841523,
-      "leaders": "Coca-Cola Company (The), Motorola Solutions, Church & Dwight, Costco",
-      "labels": "Soft Drinks & Non-alcoholic Beverages (3), Environmental & Facilities Services (3), Industrial Gases (2)",
-      "pct": 0.8333333333333334,
-      "rank": 6,
-      "of": 30
-    },
-    {
-      "score": 0.6958646241857069,
-      "n": 19,
-      "mom": 0.12279254861199917,
-      "leaders": "Evergy, Consolidated Edison, Duke Energy, WEC Energy Group",
-      "labels": "Electric Utilities (11), Multi-Utilities (7), Gas Utilities (1)",
-      "pct": 0.8,
-      "rank": 7,
-      "of": 30
-    },
-    {
-      "score": 0.6626084587401254,
-      "n": 7,
-      "mom": 0.3809166398935069,
-      "leaders": "Centene Corporation, Humana, DaVita, Casey's",
-      "labels": "Managed Health Care (4), Health Care Services (2), Food Retail (1)",
-      "pct": 0.7666666666666667,
-      "rank": 8,
-      "of": 30
-    },
-    {
-      "score": 0.657006397942931,
-      "n": 18,
-      "mom": 0.09170099105997698,
-      "leaders": "Assurant, Travelers Companies (The), Everest Group, Allstate",
-      "labels": "Property & Casualty Insurance (8), Life & Health Insurance (5), Multi-line Insurance (3)",
-      "pct": 0.7333333333333333,
-      "rank": 9,
-      "of": 30
-    },
-    {
-      "score": 0.5595373334270972,
-      "n": 11,
-      "mom": 0.13068648213059197,
-      "leaders": "W. W. Grainger, Marriott International, Fastenal, Deere & Company",
-      "labels": "Industrial Machinery & Supplies & Components (5), Trading Companies & Distributors (2), Agricultural & Farm Machinery (1)",
-      "pct": 0.7,
-      "rank": 10,
-      "of": 30
-    },
-    {
-      "score": 0.5005734101393708,
-      "n": 11,
-      "mom": 0.23558391508383636,
-      "leaders": "Nucor, IDEX Corporation, Nordson Corporation, Wabtec",
-      "labels": "Industrial Machinery & Supplies & Components (4), Electrical Components & Equipment (2), Steel (2)",
-      "pct": 0.6666666666666666,
-      "rank": 11,
-      "of": 30
-    },
-    {
-      "score": 0.48896986018983774,
+      "score": 0.8006706890352115,
       "n": 21,
-      "mom": 0.11046725626452858,
-      "leaders": "Kimco Realty, Host Hotels & Resorts, Welltower, Public Storage",
-      "labels": "Multi-Family Residential REITs (5), Retail REITs (5), Health Care REITs (3)",
-      "pct": 0.6333333333333333,
-      "rank": 12,
-      "of": 30
+      "mom": 0.1496093577737847,
+      "leaders": "Motorola Solutions, Assurant, Cardinal Health, Travelers Companies (The)",
+      "labels": "Property & Casualty Insurance (8), Life & Health Insurance (4), Multi-line Insurance (3)",
+      "pct": 0.9032258064516129,
+      "rank": 4,
+      "of": 31
     },
     {
-      "score": 0.38405678499086476,
-      "n": 11,
-      "mom": 0.15618974095740634,
-      "leaders": "CSX Corporation, FedEx, Union Pacific Corporation, Expeditors International",
-      "labels": "Air Freight & Logistics (4), Rail Transportation (3), Cargo Ground Transportation (3)",
-      "pct": 0.6,
-      "rank": 13,
-      "of": 30
-    },
-    {
-      "score": 0.24265993495951974,
-      "n": 12,
-      "mom": 0.3641951879532568,
-      "leaders": "Okta, Inc., Palo Alto Networks, CrowdStrike, Fortinet",
-      "labels": "Application Software (5), Systems Software (4), Internet Services & Infrastructure (1)",
-      "pct": 0.5666666666666667,
-      "rank": 14,
-      "of": 30
-    },
-    {
-      "score": 0.23920114935750747,
+      "score": 0.6888036317337545,
       "n": 27,
-      "mom": 0.3754971554307276,
-      "leaders": "Sandisk, Micron Technology, Advanced Micro Devices, Seagate Technology",
-      "labels": "Semiconductors (6), Semiconductor Materials & Equipment (5), Electronic Components (3)",
-      "pct": 0.5333333333333333,
+      "mom": 0.12327112745880342,
+      "leaders": "Roivant Sciences, Evergy, Consolidated Edison, Pinnacle West Capital",
+      "labels": "Electric Utilities (13), Multi-Utilities (12), Gas Utilities (1)",
+      "pct": 0.8709677419354839,
+      "rank": 5,
+      "of": 31
+    },
+    {
+      "score": 0.6827770088128171,
+      "n": 14,
+      "mom": 0.17974112345368676,
+      "leaders": "Host Hotels & Resorts, Marriott International, eBay Inc., McKesson",
+      "labels": "Health Care Distributors (2), Restaurants (2), Hotels, Resorts & Cruise Lines (2)",
+      "pct": 0.8387096774193549,
+      "rank": 6,
+      "of": 31
+    },
+    {
+      "score": 0.5820233932730895,
+      "n": 8,
+      "mom": 0.2817202574085659,
+      "leaders": "Centene Corporation, Humana, DaVita, Casey's",
+      "labels": "Managed Health Care (4), Health Care Services (3), Food Retail (1)",
+      "pct": 0.8064516129032258,
+      "rank": 7,
+      "of": 31
+    },
+    {
+      "score": 0.5497445959876064,
+      "n": 12,
+      "mom": 0.2972474944147484,
+      "leaders": "Targa Resources, Cheniere Energy, Nucor, Oneok",
+      "labels": "Oil & Gas Storage & Transportation (5), Oil & Gas Exploration & Production (3), Oil & Gas Equipment & Services (2)",
+      "pct": 0.7741935483870968,
+      "rank": 8,
+      "of": 31
+    },
+    {
+      "score": 0.4958380434306594,
+      "n": 18,
+      "mom": 0.12515966694824,
+      "leaders": "Kimco Realty, Welltower, Public Storage, Simon Property Group",
+      "labels": "Multi-Family Residential REITs (5), Retail REITs (5), Health Care REITs (3)",
+      "pct": 0.7419354838709677,
+      "rank": 9,
+      "of": 31
+    },
+    {
+      "score": 0.43066536580665876,
+      "n": 15,
+      "mom": 0.7025874288645086,
+      "leaders": "Dell Technologies, Advanced Micro Devices, Hewlett Packard Enterprise, NetApp",
+      "labels": "Semiconductors (5), Technology Hardware, Storage & Peripherals (5), Communications Equipment (2)",
+      "pct": 0.7096774193548387,
+      "rank": 10,
+      "of": 31
+    },
+    {
+      "score": 0.4134224860186418,
+      "n": 35,
+      "mom": 0.11908306572077576,
+      "leaders": "Target Corporation, Coca-Cola Company (The), Church & Dwight, J.M. Smucker Company (The)",
+      "labels": "Packaged Foods & Meats (7), Consumer Staples Merchandise Retail (5), Soft Drinks & Non-alcoholic Beverages (4)",
+      "pct": 0.6774193548387096,
+      "rank": 11,
+      "of": 31
+    },
+    {
+      "score": 0.39692172099313494,
+      "n": 8,
+      "mom": 0.22298349199405076,
+      "leaders": "Nordson Corporation, Equinix, Iron Mountain, Emerson Electric",
+      "labels": "Application Software (2), Data Center REITs (2), Electrical Components & Equipment (1)",
+      "pct": 0.6451612903225806,
+      "rank": 12,
+      "of": 31
+    },
+    {
+      "score": 0.3813738914751678,
+      "n": 11,
+      "mom": 0.169795755556148,
+      "leaders": "CSX Corporation, FedEx, Expeditors International, Union Pacific Corporation",
+      "labels": "Air Freight & Logistics (4), Rail Transportation (3), Cargo Ground Transportation (3)",
+      "pct": 0.6129032258064516,
+      "rank": 13,
+      "of": 31
+    },
+    {
+      "score": 0.32540271161527745,
+      "n": 10,
+      "mom": 0.5671847214992609,
+      "leaders": "Okta, Inc., Palo Alto Networks, CrowdStrike, Fortinet",
+      "labels": "Systems Software (4), Application Software (3), Internet Services & Infrastructure (1)",
+      "pct": 0.5806451612903226,
+      "rank": 14,
+      "of": 31
+    },
+    {
+      "score": 0.2469913860259938,
+      "n": 10,
+      "mom": 0.16025477085613182,
+      "leaders": "Garmin, Baxter International, Edwards Lifesciences, American Tower",
+      "labels": "Health Care Equipment (4), Telecom Tower REITs (3), Technology Distributors (1)",
+      "pct": 0.5483870967741935,
       "rank": 15,
-      "of": 30
+      "of": 31
     }
   ],
   "universe_detail": {
@@ -683,11 +683,11 @@
   "strategy": {
     "score": "trend_200",
     "pot": 10000.0,
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "last_check": "2026-12-18",
     "is_check_day": false,
     "market_on": false,
-    "spy_vs_200d": -0.004738779705536822,
+    "spy_vs_200d": 0.0030616003842993678,
     "holdings": [],
     "tracker_value": 0.0,
     "bond_value": 10000.0,
@@ -709,11 +709,11 @@
       "invested": 10000.0,
       "charges": 0.0,
       "deposit": 10000.0,
-      "usd_per_gbp": 1.2790995836257935
+      "usd_per_gbp": 1.275022268295288
     },
-    "usd_per_gbp": 1.2790995836257935,
+    "usd_per_gbp": 1.275022268295288,
     "fx_source": "Yahoo Finance",
-    "fx_date": "2026-12-22",
+    "fx_date": "2026-12-23",
     "broker": "Trading 212",
     "deal": 0.0,
     "recent": [
@@ -851,16 +851,16 @@
       }
     ],
     "replay_from": "2026-09-11",
-    "replay_vs_spy": -0.3221724158678825,
+    "replay_vs_spy": -0.3334142049168274,
     "replay_value_start": 10000.0,
     "replay_value_now": 6905.962846233781,
-    "spy_since_replay": 0.012768700491260665
+    "spy_since_replay": 0.02401048954020557
   },
   "strategy_md": [
     "## \u25b6 THE STRATEGY \u2014 what to do\n",
     "_Momentum stocks held under commit rules, with the market switch. The only stock picker to beat the S&P 500 in both halves of 1997\u20132026 after HL costs and survive the stress tests (20 of 20 variations at a \u00a3100k pot; 15 of 20 at \u00a310k). Rules are checked on the last trading day of each week; nothing happens between checks except the market switch._\n",
-    "**Market switch: OFF \u2014 everything in bonds** (S&P 500 -0.5% vs its 200-day average)\n",
-    "**Exchange rate: \u00a31 = $1.2791** (Yahoo Finance, rate of 2026-12-22). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
+    "**Market switch: OFF \u2014 everything in bonds** (S&P 500 +0.3% vs its 200-day average)\n",
+    "**Exchange rate: \u00a31 = $1.2750** (Yahoo Finance, rate of 2026-12-23). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
     "### Last check: 2026-12-18. Actions from that check (nothing new until the next weekly check):\n",
     "**No trades. HOLD everything.**\n",
     "### Holdings (\u00a310,000 pot, as the rules would hold it today)\n",
@@ -878,18 +878,18 @@
     ""
   ],
   "paper_md": [
-    "## \ud83e\uddea Paper test \u2014 day 61 of about 65 (started 2026-09-28, ends 2026-12-28)\n",
+    "## \ud83e\uddea Paper test \u2014 day 62 of about 65 (started 2026-09-28, ends 2026-12-28)\n",
     "Pretend money, real prices, rules fixed in advance. Values after each broker's charges, in pounds at each day's pound/dollar rate (the S&P 500 tracker too).\n",
     "| Account | Started | Now | Change | vs S&P 500 tracker (same money) |",
     "|---|---|---|---|---|",
-    "| Hargreaves Lansdown | \u00a310,000 | \u00a36,169 | -38.3% | -37.1% (\u2212\u00a33,707) |",
-    "| Trading 212 | \u00a310,000 | \u00a36,725 | -32.7% | -31.5% (\u2212\u00a33,151) |",
-    "| Interactive Brokers | \u00a310,000 | \u00a36,696 | -33.0% | -31.8% (\u2212\u00a33,180) |",
-    "| *S&P 500 tracker* | \u00a310,000 | \u00a39,876 | -1.2% | \u2014 |",
-    "| Hargreaves Lansdown | \u00a3100,000 | \u00a365,136 | -34.9% | -33.6% (\u2212\u00a333,625) |",
-    "| Trading 212 | \u00a3100,000 | \u00a367,253 | -32.7% | -31.5% (\u2212\u00a331,508) |",
-    "| Interactive Brokers | \u00a3100,000 | \u00a367,474 | -32.5% | -31.3% (\u2212\u00a331,287) |",
-    "| *S&P 500 tracker* | \u00a3100,000 | \u00a398,761 | -1.2% | \u2014 |",
+    "| Hargreaves Lansdown | \u00a310,000 | \u00a36,169 | -38.3% | -38.2% (\u2212\u00a33,817) |",
+    "| Trading 212 | \u00a310,000 | \u00a36,725 | -32.7% | -32.6% (\u2212\u00a33,260) |",
+    "| Interactive Brokers | \u00a310,000 | \u00a36,696 | -33.0% | -32.9% (\u2212\u00a33,290) |",
+    "| *S&P 500 tracker* | \u00a310,000 | \u00a39,986 | -0.1% | \u2014 |",
+    "| Hargreaves Lansdown | \u00a3100,000 | \u00a365,136 | -34.9% | -34.7% (\u2212\u00a334,721) |",
+    "| Trading 212 | \u00a3100,000 | \u00a367,253 | -32.7% | -32.6% (\u2212\u00a332,604) |",
+    "| Interactive Brokers | \u00a3100,000 | \u00a367,474 | -32.5% | -32.4% (\u2212\u00a332,383) |",
+    "| *S&P 500 tracker* | \u00a3100,000 | \u00a399,857 | -0.1% | \u2014 |",
     "\nDaily history: data/paper_test.csv\n",
     "### UK tax so far (if held outside an ISA)\n",
     "| Account | Gains taken (realised) | Tax this year at 18% / 24% | Pay by | Gain not yet taken |",
@@ -903,28 +903,28 @@
     "\n_First \u00a33,000 of net gains each tax year is tax-free. Nothing is paid until 31 January after the tax year ends. In a Stocks & Shares ISA none of this is taxed. Estimate, not tax advice._\n"
   ],
   "paper_rows": {
-    "day": 61,
+    "day": 62,
     "start": "28 Sep 2026",
     "pots": {
       "10000": [
         [
           "Hargreaves Lansdown",
           6168.71,
-          -3707.4000000000005
+          -3817.0299999999997
         ],
         [
           "Trading 212",
           6725.32,
-          -3150.790000000001
+          -3260.42
         ],
         [
           "Interactive Brokers",
           6695.67,
-          -3180.4400000000005
+          -3290.0699999999997
         ],
         [
           "S&P 500 tracker",
-          9876.11,
+          9985.74,
           null
         ]
       ],
@@ -932,21 +932,21 @@
         [
           "Hargreaves Lansdown",
           65136.19,
-          -33624.95
+          -34721.2
         ],
         [
           "Trading 212",
           67253.21,
-          -31507.929999999993
+          -32604.179999999993
         ],
         [
           "Interactive Brokers",
           67474.4,
-          -31286.740000000005
+          -32382.990000000005
         ],
         [
           "S&P 500 tracker",
-          98761.14,
+          99857.39,
           null
         ]
       ]
