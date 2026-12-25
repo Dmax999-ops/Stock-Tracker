@@ -1,6 +1,6 @@
 # Daily plan — 2026-12-24
 
-_Generated 2026-12-24 22:16 UTC from closing prices of 2026-12-24. Tested rules, not personal financial advice._
+_Generated 2026-12-25 22:23 UTC from closing prices of 2026-12-24. Tested rules, not personal financial advice._
 
 ## Market: **RISK OFF — cash**
 
@@ -12,7 +12,7 @@ _Momentum stocks held under commit rules, with the market switch. The only stock
 
 **Market switch: OFF — everything in bonds** (S&P 500 +1.0% vs its 200-day average)
 
-**Exchange rate: £1 = $1.2798** (Yahoo Finance, rate of 2026-12-24). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
+**Exchange rate: £1 = $1.2796** (Yahoo Finance, rate of 2026-12-25). All £ figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.
 
 ### Last check: 2026-12-18. Actions from that check (nothing new until the next weekly check):
 
