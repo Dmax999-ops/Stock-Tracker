@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T22:23:22.648530+00:00",
+  "generated": "2026-12-26T02:24:29.056623+00:00",
   "as_of": "2026-12-24",
   "holding_ranks": [],
   "market": {
     "on": false,
     "spy": 740.22998046875,
-    "ma200": 732.8496755981446,
-    "vs200": 0.01007069405411376,
+    "ma200": 732.8496740722657,
+    "vs200": 0.010070696157199244,
     "ret_12m": 0.08791769093122648
   },
   "rebalance_day": true,
@@ -20,11 +20,11 @@
   "top_industries": [
     [
       "Biotechnology",
-      0.6151145311861699
+      0.6151145363321728
     ],
     [
       "Oil & Gas Refining & Marketing",
-      0.5257858919674612
+      0.5257859387173753
     ],
     [
       "SECTOR:Information Technology",
@@ -32,39 +32,39 @@
     ],
     [
       "Systems Software",
-      0.2997761075139146
+      0.2997761137882913
     ],
     [
       "Technology Hardware, Storage & Peripherals",
-      0.286707076081682
+      0.2867070798792753
     ],
     [
       "Life Sciences Tools & Services",
-      0.27099431417899916
+      0.270994310565643
     ],
     [
       "Oil & Gas Storage & Transportation",
-      0.23567551435445067
+      0.23567551113029234
     ],
     [
       "Communications Equipment",
-      0.2305370863804518
+      0.2305370758772742
     ],
     [
       "SECTOR:Energy",
-      0.21566446087301952
+      0.21566444582580818
     ],
     [
       "Health Care Distributors",
-      0.20964667386195124
+      0.20964669344901543
     ],
     [
       "Consumer Staples Merchandise Retail",
-      0.19455094029013245
+      0.1945509494899758
     ],
     [
       "Health Care REITs",
-      0.17844866801700418
+      0.1784486795039669
     ],
     [
       "Internet Services & Infrastructure",
@@ -72,11 +72,11 @@
     ],
     [
       "SECTOR:Health Care",
-      0.16769629202157843
+      0.16769628441189666
     ],
     [
       "Telecom Tower REITs",
-      0.16612826295357122
+      0.16612827126569366
     ]
   ],
   "universe": "S&P 500 only",
@@ -96,9 +96,9 @@
       "of": 31
     },
     {
-      "score": 1.0149086582938565,
+      "score": 1.0149084037879414,
       "n": 12,
-      "mom": 0.36800372715375995,
+      "mom": 0.36800365217204845,
       "leaders": "Quest Diagnostics, Labcorp, West Pharmaceutical Services, Revvity",
       "labels": "Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1)",
       "pct": 0.967741935483871,
@@ -106,7 +106,7 @@
       "of": 31
     },
     {
-      "score": 0.8895121181696921,
+      "score": 0.889511729573207,
       "n": 27,
       "mom": 0.29559466977309024,
       "leaders": "Marathon Petroleum, Phillips 66, Valero Energy, APA Corporation",
@@ -116,7 +116,7 @@
       "of": 31
     },
     {
-      "score": 0.8125639533448055,
+      "score": 0.8125635891168211,
       "n": 21,
       "mom": 0.13567141244642,
       "leaders": "Motorola Solutions, Assurant, Travelers Companies (The), Altria",
@@ -126,9 +126,9 @@
       "of": 31
     },
     {
-      "score": 0.7402766134352275,
+      "score": 0.7402778265324085,
       "n": 15,
-      "mom": 0.1268067210732191,
+      "mom": 0.1268065173081716,
       "leaders": "Evergy, Consolidated Edison, Dominion Energy, Ameren",
       "labels": "Electric Utilities (7), Multi-Utilities (7), Gas Utilities (1)",
       "pct": 0.8709677419354839,
@@ -136,7 +136,7 @@
       "of": 31
     },
     {
-      "score": 0.6576359149320414,
+      "score": 0.6576354811736143,
       "n": 35,
       "mom": 0.14638860582757274,
       "leaders": "Coca-Cola Company (The), Church & Dwight, Costco, J.M. Smucker Company (The)",
@@ -146,7 +146,7 @@
       "of": 31
     },
     {
-      "score": 0.6325617345095679,
+      "score": 0.6325618922908252,
       "n": 14,
       "mom": 0.14874905072623335,
       "leaders": "Marriott International, Fastenal, Ecolab, Cintas",
@@ -156,9 +156,9 @@
       "of": 31
     },
     {
-      "score": 0.6272103271341632,
+      "score": 0.6272100849174563,
       "n": 18,
-      "mom": 0.13444017090093707,
+      "mom": 0.13444021979082554,
       "leaders": "Kimco Realty, Healthpeak Properties, Welltower, Public Storage",
       "labels": "Multi-Family Residential REITs (5), Retail REITs (5), Health Care REITs (3)",
       "pct": 0.7741935483870968,
@@ -166,9 +166,9 @@
       "of": 31
     },
     {
-      "score": 0.5528037048729325,
+      "score": 0.5528032639393637,
       "n": 8,
-      "mom": 0.41333671577417663,
+      "mom": 0.41333656597541135,
       "leaders": "Centene Corporation, Humana, DaVita, Casey's",
       "labels": "Managed Health Care (4), Health Care Services (2), Food Retail (1)",
       "pct": 0.7419354838709677,
@@ -176,9 +176,9 @@
       "of": 31
     },
     {
-      "score": 0.5121475653217183,
+      "score": 0.5121474152044367,
       "n": 10,
-      "mom": 0.608322078008241,
+      "mom": 0.6083219913951393,
       "leaders": "Equinix, Iron Mountain, NetApp, Hewlett Packard Enterprise",
       "labels": "Technology Hardware, Storage & Peripherals (3), Communications Equipment (2), Application Software (2)",
       "pct": 0.7096774193548387,
@@ -188,7 +188,7 @@
     {
       "score": 0.5022285644333423,
       "n": 12,
-      "mom": 0.15440874637203916,
+      "mom": 0.1544088576369418,
       "leaders": "CSX Corporation, Expeditors International, Union Pacific Corporation, Allegion",
       "labels": "Building Products (3), Air Freight & Logistics (3), Rail Transportation (3)",
       "pct": 0.6774193548387096,
@@ -198,7 +198,7 @@
     {
       "score": 0.42458254059364336,
       "n": 11,
-      "mom": 0.07744362707595243,
+      "mom": 0.07744352562295398,
       "leaders": "Pinnacle West Capital, Entergy, American Electric Power, FirstEnergy",
       "labels": "Electric Utilities (6), Multi-Utilities (5)",
       "pct": 0.6451612903225806,
@@ -206,7 +206,7 @@
       "of": 31
     },
     {
-      "score": 0.41611638198175954,
+      "score": 0.41611639610924206,
       "n": 15,
       "mom": 0.08161311918828495,
       "leaders": "W. W. Grainger, Cardinal Health, Apple Inc., Darden Restaurants",
@@ -226,9 +226,9 @@
       "of": 31
     },
     {
-      "score": 0.36673508656666354,
+      "score": 0.36673508525684473,
       "n": 20,
-      "mom": 0.1796855360920716,
+      "mom": 0.17968562253961884,
       "leaders": "Nucor, Nordson Corporation, IDEX Corporation, Wabtec",
       "labels": "Industrial Machinery & Supplies & Components (6), Electrical Components & Equipment (3), Industrial Conglomerates (2)",
       "pct": 0.5483870967741935,
@@ -687,7 +687,7 @@
     "last_check": "2026-12-18",
     "is_check_day": false,
     "market_on": false,
-    "spy_vs_200d": 0.01007069405411376,
+    "spy_vs_200d": 0.010070696157199244,
     "holdings": [],
     "tracker_value": 0.0,
     "bond_value": 10000.0,
@@ -709,11 +709,11 @@
       "invested": 10000.0,
       "charges": 0.0,
       "deposit": 10000.0,
-      "usd_per_gbp": 1.2796396017074585
+      "usd_per_gbp": 1.275022268295288
     },
-    "usd_per_gbp": 1.2796396017074585,
+    "usd_per_gbp": 1.275022268295288,
     "fx_source": "Yahoo Finance",
-    "fx_date": "2026-12-25",
+    "fx_date": "2026-12-24",
     "broker": "Trading 212",
     "deal": 0.0,
     "recent": [
@@ -851,16 +851,16 @@
       }
     ],
     "replay_from": "2026-09-11",
-    "replay_vs_spy": -0.33776294574856913,
+    "replay_vs_spy": -0.341487019870395,
     "replay_value_start": 10000.0,
     "replay_value_now": 6905.962846233781,
-    "spy_since_replay": 0.02835923037194732
+    "spy_since_replay": 0.03208330449377317
   },
   "strategy_md": [
     "## \u25b6 THE STRATEGY \u2014 what to do\n",
     "_Momentum stocks held under commit rules, with the market switch. The only stock picker to beat the S&P 500 in both halves of 1997\u20132026 after HL costs and survive the stress tests (20 of 20 variations at a \u00a3100k pot; 15 of 20 at \u00a310k). Rules are checked on the last trading day of each week; nothing happens between checks except the market switch._\n",
     "**Market switch: OFF \u2014 everything in bonds** (S&P 500 +1.0% vs its 200-day average)\n",
-    "**Exchange rate: \u00a31 = $1.2796** (Yahoo Finance, rate of 2026-12-25). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
+    "**Exchange rate: \u00a31 = $1.2750** (Yahoo Finance, rate of 2026-12-24). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
     "### Last check: 2026-12-18. Actions from that check (nothing new until the next weekly check):\n",
     "**No trades. HOLD everything.**\n",
     "### Holdings (\u00a310,000 pot, as the rules would hold it today)\n",
