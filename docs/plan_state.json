@@ -1,7 +1,18 @@
 {
-  "as_of": "2026-12-24",
-  "model": [],
+  "as_of": "2026-12-28",
+  "model": [
+    "MPC",
+    "TGT",
+    "PSX",
+    "VTRS",
+    "DGX",
+    "MRNA",
+    "APA",
+    "MSI",
+    "ROIV",
+    "LH"
+  ],
   "method": "risk_adjusted_12_1_themes_v3",
-  "market_on": false,
+  "market_on": true,
   "holdings": []
 }
