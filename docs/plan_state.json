@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "model": [
     "MPC",
-    "TGT",
     "PSX",
+    "TGT",
     "VTRS",
-    "DGX",
     "MRNA",
+    "DGX",
     "APA",
-    "MSI",
     "ROIV",
+    "MSI",
     "LH"
   ],
   "method": "risk_adjusted_12_1_themes_v3",
