@@ -3,11 +3,11 @@
 **Trading: ON, automatic** — orders are placed without asking you  
 **New money: INVESTED** — cash in the account is put into the strategy
 
-_Wed 30 Dec 2026 14:46 UK time. Plan of 2026-12-29._
+_Wed 30 Dec 2026 20:53 UK time. Plan of 2026-12-29._
 
 Your real account was read. Its figures are sent only by email and are not published here.
 
-**2 order(s) worked out** — see your email.
+**1 order(s) worked out** — see your email.
 
 | Check | Result |
 |---|---|
