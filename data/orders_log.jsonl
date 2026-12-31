@@ -102,4 +102,3 @@
 {"run": "2026-12-29T21:33:02.216874+00:00", "plan": "2026-12-28", "real_account": true, "total": null, "orders": [], "checks_ok": true}
 {"run": "2026-12-30T14:49:08.003571+00:00", "executed": true, "sent": [{"side": "SELL", "ticker": "IGTMl_EQ", "ok": true}, {"side": "BUY", "ticker": "VUAGl_EQ", "ok": false}, {"side": "BUY", "ticker": "VUAGl_EQ", "ok": true}], "message": "All orders placed and filled."}
 {"run": "2026-12-31T14:51:33.165479+00:00", "executed": false, "sent": [{"side": "BUY", "ticker": "VUAGl_EQ", "ok": false}, {"side": "BUY", "ticker": "VUAGl_EQ", "ok": true}], "message": "Stopped after 'BUY funds': orders were still waiting after 3 minutes"}
-{"run": "2026-12-31T21:03:05.908426+00:00", "plan": "2026-12-30", "real_account": true, "total": null, "orders": [{"side": "BUY", "ticker": "VUAGl_EQ"}], "checks_ok": true}
