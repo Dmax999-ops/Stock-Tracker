@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "model": [
     "MPC",
     "PSX",
-    "MRNA",
     "TGT",
-    "VTRS",
+    "MRNA",
     "ROIV",
     "APA",
     "DGX",
-    "MSI",
-    "LH"
+    "VTRS",
+    "LH",
+    "MSI"
   ],
   "method": "risk_adjusted_12_1_themes_v3",
   "market_on": true,
