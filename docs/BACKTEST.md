@@ -1,94 +1,94 @@
 # Would the daily plan have worked? — year by year
 
-_Generated 2026-12-02 00:36 UTC. The exact daily-plan code, run every month from 1997-04-08 seeing only what was known at the time, and only stocks that were in the S&P 500 then. HL costs included (£6.95 a deal + tiered FX, 1% → 0.25% each way). 790 stocks ever in the index (170 from the delisted archive)._
+_Generated 2027-01-01 14:04 UTC. The exact daily-plan code, run every month from 1997-04-08 seeing only what was known at the time, and only stocks that were in the S&P 500 then. HL costs included (£6.95 a deal + tiered FX, 1% → 0.25% each way). 791 stocks ever in the index (171 from the delisted archive)._
 
 ## Current plan (with themes)
 
 **Verdict: DOES NOT PASS** the bar (beat the S&P 500 by 1%/yr after costs AND a better Calmar, in both halves).
 
-£10,000 → **£138** with the plan, £153,077 in the S&P 500. Yearly: -13.5% vs +9.7%. Worst fall: -99% vs -55%. Costs paid: £33,272.
+£10,000 → **£2,333** with the plan, £150,326 in the S&P 500. Yearly: -4.8% vs +9.6%. Worst fall: -91% vs -55%. Costs paid: £45,039.
 
-- 1998-2012: plan -2.3%/yr (worst -68%), S&P +5.6%/yr (worst -55%)
-- 2013-now: plan -24.7%/yr (worst -98%), S&P +14.3%/yr (worst -34%)
+- 1998-2012: plan +1.2%/yr (worst -51%), S&P +5.6%/yr (worst -55%)
+- 2013-now: plan -11.2%/yr (worst -85%), S&P +14.0%/yr (worst -34%)
 
 **Did the score predict the next 12 months?** Rank correlation +0.009 on average (t = +0.8 on non-overlapping months; above 2 means real). Top tenth by score went on to make +11.7% a year, bottom tenth +11.9%, the average stock +12.7%. Of the ten picked, on average 48% beat the S&P 500 over the following year.
 
 | Year | Plan | S&P 500 | Beat? | Top-10% by score, next 12m | Bottom-10% |
 |---|---|---|---|---|---|
-| 1997 | -0.1% | +22.7% | no | +9% | +18% |
-| 1998 | -2.4% | +28.7% | no | +21% | +20% |
-| 1999 | +66.2% | +20.4% | yes | +35% | +1% |
-| 2000 | -4.4% | -9.7% | yes | -28% | +31% |
-| 2001 | +2.0% | -11.8% | yes | +5% | -12% |
-| 2002 | -0.1% | -21.6% | yes | +2% | +11% |
-| 2003 | +24.1% | +28.2% | no | +30% | +40% |
-| 2004 | -17.2% | +10.7% | no | +24% | +8% |
-| 2005 | +4.2% | +4.8% | no | +19% | +10% |
-| 2006 | -31.8% | +15.8% | no | +11% | +15% |
-| 2007 | -20.9% | +5.1% | no | -15% | -24% |
+| 1997 | -0.5% | +22.7% | no | +9% | +18% |
+| 1998 | -1.1% | +28.7% | no | +21% | +20% |
+| 1999 | +64.6% | +20.4% | yes | +35% | +1% |
+| 2000 | +5.8% | -9.7% | yes | -28% | +31% |
+| 2001 | +2.0% | -11.8% | yes | +5% | -11% |
+| 2002 | -0.7% | -21.6% | yes | +2% | +11% |
+| 2003 | +27.4% | +28.2% | no | +30% | +40% |
+| 2004 | -12.1% | +10.7% | no | +24% | +8% |
+| 2005 | +13.7% | +4.8% | yes | +19% | +10% |
+| 2006 | -27.2% | +15.8% | no | +11% | +15% |
+| 2007 | -18.5% | +5.1% | no | -15% | -24% |
 | 2008 | +2.0% | -36.8% | yes | -27% | -21% |
-| 2009 | +9.8% | +26.4% | no | +26% | +45% |
-| 2010 | -13.0% | +15.1% | no | +21% | +13% |
-| 2011 | -13.5% | +1.9% | no | +10% | +2% |
-| 2012 | -10.0% | +16.0% | no | +19% | +35% |
-| 2013 | +11.0% | +32.3% | no | +22% | +21% |
-| 2014 | -4.9% | +13.5% | no | +10% | +5% |
-| 2015 | -14.0% | +1.2% | no | +5% | -6% |
-| 2016 | -21.8% | +12.0% | no | +19% | +23% |
-| 2017 | -15.3% | +21.7% | no | +20% | +13% |
-| 2018 | -32.5% | -4.6% | no | +2% | +2% |
-| 2019 | -15.2% | +31.2% | no | +10% | -10% |
-| 2020 | -33.1% | +18.3% | no | +29% | +67% |
-| 2021 | -43.7% | +28.7% | no | -2% | +9% |
-| 2022 | -64.4% | -18.2% | no | -1% | +2% |
-| 2023 | -59.2% | +26.2% | no | +27% | +11% |
-| 2024 | +2.0% | +24.9% | no | +19% | -2% |
-| 2025 | +2.0% | +17.7% | no | +16% | +24% |
-| 2026 | +1.8% | +9.2% | no | +12% | +4% |
+| 2009 | +12.6% | +26.4% | no | +26% | +45% |
+| 2010 | -6.0% | +15.1% | no | +21% | +13% |
+| 2011 | -12.4% | +1.9% | no | +10% | +2% |
+| 2012 | -2.9% | +16.0% | no | +19% | +35% |
+| 2013 | +11.8% | +32.3% | no | +22% | +21% |
+| 2014 | +0.9% | +13.5% | no | +10% | +5% |
+| 2015 | -9.2% | +1.2% | no | +5% | -6% |
+| 2016 | -8.5% | +12.0% | no | +19% | +23% |
+| 2017 | -6.3% | +21.7% | no | +20% | +13% |
+| 2018 | -26.4% | -4.6% | no | +2% | +2% |
+| 2019 | -3.4% | +31.2% | no | +9% | -10% |
+| 2020 | -8.1% | +18.3% | no | +29% | +67% |
+| 2021 | -9.6% | +28.7% | no | -2% | +10% |
+| 2022 | -23.2% | -18.2% | no | -1% | +2% |
+| 2023 | -25.3% | +26.2% | no | +27% | +11% |
+| 2024 | +10.6% | +24.9% | no | +19% | -2% |
+| 2025 | -21.0% | +17.7% | no | +16% | +24% |
+| 2026 | -25.4% | +7.3% | no | +7% | +3% |
 
 ## Official industries only
 
 **Verdict: DOES NOT PASS** the bar (beat the S&P 500 by 1%/yr after costs AND a better Calmar, in both halves).
 
-£10,000 → **£14,332** with the plan, £153,077 in the S&P 500. Yearly: +1.2% vs +9.7%. Worst fall: -68% vs -55%. Costs paid: £60,380.
+£10,000 → **£16,593** with the plan, £150,326 in the S&P 500. Yearly: +1.7% vs +9.6%. Worst fall: -65% vs -55%. Costs paid: £62,587.
 
-- 1998-2012: plan +5.0%/yr (worst -50%), S&P +5.6%/yr (worst -55%)
-- 2013-now: plan -3.0%/yr (worst -56%), S&P +14.3%/yr (worst -34%)
+- 1998-2012: plan +5.5%/yr (worst -47%), S&P +5.6%/yr (worst -55%)
+- 2013-now: plan -2.6%/yr (worst -53%), S&P +14.0%/yr (worst -34%)
 
-**Did the score predict the next 12 months?** Rank correlation +0.009 on average (t = +0.8 on non-overlapping months; above 2 means real). Top tenth by score went on to make +11.7% a year, bottom tenth +11.9%, the average stock +12.7%. Of the ten picked, on average 51% beat the S&P 500 over the following year.
+**Did the score predict the next 12 months?** Rank correlation +0.009 on average (t = +0.8 on non-overlapping months; above 2 means real). Top tenth by score went on to make +11.7% a year, bottom tenth +11.9%, the average stock +12.7%. Of the ten picked, on average 50% beat the S&P 500 over the following year.
 
 | Year | Plan | S&P 500 | Beat? | Top-10% by score, next 12m | Bottom-10% |
 |---|---|---|---|---|---|
 | 1997 | +11.4% | +22.7% | no | +9% | +18% |
-| 1998 | +5.4% | +28.7% | no | +21% | +20% |
-| 1999 | +71.1% | +20.4% | yes | +35% | +1% |
-| 2000 | +34.3% | -9.7% | yes | -28% | +31% |
-| 2001 | +2.0% | -11.8% | yes | +5% | -12% |
+| 1998 | +4.5% | +28.7% | no | +21% | +20% |
+| 1999 | +69.8% | +20.4% | yes | +35% | +1% |
+| 2000 | +33.5% | -9.7% | yes | -28% | +31% |
+| 2001 | +2.0% | -11.8% | yes | +5% | -11% |
 | 2002 | +1.0% | -21.6% | yes | +2% | +11% |
-| 2003 | +20.4% | +28.2% | no | +30% | +40% |
-| 2004 | -6.5% | +10.7% | no | +24% | +8% |
-| 2005 | +23.7% | +4.8% | yes | +19% | +10% |
-| 2006 | -30.7% | +15.8% | no | +11% | +15% |
-| 2007 | -15.4% | +5.1% | no | -15% | -24% |
+| 2003 | +18.5% | +28.2% | no | +30% | +40% |
+| 2004 | +0.3% | +10.7% | no | +24% | +8% |
+| 2005 | +24.1% | +4.8% | yes | +19% | +10% |
+| 2006 | -31.8% | +15.8% | no | +11% | +15% |
+| 2007 | -15.3% | +5.1% | no | -15% | -24% |
 | 2008 | +2.0% | -36.8% | yes | -27% | -21% |
-| 2009 | +10.5% | +26.4% | no | +26% | +45% |
-| 2010 | -0.7% | +15.1% | no | +21% | +13% |
-| 2011 | -12.2% | +1.9% | no | +10% | +2% |
-| 2012 | -4.0% | +16.0% | no | +19% | +35% |
-| 2013 | +24.4% | +32.3% | no | +22% | +21% |
-| 2014 | -2.7% | +13.5% | no | +10% | +5% |
-| 2015 | -7.4% | +1.2% | no | +5% | -6% |
+| 2009 | +15.7% | +26.4% | no | +26% | +45% |
+| 2010 | +0.4% | +15.1% | no | +21% | +13% |
+| 2011 | -12.0% | +1.9% | no | +10% | +2% |
+| 2012 | -3.8% | +16.0% | no | +19% | +35% |
+| 2013 | +24.2% | +32.3% | no | +22% | +21% |
+| 2014 | -2.8% | +13.5% | no | +10% | +5% |
+| 2015 | -7.2% | +1.2% | no | +5% | -6% |
 | 2016 | -4.7% | +12.0% | no | +19% | +23% |
-| 2017 | +1.9% | +21.7% | no | +20% | +13% |
-| 2018 | -1.4% | -4.6% | yes | +2% | +2% |
-| 2019 | -6.5% | +31.2% | no | +10% | -10% |
-| 2020 | -3.9% | +18.3% | no | +29% | +67% |
-| 2021 | +1.1% | +28.7% | no | -2% | +9% |
-| 2022 | -20.0% | -18.2% | no | -1% | +2% |
-| 2023 | -15.5% | +26.2% | no | +27% | +11% |
-| 2024 | +15.7% | +24.9% | no | +19% | -2% |
-| 2025 | -12.5% | +17.7% | no | +16% | +24% |
-| 2026 | +0.4% | +9.2% | no | +12% | +4% |
+| 2017 | +2.1% | +21.7% | no | +20% | +13% |
+| 2018 | -1.3% | -4.6% | yes | +2% | +2% |
+| 2019 | -3.9% | +31.2% | no | +9% | -10% |
+| 2020 | -3.6% | +18.3% | no | +29% | +67% |
+| 2021 | +3.2% | +28.7% | no | -2% | +10% |
+| 2022 | -20.2% | -18.2% | no | -1% | +2% |
+| 2023 | -15.4% | +26.2% | no | +27% | +11% |
+| 2024 | +15.8% | +24.9% | no | +19% | -2% |
+| 2025 | -12.2% | +17.7% | no | +16% | +24% |
+| 2026 | +1.2% | +7.3% | no | +7% | +3% |
 
 ## The ten best stocks of each year — was the plan holding them in January?
 
@@ -102,10 +102,10 @@ Pure chance would catch about 0.2 of them a year (10 picks from ~500).
 | 2000 | KSU +307%, EHC +211%, CB +165%, UNH +128%, PPL +112%, LUV +111%, EXC +111%, APA +106%, CNP +105%, OKE +103% | — |
 | 2001 | BBY +166%, ODP +160%, AZO +158%, HRB +126%, DLX +124%, LOW +108%, XRX +105%, CAR +104%, WOR +83%, BSX +79% | — |
 | 2002 | KMG +92%, BSX +87%, HAL +57%, NEM +53%, CNC +53%, ZBH +37%, AFL +28%, SLM +27%, FCX +26%, LMT +26% | — |
-| 2003 | EP +639%, WMB +250%, AES +191%, SANM +179%, X +178%, GLW +178%, MDR +178%, FCX +144%, KMG +132%, ATI +122% | — |
+| 2003 | EP +639%, WMB +250%, SANM +179%, X +178%, GLW +178%, MDR +178%, FCX +144%, KMG +132%, ATI +122%, HUM +122% | — |
 | 2004 | ADSK +211%, AAPL +203%, KMG +190%, SBUX +89%, NUE +89%, GT +87%, EBAY +85%, AET +84%, BIIB +80%, CMI +75% | — |
 | 2005 | VLO +141%, AAPL +127%, EOG +121%, ESRX +119%, HUM +86%, ODP +81%, ATI +78%, DVN +69%, GLW +68%, MCK +67% | VLO, AAPL |
-| 2006 | ATI +153%, NVDA +94%, NUE +64%, CMCSA +61%, CSCO +57%, GS +56%, MRO +55%, T +54%, X +54%, VFC +54% | — |
+| 2006 | ATI +153%, NVDA +94%, NUE +64%, CMCSA +61%, CSCO +57%, GS +56%, MRO +55%, T +54%, X +54%, VFC +54% | MRO |
 | 2007 | NOV +152%, AMZN +139%, CNX +138%, AAPL +136%, CMI +118%, HES +107%, FCX +106%, ESRX +104%, DE +102%, FLR +82% | — |
 | 2008 | FDO +33%, HRB +26%, AMGN +24%, BBT +22%, WMT +22%, ROH +21%, AZO +20%, HAS +20%, CELG +15%, GILD +13% | — |
 | 2009 | EP +571%, THC +324%, AMD +307%, F +307%, GNW +297%, MU +272%, CBRE +203%, FCX +200%, EXPE +193%, WFM +178% | — |
@@ -125,7 +125,7 @@ Pure chance would catch about 0.2 of them a year (10 picks from ~500).
 | 2023 | NVDA +246%, META +184%, RCL +166%, CCL +133%, AMD +130%, TSLA +130%, PHM +125%, AVGO +106%, CRM +95%, ANET +95% | — |
 | 2024 | NVDA +179%, UAL +138%, AXON +136%, AVGO +116%, TRGP +111%, HWM +104%, CEG +95%, RCL +93%, ANET +91%, NFLX +90% | NVDA, RCL |
 | 2025 | WDC +270%, MU +228%, STX +225%, NEM +165%, LRCX +138%, PLTR +136%, TPR +98%, APH +97%, GEV +93%, KLAC +92% | PLTR |
-| 2026 | MRNA +673%, DELL +179%, MPC +133%, MU +132%, PANW +122%, VLO +117%, AMD +107%, STX +107%, CRWD +105%, PSX +97% | MU, STX |
+| 2026 | MRNA +726%, PANW +187%, DELL +183%, FTNT +174%, CRWD +138%, VLO +133%, MPC +133%, MU +116%, STX +110%, AMD +109% | STX |
 
 ---
 _Known bias: most bankrupt or taken-over companies have no Yahoo prices; those in the delisted archive are included, the rest are missing. That flatters any stock picker, so a pass here is necessary, not sufficient._
