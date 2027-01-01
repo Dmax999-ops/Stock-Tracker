@@ -1,188 +1,188 @@
 {
-  "generated": "2026-12-02T12:16:59.250814+00:00",
+  "generated": "2027-01-01T21:11:14.978065+00:00",
   "pot_gbp": 10000.0,
   "scores": {
     "mom_6_1": {
       "base": {
         "money": {
           "all": {
-            "gbp_from_10k": 395669,
-            "spy_gbp_from_10k": 151592,
-            "cagr": 0.1313,
-            "spy_cagr": 0.0955,
-            "worst": -0.346,
+            "gbp_from_10k": 384975,
+            "spy_gbp_from_10k": 157080,
+            "cagr": 0.1299,
+            "spy_cagr": 0.0965,
+            "worst": -0.345,
             "spy_worst": -0.547
           },
           "first": {
-            "gbp_from_10k": 50848,
+            "gbp_from_10k": 52108,
             "spy_gbp_from_10k": 20735,
-            "cagr": 0.1154,
+            "cagr": 0.1172,
             "spy_cagr": 0.0502,
             "worst": -0.345,
             "spy_worst": -0.547
           },
           "second": {
-            "gbp_from_10k": 77611,
-            "spy_gbp_from_10k": 72418,
-            "cagr": 0.1475,
-            "spy_cagr": 0.1422,
-            "worst": -0.297,
+            "gbp_from_10k": 73686,
+            "spy_gbp_from_10k": 75040,
+            "cagr": 0.1427,
+            "spy_cagr": 0.1441,
+            "worst": -0.337,
             "spy_worst": -0.317
           }
         },
         "ok": false,
-        "trades_per_year": 43.0
+        "trades_per_year": 43.7
       },
       "years": [
         {
           "year": 1997,
-          "strategy": 0.09282236033632829,
-          "sp500": 0.25333567323655015
+          "strategy": 0.09282109670432948,
+          "sp500": 0.2533353754150576
         },
         {
           "year": 1998,
-          "strategy": 0.08865345096644761,
-          "sp500": 0.29736146576723055
+          "strategy": 0.08865154632708161,
+          "sp500": 0.2973605438029234
         },
         {
           "year": 1999,
-          "strategy": 0.3058838344748269,
-          "sp500": 0.18938076107754487
+          "strategy": 0.28199684465169716,
+          "sp500": 0.1893818404993004
         },
         {
           "year": 2000,
-          "strategy": 0.3774728943141412,
-          "sp500": -0.07626543182577872
+          "strategy": 0.37707845762998393,
+          "sp500": -0.07626540668250692
         },
         {
           "year": 2001,
-          "strategy": 0.07180926322249981,
-          "sp500": -0.13103166943739764
+          "strategy": 0.07180783557064307,
+          "sp500": -0.13103294526311304
         },
         {
           "year": 2002,
-          "strategy": 0.028937616908997876,
-          "sp500": -0.2198481792950031
+          "strategy": 0.028735586294027282,
+          "sp500": -0.21984741302980715
         },
         {
           "year": 2003,
-          "strategy": 0.47583298364602555,
-          "sp500": 0.2653372609463114
+          "strategy": 0.5692602380914278,
+          "sp500": 0.2653364649026224
         },
         {
           "year": 2004,
-          "strategy": 0.07255402495139585,
-          "sp500": 0.12292259307644393
+          "strategy": 0.09080260561701192,
+          "sp500": 0.12292322757593954
         },
         {
           "year": 2005,
-          "strategy": 0.2379344095599467,
-          "sp500": 0.05872258724218948
+          "strategy": 0.23879602099853559,
+          "sp500": 0.05872239096923093
         },
         {
           "year": 2006,
-          "strategy": -0.09867543603496975,
-          "sp500": 0.1467051141977591
+          "strategy": -0.1044803712694986,
+          "sp500": 0.14670543505354727
         },
         {
           "year": 2007,
-          "strategy": -0.07406172864422345,
-          "sp500": 0.0734843165015504
+          "strategy": -0.1016312246880462,
+          "sp500": 0.07348388343694157
         },
         {
           "year": 2008,
-          "strategy": 0.09945473767517843,
-          "sp500": -0.403592778824332
+          "strategy": 0.09956905375782732,
+          "sp500": -0.40359271901101723
         },
         {
           "year": 2009,
-          "strategy": 0.5531224291016414,
-          "sp500": 0.3241729806514304
+          "strategy": 0.55335245603564,
+          "sp500": 0.3241732936041877
         },
         {
           "year": 2010,
-          "strategy": -0.006848884990552362,
-          "sp500": 0.1396516303450568
+          "strategy": -0.0062763524519373615,
+          "sp500": 0.13965143062004226
         },
         {
           "year": 2011,
-          "strategy": -0.2231772614343145,
-          "sp500": 0.02723299336995466
+          "strategy": -0.22290814548961724,
+          "sp500": 0.027232912676344645
         },
         {
           "year": 2012,
-          "strategy": 0.21880360454669967,
-          "sp500": 0.14549174299388445
+          "strategy": 0.21942245599769516,
+          "sp500": 0.1454910635820521
         },
         {
           "year": 2013,
-          "strategy": 0.6512953439366542,
-          "sp500": 0.3292375104181904
+          "strategy": 0.6515148079097854,
+          "sp500": 0.32923887723352707
         },
         {
           "year": 2014,
-          "strategy": 0.006163174465612764,
-          "sp500": 0.1521925474924768
+          "strategy": 0.006648169432538653,
+          "sp500": 0.15219240311799598
         },
         {
           "year": 2015,
-          "strategy": -0.026714707167950325,
-          "sp500": 0.005769701353252277
+          "strategy": -0.0263166560430258,
+          "sp500": 0.005769729420537217
         },
         {
           "year": 2016,
-          "strategy": 0.0116117716496964,
-          "sp500": 0.11419570364799037
+          "strategy": 0.0014276433225215435,
+          "sp500": 0.11419566054135744
         },
         {
           "year": 2017,
-          "strategy": 0.22068173115665224,
-          "sp500": 0.21469603698343587
+          "strategy": 0.22083575803299027,
+          "sp500": 0.21469593923709573
         },
         {
           "year": 2018,
-          "strategy": -0.05302386797714831,
-          "sp500": -0.061588664669662285
+          "strategy": -0.052671585132440635,
+          "sp500": -0.06158863618870969
         },
         {
           "year": 2019,
-          "strategy": 0.1547540824202911,
-          "sp500": 0.33217434888043673
+          "strategy": 0.15612550560348315,
+          "sp500": 0.3321741939646985
         },
         {
           "year": 2020,
-          "strategy": 0.08637634326648769,
-          "sp500": 0.17790393145156025
+          "strategy": 0.09920852810979675,
+          "sp500": 0.17790447527036268
         },
         {
           "year": 2021,
-          "strategy": 0.058301710330216805,
-          "sp500": 0.2932025043372457
+          "strategy": 0.05869599102039724,
+          "sp500": 0.29320209680026577
         },
         {
           "year": 2022,
-          "strategy": -0.20046748830749472,
-          "sp500": -0.1795926383801868
+          "strategy": -0.20000916824898574,
+          "sp500": -0.179592712757482
         },
         {
           "year": 2023,
-          "strategy": 0.0762028234368779,
-          "sp500": 0.2620881769038621
+          "strategy": 0.07682558113572902,
+          "sp500": 0.2620880952024167
         },
         {
           "year": 2024,
-          "strategy": 0.7274672033131984,
-          "sp500": 0.27767221449119917
+          "strategy": 0.7278048400247974,
+          "sp500": 0.2776723088367614
         },
         {
           "year": 2025,
-          "strategy": 0.25681665652861496,
-          "sp500": 0.16143351290329888
+          "strategy": 0.2573879408843751,
+          "sp500": 0.1614334103509567
         },
         {
           "year": 2026,
-          "strategy": 0.36128001120665876,
-          "sp500": 0.04633845657585267
+          "strategy": 0.28341302237658583,
+          "sp500": 0.08421421046020816
         }
       ],
       "nudges": [
@@ -190,249 +190,249 @@
           "label": "SLOTS=7",
           "money": {
             "all": {
-              "gbp_from_10k": 1213402,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1747,
-              "spy_cagr": 0.0955,
-              "worst": -0.349,
+              "gbp_from_10k": 987000,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1661,
+              "spy_cagr": 0.0965,
+              "worst": -0.351,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 71314,
+              "gbp_from_10k": 65053,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.141,
-              "spy_cagr": 0.0502,
-              "worst": -0.349,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 169720,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.2094,
-              "spy_cagr": 0.1422,
-              "worst": -0.317,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": true,
-          "trades_per_year": 30.9
-        },
-        {
-          "label": "SLOTS=15",
-          "money": {
-            "all": {
-              "gbp_from_10k": 263107,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1159,
-              "spy_cagr": 0.0955,
-              "worst": -0.318,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 49984,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.1141,
-              "spy_cagr": 0.0502,
-              "worst": -0.318,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 52484,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1178,
-              "spy_cagr": 0.1422,
-              "worst": -0.303,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 59.2
-        },
-        {
-          "label": "ENTER_PCT=0.97",
-          "money": {
-            "all": {
-              "gbp_from_10k": 303098,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1213,
-              "spy_cagr": 0.0955,
-              "worst": -0.385,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 39222,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.0961,
-              "spy_cagr": 0.0502,
-              "worst": -0.385,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 76985,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1469,
-              "spy_cagr": 0.1422,
-              "worst": -0.342,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 40.0
-        },
-        {
-          "label": "ENTER_PCT=0.92",
-          "money": {
-            "all": {
-              "gbp_from_10k": 501147,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1403,
-              "spy_cagr": 0.0955,
-              "worst": -0.374,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 53258,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.1188,
-              "spy_cagr": 0.0502,
-              "worst": -0.37,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 93965,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1624,
-              "spy_cagr": 0.1422,
-              "worst": -0.297,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": true,
-          "trades_per_year": 43.4
-        },
-        {
-          "label": "EXIT_PCT=0.4",
-          "money": {
-            "all": {
-              "gbp_from_10k": 169769,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0997,
-              "spy_cagr": 0.0955,
-              "worst": -0.365,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 38995,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.0957,
+              "cagr": 0.134,
               "spy_cagr": 0.0502,
               "worst": -0.351,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 43429,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1036,
-              "spy_cagr": 0.1422,
-              "worst": -0.365,
+              "gbp_from_10k": 151349,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.199,
+              "spy_cagr": 0.1441,
+              "worst": -0.318,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": true,
+          "trades_per_year": 31.5
+        },
+        {
+          "label": "SLOTS=15",
+          "money": {
+            "all": {
+              "gbp_from_10k": 221908,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1093,
+              "spy_cagr": 0.0965,
+              "worst": -0.345,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 45278,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.1067,
+              "spy_cagr": 0.0502,
+              "worst": -0.32,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 48869,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1118,
+              "spy_cagr": 0.1441,
+              "worst": -0.345,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 39.8
+          "trades_per_year": 60.1
+        },
+        {
+          "label": "ENTER_PCT=0.97",
+          "money": {
+            "all": {
+              "gbp_from_10k": 301808,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1208,
+              "spy_cagr": 0.0965,
+              "worst": -0.394,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 40058,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.0977,
+              "spy_cagr": 0.0502,
+              "worst": -0.394,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 75057,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1441,
+              "spy_cagr": 0.1441,
+              "worst": -0.314,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 40.5
+        },
+        {
+          "label": "ENTER_PCT=0.92",
+          "money": {
+            "all": {
+              "gbp_from_10k": 473230,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1378,
+              "spy_cagr": 0.0965,
+              "worst": -0.374,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 52934,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.1184,
+              "spy_cagr": 0.0502,
+              "worst": -0.37,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 89276,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1575,
+              "spy_cagr": 0.1441,
+              "worst": -0.338,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": true,
+          "trades_per_year": 44.1
+        },
+        {
+          "label": "EXIT_PCT=0.4",
+          "money": {
+            "all": {
+              "gbp_from_10k": 180580,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1017,
+              "spy_cagr": 0.0965,
+              "worst": -0.363,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 43266,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.1033,
+              "spy_cagr": 0.0502,
+              "worst": -0.361,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 41633,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1,
+              "spy_cagr": 0.1441,
+              "worst": -0.363,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 40.6
         },
         {
           "label": "EXIT_PCT=0.6",
           "money": {
             "all": {
-              "gbp_from_10k": 281118,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1184,
-              "spy_cagr": 0.0955,
-              "worst": -0.365,
+              "gbp_from_10k": 271238,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1168,
+              "spy_cagr": 0.0965,
+              "worst": -0.372,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 35645,
+              "gbp_from_10k": 35196,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0891,
+              "cagr": 0.0882,
               "spy_cagr": 0.0502,
-              "worst": -0.365,
+              "worst": -0.372,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 78680,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1486,
-              "spy_cagr": 0.1422,
-              "worst": -0.311,
+              "gbp_from_10k": 76882,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.146,
+              "spy_cagr": 0.1441,
+              "worst": -0.316,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 44.5
+          "trades_per_year": 45.3
         },
         {
           "label": "CONFIRM_CHECKS=2",
           "money": {
             "all": {
-              "gbp_from_10k": 586606,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1464,
-              "spy_cagr": 0.0955,
-              "worst": -0.438,
+              "gbp_from_10k": 491698,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1392,
+              "spy_cagr": 0.0965,
+              "worst": -0.366,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 81247,
+              "gbp_from_10k": 66414,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.151,
+              "cagr": 0.1356,
               "spy_cagr": 0.0502,
-              "worst": -0.322,
+              "worst": -0.342,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 72615,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1424,
-              "spy_cagr": 0.1422,
-              "worst": -0.438,
+              "gbp_from_10k": 74511,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1436,
+              "spy_cagr": 0.1441,
+              "worst": -0.366,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 45.8
+          "trades_per_year": 46.7
         },
         {
           "label": "CONFIRM_CHECKS=4",
           "money": {
             "all": {
-              "gbp_from_10k": 303900,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1214,
-              "spy_cagr": 0.0955,
-              "worst": -0.381,
+              "gbp_from_10k": 295818,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.12,
+              "spy_cagr": 0.0965,
+              "worst": -0.365,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 51873,
+              "gbp_from_10k": 51299,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1169,
+              "cagr": 0.116,
               "spy_cagr": 0.0502,
-              "worst": -0.363,
+              "worst": -0.365,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 58432,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1259,
-              "spy_cagr": 0.1422,
-              "worst": -0.381,
+              "gbp_from_10k": 57514,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.124,
+              "spy_cagr": 0.1441,
+              "worst": -0.359,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 39.1
+          "trades_per_year": 39.7
         }
       ],
       "subsets": [
@@ -440,182 +440,244 @@
           "label": "random 80% #1",
           "money": {
             "all": {
-              "gbp_from_10k": 232234,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1113,
-              "spy_cagr": 0.0955,
-              "worst": -0.498,
+              "gbp_from_10k": 499206,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1398,
+              "spy_cagr": 0.0965,
+              "worst": -0.358,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 52099,
+              "gbp_from_10k": 61254,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1172,
+              "cagr": 0.1294,
               "spy_cagr": 0.0502,
-              "worst": -0.408,
+              "worst": -0.358,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 44458,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1054,
-              "spy_cagr": 0.1422,
-              "worst": -0.498,
+              "gbp_from_10k": 81274,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1502,
+              "spy_cagr": 0.1441,
+              "worst": -0.337,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 42.0
+          "trades_per_year": 40.9
         },
         {
           "label": "random 80% #2",
           "money": {
             "all": {
-              "gbp_from_10k": 405085,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1322,
-              "spy_cagr": 0.0955,
-              "worst": -0.33,
+              "gbp_from_10k": 257215,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1148,
+              "spy_cagr": 0.0965,
+              "worst": -0.367,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 78087,
+              "gbp_from_10k": 68740,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.148,
+              "cagr": 0.1382,
               "spy_cagr": 0.0502,
-              "worst": -0.329,
+              "worst": -0.352,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 51670,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1166,
-              "spy_cagr": 0.1422,
-              "worst": -0.33,
+              "gbp_from_10k": 37313,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0919,
+              "spy_cagr": 0.1441,
+              "worst": -0.348,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 41.4
+          "trades_per_year": 42.3
         },
         {
           "label": "random 80% #3",
           "money": {
             "all": {
-              "gbp_from_10k": 619692,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1485,
-              "spy_cagr": 0.0955,
-              "worst": -0.329,
+              "gbp_from_10k": 267809,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1163,
+              "spy_cagr": 0.0965,
+              "worst": -0.363,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 97520,
+              "gbp_from_10k": 41316,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1652,
+              "cagr": 0.0999,
               "spy_cagr": 0.0502,
-              "worst": -0.318,
+              "worst": -0.363,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 63355,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.132,
-              "spy_cagr": 0.1422,
-              "worst": -0.329,
+              "gbp_from_10k": 64658,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1328,
+              "spy_cagr": 0.1441,
+              "worst": -0.334,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 41.0
+          "trades_per_year": 42.9
         },
         {
           "label": "random 80% #4",
           "money": {
             "all": {
-              "gbp_from_10k": 455461,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1367,
-              "spy_cagr": 0.0955,
-              "worst": -0.383,
+              "gbp_from_10k": 248409,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1135,
+              "spy_cagr": 0.0965,
+              "worst": -0.353,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 46904,
+              "gbp_from_10k": 54541,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1093,
+              "cagr": 0.1206,
               "spy_cagr": 0.0502,
-              "worst": -0.383,
+              "worst": -0.351,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 96731,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1646,
-              "spy_cagr": 0.1422,
-              "worst": -0.274,
+              "gbp_from_10k": 45424,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1064,
+              "spy_cagr": 0.1441,
+              "worst": -0.314,
               "spy_worst": -0.317
             }
           },
-          "ok": true,
-          "trades_per_year": 40.5
+          "ok": false,
+          "trades_per_year": 43.4
         },
         {
           "label": "random 80% #5",
           "money": {
             "all": {
-              "gbp_from_10k": 411645,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1328,
-              "spy_cagr": 0.0955,
-              "worst": -0.352,
+              "gbp_from_10k": 391757,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1306,
+              "spy_cagr": 0.0965,
+              "worst": -0.333,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 64067,
+              "gbp_from_10k": 50704,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1328,
+              "cagr": 0.1152,
               "spy_cagr": 0.0502,
-              "worst": -0.352,
+              "worst": -0.333,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 64074,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1328,
-              "spy_cagr": 0.1422,
-              "worst": -0.324,
+              "gbp_from_10k": 77061,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1461,
+              "spy_cagr": 0.1441,
+              "worst": -0.326,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 41.2
+          "trades_per_year": 42.1
         },
         {
           "label": "random 80% #6",
           "money": {
             "all": {
-              "gbp_from_10k": 204996,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1066,
-              "spy_cagr": 0.0955,
-              "worst": -0.352,
+              "gbp_from_10k": 282009,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1182,
+              "spy_cagr": 0.0965,
+              "worst": -0.416,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 37897,
+              "gbp_from_10k": 55885,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0936,
+              "cagr": 0.1225,
               "spy_cagr": 0.0502,
-              "worst": -0.352,
+              "worst": -0.339,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 53962,
-              "spy_gbp_from_10k": 72418,
+              "gbp_from_10k": 50266,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1139,
+              "spy_cagr": 0.1441,
+              "worst": -0.416,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 42.1
+        },
+        {
+          "label": "random 80% #7",
+          "money": {
+            "all": {
+              "gbp_from_10k": 276423,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1175,
+              "spy_cagr": 0.0965,
+              "worst": -0.384,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 53989,
+              "spy_gbp_from_10k": 20735,
               "cagr": 0.1199,
-              "spy_cagr": 0.1422,
-              "worst": -0.308,
+              "spy_cagr": 0.0502,
+              "worst": -0.365,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 51064,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1151,
+              "spy_cagr": 0.1441,
+              "worst": -0.384,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 41.1
+        },
+        {
+          "label": "random 80% #8",
+          "money": {
+            "all": {
+              "gbp_from_10k": 392132,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1306,
+              "spy_cagr": 0.0965,
+              "worst": -0.332,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 85925,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.1554,
+              "spy_cagr": 0.0502,
+              "worst": -0.327,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 45455,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1064,
+              "spy_cagr": 0.1441,
+              "worst": -0.332,
               "spy_worst": -0.317
             }
           },
@@ -623,346 +685,284 @@
           "trades_per_year": 42.2
         },
         {
-          "label": "random 80% #7",
-          "money": {
-            "all": {
-              "gbp_from_10k": 656444,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1507,
-              "spy_cagr": 0.0955,
-              "worst": -0.345,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 61886,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.1302,
-              "spy_cagr": 0.0502,
-              "worst": -0.326,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 105781,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1716,
-              "spy_cagr": 0.1422,
-              "worst": -0.345,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": true,
-          "trades_per_year": 40.0
-        },
-        {
-          "label": "random 80% #8",
-          "money": {
-            "all": {
-              "gbp_from_10k": 249617,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.114,
-              "spy_cagr": 0.0955,
-              "worst": -0.425,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 74140,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.144,
-              "spy_cagr": 0.0502,
-              "worst": -0.358,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 33535,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0846,
-              "spy_cagr": 0.1422,
-              "worst": -0.425,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 41.5
-        },
-        {
           "label": "random 80% #9",
           "money": {
             "all": {
-              "gbp_from_10k": 212007,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1079,
-              "spy_cagr": 0.0955,
-              "worst": -0.376,
+              "gbp_from_10k": 216763,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1084,
+              "spy_cagr": 0.0965,
+              "worst": -0.507,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 30742,
+              "gbp_from_10k": 87874,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0783,
+              "cagr": 0.1571,
               "spy_cagr": 0.0502,
-              "worst": -0.376,
+              "worst": -0.298,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 68808,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1383,
-              "spy_cagr": 0.1422,
-              "worst": -0.341,
+              "gbp_from_10k": 24595,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.062,
+              "spy_cagr": 0.1441,
+              "worst": -0.507,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 41.3
+          "trades_per_year": 42.2
         },
         {
           "label": "random 80% #10",
           "money": {
             "all": {
-              "gbp_from_10k": 229438,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1108,
-              "spy_cagr": 0.0955,
-              "worst": -0.429,
+              "gbp_from_10k": 234232,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1113,
+              "spy_cagr": 0.0965,
+              "worst": -0.39,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 55708,
+              "gbp_from_10k": 76629,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1222,
+              "cagr": 0.1465,
               "spy_cagr": 0.0502,
-              "worst": -0.337,
+              "worst": -0.39,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 41026,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0994,
-              "spy_cagr": 0.1422,
-              "worst": -0.429,
+              "gbp_from_10k": 30479,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0773,
+              "spy_cagr": 0.1441,
+              "worst": -0.363,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 41.4
+          "trades_per_year": 42.5
         }
       ],
       "clean": {
         "money": {
           "all": {
-            "gbp_from_10k": 326658,
-            "spy_gbp_from_10k": 151592,
-            "cagr": 0.1241,
-            "spy_cagr": 0.0955,
-            "worst": -0.482,
+            "gbp_from_10k": 268237,
+            "spy_gbp_from_10k": 157080,
+            "cagr": 0.1163,
+            "spy_cagr": 0.0965,
+            "worst": -0.512,
             "spy_worst": -0.547
           },
           "first": {
-            "gbp_from_10k": 54781,
+            "gbp_from_10k": 48684,
             "spy_gbp_from_10k": 20735,
-            "cagr": 0.121,
+            "cagr": 0.1121,
             "spy_cagr": 0.0502,
-            "worst": -0.362,
+            "worst": -0.365,
             "spy_worst": -0.547
           },
           "second": {
-            "gbp_from_10k": 59470,
-            "spy_gbp_from_10k": 72418,
-            "cagr": 0.1272,
-            "spy_cagr": 0.1422,
-            "worst": -0.482,
+            "gbp_from_10k": 54955,
+            "spy_gbp_from_10k": 75040,
+            "cagr": 0.1205,
+            "spy_cagr": 0.1441,
+            "worst": -0.512,
             "spy_worst": -0.317
           }
         },
         "ok": false,
-        "trades_per_year": 42.1
+        "trades_per_year": 43.1
       },
-      "passed": 4,
+      "passed": 2,
       "runs": 20,
-      "share": 0.2,
+      "share": 0.1,
       "robust": false
     },
     "mom_3": {
       "base": {
         "money": {
           "all": {
-            "gbp_from_10k": 81443,
-            "spy_gbp_from_10k": 151592,
-            "cagr": 0.0729,
-            "spy_cagr": 0.0955,
-            "worst": -0.447,
+            "gbp_from_10k": 76039,
+            "spy_gbp_from_10k": 157080,
+            "cagr": 0.0702,
+            "spy_cagr": 0.0965,
+            "worst": -0.454,
             "spy_worst": -0.547
           },
           "first": {
-            "gbp_from_10k": 33806,
+            "gbp_from_10k": 34160,
             "spy_gbp_from_10k": 20735,
-            "cagr": 0.0852,
+            "cagr": 0.086,
             "spy_cagr": 0.0502,
             "worst": -0.423,
             "spy_worst": -0.547
           },
           "second": {
-            "gbp_from_10k": 24001,
-            "spy_gbp_from_10k": 72418,
-            "cagr": 0.0606,
-            "spy_cagr": 0.1422,
-            "worst": -0.366,
+            "gbp_from_10k": 22176,
+            "spy_gbp_from_10k": 75040,
+            "cagr": 0.0546,
+            "spy_cagr": 0.1441,
+            "worst": -0.36,
             "spy_worst": -0.317
           }
         },
         "ok": false,
-        "trades_per_year": 50.6
+        "trades_per_year": 51.3
       },
       "years": [
         {
           "year": 1997,
-          "strategy": -0.051565687510398805,
-          "sp500": 0.25333567323655015
+          "strategy": -0.051566511335456644,
+          "sp500": 0.2533353754150576
         },
         {
           "year": 1998,
-          "strategy": 0.24650346750055974,
-          "sp500": 0.29736146576723055
+          "strategy": 0.24650081859490114,
+          "sp500": 0.2973605438029234
         },
         {
           "year": 1999,
-          "strategy": 0.46406219202199916,
-          "sp500": 0.18938076107754487
+          "strategy": 0.4640636259085278,
+          "sp500": 0.1893818404993004
         },
         {
           "year": 2000,
-          "strategy": 0.44753333991064714,
-          "sp500": -0.07626543182577872
+          "strategy": 0.44771278046634944,
+          "sp500": -0.07626540668250692
         },
         {
           "year": 2001,
-          "strategy": 0.07180926322249981,
-          "sp500": -0.13103166943739764
+          "strategy": 0.07180783557064285,
+          "sp500": -0.13103294526311304
         },
         {
           "year": 2002,
-          "strategy": 0.027006342892872404,
-          "sp500": -0.2198481792950031
+          "strategy": 0.02700742568997261,
+          "sp500": -0.21984741302980715
         },
         {
           "year": 2003,
-          "strategy": 0.266082441721627,
-          "sp500": 0.2653372609463114
+          "strategy": 0.28189684121521075,
+          "sp500": 0.2653364649026224
         },
         {
           "year": 2004,
-          "strategy": 0.00336156804235066,
-          "sp500": 0.12292259307644393
+          "strategy": -0.02013595425053516,
+          "sp500": 0.12292322757593954
         },
         {
           "year": 2005,
-          "strategy": 0.15093232112424992,
-          "sp500": 0.05872258724218948
+          "strategy": 0.2061446769717037,
+          "sp500": 0.05872239096923093
         },
         {
           "year": 2006,
-          "strategy": -0.1958335253969311,
-          "sp500": 0.1467051141977591
+          "strategy": -0.1401948123319875,
+          "sp500": 0.14670543505354727
         },
         {
           "year": 2007,
-          "strategy": 0.10867220389360654,
-          "sp500": 0.0734843165015504
+          "strategy": 0.010518874901749964,
+          "sp500": 0.07348388343694157
         },
         {
           "year": 2008,
-          "strategy": 0.06266152010484771,
-          "sp500": -0.403592778824332
+          "strategy": 0.06271972710224905,
+          "sp500": -0.40359271901101723
         },
         {
           "year": 2009,
-          "strategy": 0.26228193559070934,
-          "sp500": 0.3241729806514304
+          "strategy": 0.2624161752620702,
+          "sp500": 0.3241732936041877
         },
         {
           "year": 2010,
-          "strategy": 0.03257564433356275,
-          "sp500": 0.1396516303450568
+          "strategy": 0.03276658376600872,
+          "sp500": 0.13965143062004226
         },
         {
           "year": 2011,
-          "strategy": -0.321069064782614,
-          "sp500": 0.02723299336995466
+          "strategy": -0.3209528092022801,
+          "sp500": 0.027232912676344645
         },
         {
           "year": 2012,
-          "strategy": 0.1715860014317967,
-          "sp500": 0.14549174299388445
+          "strategy": 0.16870651580773122,
+          "sp500": 0.1454910635820521
         },
         {
           "year": 2013,
-          "strategy": 0.6615459907816237,
-          "sp500": 0.3292375104181904
+          "strategy": 0.6616715647701563,
+          "sp500": 0.32923887723352707
         },
         {
           "year": 2014,
-          "strategy": -0.07345202111813065,
-          "sp500": 0.1521925474924768
+          "strategy": -0.07325000536972892,
+          "sp500": 0.15219240311799598
         },
         {
           "year": 2015,
-          "strategy": -0.12592386384061083,
-          "sp500": 0.005769701353252277
+          "strategy": -0.1257461803132699,
+          "sp500": 0.005769729420537217
         },
         {
           "year": 2016,
-          "strategy": 0.07341120874278029,
-          "sp500": 0.11419570364799037
+          "strategy": 0.07365250046088634,
+          "sp500": 0.11419566054135744
         },
         {
           "year": 2017,
-          "strategy": 0.06012994873191713,
-          "sp500": 0.21469603698343587
+          "strategy": 0.0603075744709487,
+          "sp500": 0.21469593923709573
         },
         {
           "year": 2018,
-          "strategy": -0.14784358109050844,
-          "sp500": -0.061588664669662285
+          "strategy": -0.14765918203727246,
+          "sp500": -0.06158863618870969
         },
         {
           "year": 2019,
-          "strategy": 0.07534055590457034,
-          "sp500": 0.33217434888043673
+          "strategy": 0.08367489431375108,
+          "sp500": 0.3321741939646985
         },
         {
           "year": 2020,
-          "strategy": -0.05621127741473486,
-          "sp500": 0.17790393145156025
+          "strategy": -0.05618896348546221,
+          "sp500": 0.17790447527036268
         },
         {
           "year": 2021,
-          "strategy": 0.29728313028625397,
-          "sp500": 0.2932025043372457
+          "strategy": 0.29762286801121585,
+          "sp500": 0.29320209680026577
         },
         {
           "year": 2022,
-          "strategy": -0.19498609936917377,
-          "sp500": -0.1795926383801868
+          "strategy": -0.19468388757686417,
+          "sp500": -0.179592712757482
         },
         {
           "year": 2023,
-          "strategy": -0.021218729124555025,
-          "sp500": 0.2620881769038621
+          "strategy": -0.04909364971190544,
+          "sp500": 0.2620880952024167
         },
         {
           "year": 2024,
-          "strategy": 0.19935795321355987,
-          "sp500": 0.27767221449119917
+          "strategy": 0.198965025346574,
+          "sp500": 0.2776723088367614
         },
         {
           "year": 2025,
-          "strategy": 0.10188632758408933,
-          "sp500": 0.16143351290329888
+          "strategy": 0.10164267215723899,
+          "sp500": 0.1614334103509567
         },
         {
           "year": 2026,
-          "strategy": 0.14941745505586068,
-          "sp500": 0.04633845657585267
+          "strategy": 0.08610789308112166,
+          "sp500": 0.08421421046020816
         }
       ],
       "nudges": [
@@ -970,249 +970,249 @@
           "label": "SLOTS=7",
           "money": {
             "all": {
-              "gbp_from_10k": 275427,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1177,
-              "spy_cagr": 0.0955,
-              "worst": -0.5,
+              "gbp_from_10k": 204563,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1063,
+              "spy_cagr": 0.0965,
+              "worst": -0.509,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 53078,
+              "gbp_from_10k": 45075,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1186,
+              "cagr": 0.1064,
               "spy_cagr": 0.0502,
-              "worst": -0.498,
+              "worst": -0.5,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 51689,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1166,
-              "spy_cagr": 0.1422,
-              "worst": -0.328,
+              "gbp_from_10k": 45208,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.106,
+              "spy_cagr": 0.1441,
+              "worst": -0.333,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 36.9
+          "trades_per_year": 37.7
         },
         {
           "label": "SLOTS=15",
           "money": {
             "all": {
-              "gbp_from_10k": 53112,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0576,
-              "spy_cagr": 0.0955,
-              "worst": -0.451,
+              "gbp_from_10k": 52951,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0574,
+              "spy_cagr": 0.0965,
+              "worst": -0.444,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 25217,
+              "gbp_from_10k": 28270,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0641,
+              "cagr": 0.0723,
               "spy_cagr": 0.0502,
-              "worst": -0.412,
+              "worst": -0.399,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 20986,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.051,
-              "spy_cagr": 0.1422,
-              "worst": -0.386,
+              "gbp_from_10k": 18662,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0426,
+              "spy_cagr": 0.1441,
+              "worst": -0.4,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 70.3
+          "trades_per_year": 71.2
         },
         {
           "label": "ENTER_PCT=0.97",
           "money": {
             "all": {
-              "gbp_from_10k": 147669,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0945,
-              "spy_cagr": 0.0955,
-              "worst": -0.485,
+              "gbp_from_10k": 119128,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0864,
+              "spy_cagr": 0.0965,
+              "worst": -0.495,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 36292,
+              "gbp_from_10k": 31505,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0904,
+              "cagr": 0.0801,
               "spy_cagr": 0.0502,
-              "worst": -0.413,
+              "worst": -0.415,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 40536,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0985,
-              "spy_cagr": 0.1422,
-              "worst": -0.291,
+              "gbp_from_10k": 37672,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0926,
+              "spy_cagr": 0.1441,
+              "worst": -0.336,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 46.5
+          "trades_per_year": 46.7
         },
         {
           "label": "ENTER_PCT=0.92",
           "money": {
             "all": {
-              "gbp_from_10k": 143596,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0935,
-              "spy_cagr": 0.0955,
+              "gbp_from_10k": 145678,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0938,
+              "spy_cagr": 0.0965,
               "worst": -0.487,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 41574,
+              "gbp_from_10k": 40722,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1004,
+              "cagr": 0.0989,
               "spy_cagr": 0.0502,
               "worst": -0.487,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 34408,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0865,
-              "spy_cagr": 0.1422,
-              "worst": -0.297,
+              "gbp_from_10k": 35638,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0886,
+              "spy_cagr": 0.1441,
+              "worst": -0.315,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 53.0
+          "trades_per_year": 53.4
         },
         {
           "label": "EXIT_PCT=0.4",
           "money": {
             "all": {
-              "gbp_from_10k": 113961,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0851,
-              "spy_cagr": 0.0955,
-              "worst": -0.431,
+              "gbp_from_10k": 111790,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0841,
+              "spy_cagr": 0.0965,
+              "worst": -0.428,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 30359,
+              "gbp_from_10k": 35227,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0774,
+              "cagr": 0.0882,
               "spy_cagr": 0.0502,
-              "worst": -0.397,
+              "worst": -0.394,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 37399,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0926,
-              "spy_cagr": 0.1422,
-              "worst": -0.414,
+              "gbp_from_10k": 31615,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0799,
+              "spy_cagr": 0.1441,
+              "worst": -0.41,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 46.6
+          "trades_per_year": 47.3
         },
         {
           "label": "EXIT_PCT=0.6",
           "money": {
             "all": {
-              "gbp_from_10k": 25367,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0317,
-              "spy_cagr": 0.0955,
-              "worst": -0.501,
+              "gbp_from_10k": 25172,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0314,
+              "spy_cagr": 0.0965,
+              "worst": -0.483,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 14956,
+              "gbp_from_10k": 14753,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0274,
+              "cagr": 0.0265,
               "spy_cagr": 0.0502,
-              "worst": -0.436,
+              "worst": -0.437,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 16907,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0359,
-              "spy_cagr": 0.1422,
-              "worst": -0.501,
+              "gbp_from_10k": 17008,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0361,
+              "spy_cagr": 0.1441,
+              "worst": -0.466,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 56.2
+          "trades_per_year": 57.0
         },
         {
           "label": "CONFIRM_CHECKS=2",
           "money": {
             "all": {
-              "gbp_from_10k": 116635,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0859,
-              "spy_cagr": 0.0955,
-              "worst": -0.477,
+              "gbp_from_10k": 69296,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0669,
+              "spy_cagr": 0.0965,
+              "worst": -0.48,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 30396,
+              "gbp_from_10k": 26196,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0775,
+              "cagr": 0.0668,
               "spy_cagr": 0.0502,
-              "worst": -0.435,
+              "worst": -0.438,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 38624,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.095,
-              "spy_cagr": 0.1422,
-              "worst": -0.35,
+              "gbp_from_10k": 26642,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0676,
+              "spy_cagr": 0.1441,
+              "worst": -0.413,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 56.9
+          "trades_per_year": 57.9
         },
         {
           "label": "CONFIRM_CHECKS=4",
           "money": {
             "all": {
-              "gbp_from_10k": 219643,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1092,
-              "spy_cagr": 0.0955,
-              "worst": -0.382,
+              "gbp_from_10k": 173552,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1002,
+              "spy_cagr": 0.0965,
+              "worst": -0.389,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 49095,
+              "gbp_from_10k": 44181,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1127,
+              "cagr": 0.1049,
               "spy_cagr": 0.0502,
-              "worst": -0.369,
+              "worst": -0.37,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 44566,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1056,
-              "spy_cagr": 0.1422,
-              "worst": -0.361,
+              "gbp_from_10k": 39131,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0954,
+              "spy_cagr": 0.1441,
+              "worst": -0.389,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 44.9
+          "trades_per_year": 45.6
         }
       ],
       "subsets": [
@@ -1220,120 +1220,182 @@
           "label": "random 80% #1",
           "money": {
             "all": {
-              "gbp_from_10k": 35423,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0433,
-              "spy_cagr": 0.0955,
-              "worst": -0.579,
+              "gbp_from_10k": 110247,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0836,
+              "spy_cagr": 0.0965,
+              "worst": -0.407,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 19840,
+              "gbp_from_10k": 38672,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0471,
+              "cagr": 0.0951,
               "spy_cagr": 0.0502,
-              "worst": -0.381,
+              "worst": -0.385,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 17792,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0395,
-              "spy_cagr": 0.1422,
-              "worst": -0.579,
+              "gbp_from_10k": 28401,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0722,
+              "spy_cagr": 0.1441,
+              "worst": -0.327,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 49.4
+          "trades_per_year": 50.9
         },
         {
           "label": "random 80% #2",
           "money": {
             "all": {
-              "gbp_from_10k": 167919,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0993,
-              "spy_cagr": 0.0955,
-              "worst": -0.471,
+              "gbp_from_10k": 68583,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0665,
+              "spy_cagr": 0.0965,
+              "worst": -0.506,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 26628,
+              "gbp_from_10k": 24758,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.068,
+              "cagr": 0.0628,
               "spy_cagr": 0.0502,
-              "worst": -0.44,
+              "worst": -0.471,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 62832,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1314,
-              "spy_cagr": 0.1422,
-              "worst": -0.301,
+              "gbp_from_10k": 27602,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0702,
+              "spy_cagr": 0.1441,
+              "worst": -0.359,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 48.3
+          "trades_per_year": 50.7
         },
         {
           "label": "random 80% #3",
           "money": {
             "all": {
-              "gbp_from_10k": 93576,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0779,
-              "spy_cagr": 0.0955,
-              "worst": -0.491,
+              "gbp_from_10k": 117901,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0861,
+              "spy_cagr": 0.0965,
+              "worst": -0.477,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 34587,
+              "gbp_from_10k": 29582,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0869,
+              "cagr": 0.0755,
               "spy_cagr": 0.0502,
               "worst": -0.436,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 26954,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0689,
-              "spy_cagr": 0.1422,
-              "worst": -0.31,
+              "gbp_from_10k": 39709,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0965,
+              "spy_cagr": 0.1441,
+              "worst": -0.353,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 49.5
+          "trades_per_year": 49.9
         },
         {
           "label": "random 80% #4",
           "money": {
             "all": {
-              "gbp_from_10k": 59489,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0617,
-              "spy_cagr": 0.0955,
-              "worst": -0.436,
+              "gbp_from_10k": 77485,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0709,
+              "spy_cagr": 0.0965,
+              "worst": -0.465,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 23423,
+              "gbp_from_10k": 28899,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0588,
+              "cagr": 0.0739,
               "spy_cagr": 0.0502,
-              "worst": -0.404,
+              "worst": -0.43,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 25307,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0643,
-              "spy_cagr": 0.1422,
+              "gbp_from_10k": 26714,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0678,
+              "spy_cagr": 0.1441,
+              "worst": -0.416,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 50.1
+        },
+        {
+          "label": "random 80% #5",
+          "money": {
+            "all": {
+              "gbp_from_10k": 57142,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0601,
+              "spy_cagr": 0.0965,
               "worst": -0.42,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 27838,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.0712,
+              "spy_cagr": 0.0502,
+              "worst": -0.364,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 20451,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.049,
+              "spy_cagr": 0.1441,
+              "worst": -0.397,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 50.2
+        },
+        {
+          "label": "random 80% #6",
+          "money": {
+            "all": {
+              "gbp_from_10k": 55558,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0591,
+              "spy_cagr": 0.0965,
+              "worst": -0.411,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 26543,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.0677,
+              "spy_cagr": 0.0502,
+              "worst": -0.356,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 20856,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0503,
+              "spy_cagr": 0.1441,
+              "worst": -0.389,
               "spy_worst": -0.317
             }
           },
@@ -1341,221 +1403,159 @@
           "trades_per_year": 49.8
         },
         {
-          "label": "random 80% #5",
-          "money": {
-            "all": {
-              "gbp_from_10k": 113029,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0848,
-              "spy_cagr": 0.0955,
-              "worst": -0.469,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 36515,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.0909,
-              "spy_cagr": 0.0502,
-              "worst": -0.42,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 30837,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0786,
-              "spy_cagr": 0.1422,
-              "worst": -0.361,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 48.9
-        },
-        {
-          "label": "random 80% #6",
-          "money": {
-            "all": {
-              "gbp_from_10k": 170702,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0999,
-              "spy_cagr": 0.0955,
-              "worst": -0.44,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 55956,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.1226,
-              "spy_cagr": 0.0502,
-              "worst": -0.392,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 30388,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0775,
-              "spy_cagr": 0.1422,
-              "worst": -0.355,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 49.6
-        },
-        {
           "label": "random 80% #7",
           "money": {
             "all": {
-              "gbp_from_10k": 70453,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0677,
-              "spy_cagr": 0.0955,
-              "worst": -0.435,
+              "gbp_from_10k": 113943,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0848,
+              "spy_cagr": 0.0965,
+              "worst": -0.398,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 31889,
+              "gbp_from_10k": 39835,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.081,
+              "cagr": 0.0972,
               "spy_cagr": 0.0502,
-              "worst": -0.315,
+              "worst": -0.328,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 22011,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0544,
-              "spy_cagr": 0.1422,
-              "worst": -0.435,
+              "gbp_from_10k": 28495,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0725,
+              "spy_cagr": 0.1441,
+              "worst": -0.338,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 50.4
+          "trades_per_year": 48.8
         },
         {
           "label": "random 80% #8",
           "money": {
             "all": {
-              "gbp_from_10k": 167673,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0992,
-              "spy_cagr": 0.0955,
-              "worst": -0.448,
+              "gbp_from_10k": 70617,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0676,
+              "spy_cagr": 0.0965,
+              "worst": -0.476,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 42539,
+              "gbp_from_10k": 30921,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1021,
+              "cagr": 0.0787,
               "spy_cagr": 0.0502,
-              "worst": -0.402,
+              "worst": -0.413,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 39266,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0962,
-              "spy_cagr": 0.1422,
-              "worst": -0.383,
+              "gbp_from_10k": 22753,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0565,
+              "spy_cagr": 0.1441,
+              "worst": -0.371,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 48.5
+          "trades_per_year": 50.5
         },
         {
           "label": "random 80% #9",
           "money": {
             "all": {
-              "gbp_from_10k": 59500,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0617,
-              "spy_cagr": 0.0955,
-              "worst": -0.459,
+              "gbp_from_10k": 50072,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0554,
+              "spy_cagr": 0.0965,
+              "worst": -0.447,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 24060,
+              "gbp_from_10k": 18275,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0607,
+              "cagr": 0.0413,
               "spy_cagr": 0.0502,
-              "worst": -0.412,
+              "worst": -0.384,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 24641,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0624,
-              "spy_cagr": 0.1422,
-              "worst": -0.388,
+              "gbp_from_10k": 27306,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0694,
+              "spy_cagr": 0.1441,
+              "worst": -0.348,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 49.5
+          "trades_per_year": 50.0
         },
         {
           "label": "random 80% #10",
           "money": {
             "all": {
-              "gbp_from_10k": 44105,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.051,
-              "spy_cagr": 0.0955,
-              "worst": -0.54,
+              "gbp_from_10k": 56350,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0596,
+              "spy_cagr": 0.0965,
+              "worst": -0.452,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 15593,
+              "gbp_from_10k": 20021,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0303,
+              "cagr": 0.0477,
               "spy_cagr": 0.0502,
-              "worst": -0.479,
+              "worst": -0.421,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 28193,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0721,
-              "spy_cagr": 0.1422,
-              "worst": -0.365,
+              "gbp_from_10k": 28048,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0713,
+              "spy_cagr": 0.1441,
+              "worst": -0.372,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 49.6
+          "trades_per_year": 50.4
         }
       ],
       "clean": {
         "money": {
           "all": {
-            "gbp_from_10k": 54427,
-            "spy_gbp_from_10k": 151592,
-            "cagr": 0.0585,
-            "spy_cagr": 0.0955,
-            "worst": -0.41,
+            "gbp_from_10k": 50942,
+            "spy_gbp_from_10k": 157080,
+            "cagr": 0.056,
+            "spy_cagr": 0.0965,
+            "worst": -0.409,
             "spy_worst": -0.547
           },
           "first": {
-            "gbp_from_10k": 20143,
+            "gbp_from_10k": 21062,
             "spy_gbp_from_10k": 20735,
-            "cagr": 0.0481,
+            "cagr": 0.0513,
             "spy_cagr": 0.0502,
-            "worst": -0.381,
+            "worst": -0.38,
             "spy_worst": -0.547
           },
           "second": {
-            "gbp_from_10k": 26926,
-            "spy_gbp_from_10k": 72418,
-            "cagr": 0.0688,
-            "spy_cagr": 0.1422,
-            "worst": -0.366,
+            "gbp_from_10k": 24102,
+            "spy_gbp_from_10k": 75040,
+            "cagr": 0.0605,
+            "spy_cagr": 0.1441,
+            "worst": -0.399,
             "spy_worst": -0.317
           }
         },
         "ok": false,
-        "trades_per_year": 51.0
+        "trades_per_year": 51.2
       },
       "passed": 0,
       "runs": 20,
@@ -1566,183 +1566,183 @@
       "base": {
         "money": {
           "all": {
-            "gbp_from_10k": 188385,
-            "spy_gbp_from_10k": 151592,
-            "cagr": 0.1035,
-            "spy_cagr": 0.0955,
-            "worst": -0.477,
+            "gbp_from_10k": 173089,
+            "spy_gbp_from_10k": 157080,
+            "cagr": 0.1001,
+            "spy_cagr": 0.0965,
+            "worst": -0.517,
             "spy_worst": -0.547
           },
           "first": {
-            "gbp_from_10k": 31654,
+            "gbp_from_10k": 30665,
             "spy_gbp_from_10k": 20735,
-            "cagr": 0.0804,
+            "cagr": 0.0781,
             "spy_cagr": 0.0502,
-            "worst": -0.36,
+            "worst": -0.352,
             "spy_worst": -0.547
           },
           "second": {
-            "gbp_from_10k": 59378,
-            "spy_gbp_from_10k": 72418,
-            "cagr": 0.1271,
-            "spy_cagr": 0.1422,
-            "worst": -0.477,
+            "gbp_from_10k": 56318,
+            "spy_gbp_from_10k": 75040,
+            "cagr": 0.1224,
+            "spy_cagr": 0.1441,
+            "worst": -0.517,
             "spy_worst": -0.317
           }
         },
         "ok": false,
-        "trades_per_year": 38.1
+        "trades_per_year": 38.6
       },
       "years": [
         {
           "year": 1997,
-          "strategy": 0.020328184067954558,
-          "sp500": 0.25333567323655015
+          "strategy": 0.02032732523767522,
+          "sp500": 0.2533353754150576
         },
         {
           "year": 1998,
-          "strategy": 0.014253393145974735,
-          "sp500": 0.29736146576723055
+          "strategy": 0.014251452868488279,
+          "sp500": 0.2973605438029234
         },
         {
           "year": 1999,
-          "strategy": 0.24306687168028818,
-          "sp500": 0.18938076107754487
+          "strategy": 0.24306806606137754,
+          "sp500": 0.1893818404993004
         },
         {
           "year": 2000,
-          "strategy": 0.4417121842474887,
-          "sp500": -0.07626543182577872
+          "strategy": 0.4417123659177771,
+          "sp500": -0.07626540668250692
         },
         {
           "year": 2001,
-          "strategy": 0.07180926322249981,
-          "sp500": -0.13103166943739764
+          "strategy": 0.07180783557064307,
+          "sp500": -0.13103294526311304
         },
         {
           "year": 2002,
-          "strategy": -0.0014147310282989212,
-          "sp500": -0.2198481792950031
+          "strategy": -0.001414910580568307,
+          "sp500": -0.21984741302980715
         },
         {
           "year": 2003,
-          "strategy": 0.37972718088017254,
-          "sp500": 0.2653372609463114
+          "strategy": 0.3279516366212849,
+          "sp500": 0.2653364649026224
         },
         {
           "year": 2004,
-          "strategy": 0.00964351177016165,
-          "sp500": 0.12292259307644393
+          "strategy": 0.005519504665491226,
+          "sp500": 0.12292322757593954
         },
         {
           "year": 2005,
-          "strategy": 0.34064548804054695,
-          "sp500": 0.05872258724218948
+          "strategy": 0.3399808680338239,
+          "sp500": 0.05872239096923093
         },
         {
           "year": 2006,
-          "strategy": -0.2483199692422422,
-          "sp500": 0.1467051141977591
+          "strategy": -0.2646383018870253,
+          "sp500": 0.14670543505354727
         },
         {
           "year": 2007,
-          "strategy": -0.014337991299697483,
-          "sp500": 0.0734843165015504
+          "strategy": 0.02027617558011352,
+          "sp500": 0.07348388343694157
         },
         {
           "year": 2008,
-          "strategy": 0.07069832572887047,
-          "sp500": -0.403592778824332
+          "strategy": 0.07046197240381957,
+          "sp500": -0.40359271901101723
         },
         {
           "year": 2009,
-          "strategy": 0.3550622308444189,
-          "sp500": 0.3241729806514304
+          "strategy": 0.3547475401109257,
+          "sp500": 0.3241732936041877
         },
         {
           "year": 2010,
-          "strategy": -0.07404560111086211,
-          "sp500": 0.1396516303450568
+          "strategy": -0.07468652313099011,
+          "sp500": 0.13965143062004226
         },
         {
           "year": 2011,
-          "strategy": -0.1421431183554871,
-          "sp500": 0.02723299336995466
+          "strategy": -0.14241174130555534,
+          "sp500": 0.027232912676344645
         },
         {
           "year": 2012,
-          "strategy": 0.1510906267563108,
-          "sp500": 0.14549174299388445
+          "strategy": 0.15039538262283103,
+          "sp500": 0.1454910635820521
         },
         {
           "year": 2013,
-          "strategy": 0.593298581338005,
-          "sp500": 0.3292375104181904
+          "strategy": 0.5930905707067413,
+          "sp500": 0.32923887723352707
         },
         {
           "year": 2014,
-          "strategy": 0.022148763902994473,
-          "sp500": 0.1521925474924768
+          "strategy": 0.021602551747306853,
+          "sp500": 0.15219240311799598
         },
         {
           "year": 2015,
-          "strategy": -0.09616504370805712,
-          "sp500": 0.005769701353252277
+          "strategy": -0.09669133662510909,
+          "sp500": 0.005769729420537217
         },
         {
           "year": 2016,
-          "strategy": 0.11829101350769755,
-          "sp500": 0.11419570364799037
+          "strategy": 0.11758475751212893,
+          "sp500": 0.11419566054135744
         },
         {
           "year": 2017,
-          "strategy": 0.28043420262187246,
-          "sp500": 0.21469603698343587
+          "strategy": 0.2802221028940428,
+          "sp500": 0.21469593923709573
         },
         {
           "year": 2018,
-          "strategy": -0.05682618017432184,
-          "sp500": -0.061588664669662285
+          "strategy": -0.0608167712177371,
+          "sp500": -0.06158863618870969
         },
         {
           "year": 2019,
-          "strategy": 0.22789026453895267,
-          "sp500": 0.33217434888043673
+          "strategy": 0.26591986905622367,
+          "sp500": 0.3321741939646985
         },
         {
           "year": 2020,
-          "strategy": -0.01849439096588379,
-          "sp500": 0.17790393145156025
+          "strategy": -0.015448557464203483,
+          "sp500": 0.17790447527036268
         },
         {
           "year": 2021,
-          "strategy": 0.23043359846759048,
-          "sp500": 0.2932025043372457
+          "strategy": 0.23038361795194517,
+          "sp500": 0.29320209680026577
         },
         {
           "year": 2022,
-          "strategy": -0.04655697487559607,
-          "sp500": -0.1795926383801868
+          "strategy": -0.0466554130324085,
+          "sp500": -0.179592712757482
         },
         {
           "year": 2023,
-          "strategy": 0.04615179924411694,
-          "sp500": 0.2620881769038621
+          "strategy": 0.04606379075391409,
+          "sp500": 0.2620880952024167
         },
         {
           "year": 2024,
-          "strategy": 0.6110231453306907,
-          "sp500": 0.27767221449119917
+          "strategy": 0.6110034809425353,
+          "sp500": 0.2776723088367614
         },
         {
           "year": 2025,
-          "strategy": 0.08533799588543634,
-          "sp500": 0.16143351290329888
+          "strategy": 0.08527532808926042,
+          "sp500": 0.1614334103509567
         },
         {
           "year": 2026,
-          "strategy": 0.005627420056768528,
-          "sp500": 0.04633845657585267
+          "strategy": -0.07109556342414391,
+          "sp500": 0.08421421046020816
         }
       ],
       "nudges": [
@@ -1750,249 +1750,249 @@
           "label": "SLOTS=7",
           "money": {
             "all": {
-              "gbp_from_10k": 449019,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1361,
-              "spy_cagr": 0.0955,
-              "worst": -0.476,
+              "gbp_from_10k": 462160,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1369,
+              "spy_cagr": 0.0965,
+              "worst": -0.515,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 41757,
+              "gbp_from_10k": 44098,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1007,
+              "cagr": 0.1048,
               "spy_cagr": 0.0502,
-              "worst": -0.408,
+              "worst": -0.398,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 107303,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1728,
-              "spy_cagr": 0.1422,
-              "worst": -0.476,
+              "gbp_from_10k": 104575,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1698,
+              "spy_cagr": 0.1441,
+              "worst": -0.515,
               "spy_worst": -0.317
             }
           },
           "ok": true,
-          "trades_per_year": 27.6
+          "trades_per_year": 27.9
         },
         {
           "label": "SLOTS=15",
           "money": {
             "all": {
-              "gbp_from_10k": 233674,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1115,
-              "spy_cagr": 0.0955,
-              "worst": -0.319,
+              "gbp_from_10k": 212149,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1076,
+              "spy_cagr": 0.0965,
+              "worst": -0.353,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 35344,
+              "gbp_from_10k": 34076,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0885,
+              "cagr": 0.0858,
               "spy_cagr": 0.0502,
-              "worst": -0.319,
+              "worst": -0.353,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 65936,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.135,
-              "spy_cagr": 0.1422,
-              "worst": -0.281,
+              "gbp_from_10k": 62092,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1297,
+              "spy_cagr": 0.1441,
+              "worst": -0.333,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 52.6
+          "trades_per_year": 53.0
         },
         {
           "label": "ENTER_PCT=0.97",
           "money": {
             "all": {
-              "gbp_from_10k": 368207,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1286,
-              "spy_cagr": 0.0955,
-              "worst": -0.347,
+              "gbp_from_10k": 317472,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1227,
+              "spy_cagr": 0.0965,
+              "worst": -0.357,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 35773,
+              "gbp_from_10k": 35787,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0893,
+              "cagr": 0.0894,
               "spy_cagr": 0.0502,
-              "worst": -0.347,
+              "worst": -0.357,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 102541,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1692,
-              "spy_cagr": 0.1422,
-              "worst": -0.302,
+              "gbp_from_10k": 88378,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1567,
+              "spy_cagr": 0.1441,
+              "worst": -0.307,
               "spy_worst": -0.317
             }
           },
           "ok": true,
-          "trades_per_year": 34.6
+          "trades_per_year": 35.1
         },
         {
           "label": "ENTER_PCT=0.92",
           "money": {
             "all": {
-              "gbp_from_10k": 160336,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0976,
-              "spy_cagr": 0.0955,
-              "worst": -0.478,
+              "gbp_from_10k": 134621,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0909,
+              "spy_cagr": 0.0965,
+              "worst": -0.517,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 28387,
+              "gbp_from_10k": 27187,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0726,
+              "cagr": 0.0695,
               "spy_cagr": 0.0502,
-              "worst": -0.378,
+              "worst": -0.383,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 56696,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1236,
-              "spy_cagr": 0.1422,
-              "worst": -0.478,
+              "gbp_from_10k": 49711,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1131,
+              "spy_cagr": 0.1441,
+              "worst": -0.517,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 38.8
+          "trades_per_year": 39.5
         },
         {
           "label": "EXIT_PCT=0.4",
           "money": {
             "all": {
-              "gbp_from_10k": 149508,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.095,
-              "spy_cagr": 0.0955,
-              "worst": -0.473,
+              "gbp_from_10k": 135600,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0912,
+              "spy_cagr": 0.0965,
+              "worst": -0.514,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 36373,
+              "gbp_from_10k": 34216,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0906,
+              "cagr": 0.0861,
               "spy_cagr": 0.0502,
-              "worst": -0.351,
+              "worst": -0.365,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 41006,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0994,
-              "spy_cagr": 0.1422,
-              "worst": -0.473,
+              "gbp_from_10k": 39537,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0962,
+              "spy_cagr": 0.1441,
+              "worst": -0.514,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 36.4
+          "trades_per_year": 37.0
         },
         {
           "label": "EXIT_PCT=0.6",
           "money": {
             "all": {
-              "gbp_from_10k": 217354,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1088,
-              "spy_cagr": 0.0955,
-              "worst": -0.472,
+              "gbp_from_10k": 215687,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1082,
+              "spy_cagr": 0.0965,
+              "worst": -0.511,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 35677,
+              "gbp_from_10k": 39119,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0892,
+              "cagr": 0.0959,
               "spy_cagr": 0.0502,
-              "worst": -0.42,
+              "worst": -0.408,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 60779,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1288,
-              "spy_cagr": 0.1422,
-              "worst": -0.472,
+              "gbp_from_10k": 55002,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1206,
+              "spy_cagr": 0.1441,
+              "worst": -0.511,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 39.6
+          "trades_per_year": 40.1
         },
         {
           "label": "CONFIRM_CHECKS=2",
           "money": {
             "all": {
-              "gbp_from_10k": 166277,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0989,
-              "spy_cagr": 0.0955,
-              "worst": -0.463,
+              "gbp_from_10k": 177761,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1011,
+              "spy_cagr": 0.0965,
+              "worst": -0.464,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 28739,
+              "gbp_from_10k": 32401,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0735,
+              "cagr": 0.0821,
               "spy_cagr": 0.0502,
-              "worst": -0.458,
+              "worst": -0.439,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 58424,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1258,
-              "spy_cagr": 0.1422,
-              "worst": -0.423,
+              "gbp_from_10k": 55370,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1211,
+              "spy_cagr": 0.1441,
+              "worst": -0.464,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 39.8
+          "trades_per_year": 40.3
         },
         {
           "label": "CONFIRM_CHECKS=4",
           "money": {
             "all": {
-              "gbp_from_10k": 109654,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0837,
-              "spy_cagr": 0.0955,
-              "worst": -0.5,
+              "gbp_from_10k": 109356,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0833,
+              "spy_cagr": 0.0965,
+              "worst": -0.537,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 23121,
+              "gbp_from_10k": 25120,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0579,
+              "cagr": 0.0638,
               "spy_cagr": 0.0502,
-              "worst": -0.422,
+              "worst": -0.423,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 47332,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.11,
-              "spy_cagr": 0.1422,
-              "worst": -0.5,
+              "gbp_from_10k": 43443,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1031,
+              "spy_cagr": 0.1441,
+              "worst": -0.537,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 36.5
+          "trades_per_year": 36.8
         }
       ],
       "subsets": [
@@ -2000,58 +2000,27 @@
           "label": "random 80% #1",
           "money": {
             "all": {
-              "gbp_from_10k": 195190,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1048,
-              "spy_cagr": 0.0955,
-              "worst": -0.485,
+              "gbp_from_10k": 198648,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1052,
+              "spy_cagr": 0.0965,
+              "worst": -0.359,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 50581,
+              "gbp_from_10k": 25303,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.115,
+              "cagr": 0.0643,
               "spy_cagr": 0.0502,
-              "worst": -0.312,
+              "worst": -0.359,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 38489,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.0947,
-              "spy_cagr": 0.1422,
-              "worst": -0.485,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 38.3
-        },
-        {
-          "label": "random 80% #2",
-          "money": {
-            "all": {
-              "gbp_from_10k": 183928,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1026,
-              "spy_cagr": 0.0955,
-              "worst": -0.364,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 29803,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.0761,
-              "spy_cagr": 0.0502,
-              "worst": -0.364,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 61578,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1298,
-              "spy_cagr": 0.1422,
-              "worst": -0.294,
+              "gbp_from_10k": 78345,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1474,
+              "spy_cagr": 0.1441,
+              "worst": -0.31,
               "spy_worst": -0.317
             }
           },
@@ -2059,216 +2028,123 @@
           "trades_per_year": 37.5
         },
         {
-          "label": "random 80% #3",
+          "label": "random 80% #2",
           "money": {
             "all": {
-              "gbp_from_10k": 160319,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0976,
-              "spy_cagr": 0.0955,
-              "worst": -0.392,
+              "gbp_from_10k": 282315,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1183,
+              "spy_cagr": 0.0965,
+              "worst": -0.495,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 26588,
+              "gbp_from_10k": 44387,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0679,
+              "cagr": 0.1052,
               "spy_cagr": 0.0502,
-              "worst": -0.392,
+              "worst": -0.329,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 60170,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1281,
-              "spy_cagr": 0.1422,
-              "worst": -0.324,
+              "gbp_from_10k": 63360,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1313,
+              "spy_cagr": 0.1441,
+              "worst": -0.495,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 37.0
+          "trades_per_year": 37.2
+        },
+        {
+          "label": "random 80% #3",
+          "money": {
+            "all": {
+              "gbp_from_10k": 227202,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1102,
+              "spy_cagr": 0.0965,
+              "worst": -0.449,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 42325,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.1017,
+              "spy_cagr": 0.0502,
+              "worst": -0.361,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 53546,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1186,
+              "spy_cagr": 0.1441,
+              "worst": -0.449,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 37.8
         },
         {
           "label": "random 80% #4",
           "money": {
             "all": {
-              "gbp_from_10k": 197141,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1052,
-              "spy_cagr": 0.0955,
-              "worst": -0.477,
+              "gbp_from_10k": 231509,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1109,
+              "spy_cagr": 0.0965,
+              "worst": -0.358,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 31550,
+              "gbp_from_10k": 39818,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0802,
+              "cagr": 0.0972,
               "spy_cagr": 0.0502,
-              "worst": -0.372,
+              "worst": -0.358,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 62253,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1307,
-              "spy_cagr": 0.1422,
-              "worst": -0.477,
+              "gbp_from_10k": 57998,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1246,
+              "spy_cagr": 0.1441,
+              "worst": -0.317,
               "spy_worst": -0.317
             }
           },
           "ok": false,
-          "trades_per_year": 36.7
+          "trades_per_year": 37.6
         },
         {
           "label": "random 80% #5",
           "money": {
             "all": {
-              "gbp_from_10k": 330864,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1246,
-              "spy_cagr": 0.0955,
-              "worst": -0.347,
+              "gbp_from_10k": 329213,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.124,
+              "spy_cagr": 0.0965,
+              "worst": -0.365,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 40154,
+              "gbp_from_10k": 39445,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.0978,
+              "cagr": 0.0965,
               "spy_cagr": 0.0502,
-              "worst": -0.347,
+              "worst": -0.365,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 82197,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.152,
-              "spy_cagr": 0.1422,
-              "worst": -0.287,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 37.0
-        },
-        {
-          "label": "random 80% #6",
-          "money": {
-            "all": {
-              "gbp_from_10k": 186275,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1031,
-              "spy_cagr": 0.0955,
-              "worst": -0.466,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 25208,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.064,
-              "spy_cagr": 0.0502,
-              "worst": -0.395,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 73629,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1435,
-              "spy_cagr": 0.1422,
-              "worst": -0.466,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 36.7
-        },
-        {
-          "label": "random 80% #7",
-          "money": {
-            "all": {
-              "gbp_from_10k": 198091,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1054,
-              "spy_cagr": 0.0955,
-              "worst": -0.394,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 26794,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.0684,
-              "spy_cagr": 0.0502,
-              "worst": -0.392,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 73773,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1436,
-              "spy_cagr": 0.1422,
-              "worst": -0.3,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 37.4
-        },
-        {
-          "label": "random 80% #8",
-          "money": {
-            "all": {
-              "gbp_from_10k": 144261,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0937,
-              "spy_cagr": 0.0955,
-              "worst": -0.364,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 31752,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.0807,
-              "spy_cagr": 0.0502,
-              "worst": -0.364,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 45330,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1068,
-              "spy_cagr": 0.1422,
-              "worst": -0.295,
-              "spy_worst": -0.317
-            }
-          },
-          "ok": false,
-          "trades_per_year": 37.9
-        },
-        {
-          "label": "random 80% #9",
-          "money": {
-            "all": {
-              "gbp_from_10k": 113456,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.0849,
-              "spy_cagr": 0.0955,
-              "worst": -0.461,
-              "spy_worst": -0.547
-            },
-            "first": {
-              "gbp_from_10k": 18337,
-              "spy_gbp_from_10k": 20735,
-              "cagr": 0.0415,
-              "spy_cagr": 0.0502,
-              "worst": -0.461,
-              "spy_worst": -0.547
-            },
-            "second": {
-              "gbp_from_10k": 61881,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1302,
-              "spy_cagr": 0.1422,
-              "worst": -0.287,
+              "gbp_from_10k": 83256,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1521,
+              "spy_cagr": 0.1441,
+              "worst": -0.283,
               "spy_worst": -0.317
             }
           },
@@ -2276,74 +2152,198 @@
           "trades_per_year": 37.7
         },
         {
-          "label": "random 80% #10",
+          "label": "random 80% #6",
           "money": {
             "all": {
-              "gbp_from_10k": 506337,
-              "spy_gbp_from_10k": 151592,
-              "cagr": 0.1407,
-              "spy_cagr": 0.0955,
+              "gbp_from_10k": 291413,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1194,
+              "spy_cagr": 0.0965,
+              "worst": -0.338,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 34695,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.0871,
+              "spy_cagr": 0.0502,
+              "worst": -0.338,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 83795,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1526,
+              "spy_cagr": 0.1441,
+              "worst": -0.299,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 37.6
+        },
+        {
+          "label": "random 80% #7",
+          "money": {
+            "all": {
+              "gbp_from_10k": 113932,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0848,
+              "spy_cagr": 0.0965,
+              "worst": -0.518,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 24554,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.0622,
+              "spy_cagr": 0.0502,
+              "worst": -0.395,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 46306,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1078,
+              "spy_cagr": 0.1441,
+              "worst": -0.518,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 37.5
+        },
+        {
+          "label": "random 80% #8",
+          "money": {
+            "all": {
+              "gbp_from_10k": 200045,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1054,
+              "spy_cagr": 0.0965,
               "worst": -0.334,
               "spy_worst": -0.547
             },
             "first": {
-              "gbp_from_10k": 48512,
+              "gbp_from_10k": 29630,
               "spy_gbp_from_10k": 20735,
-              "cagr": 0.1119,
+              "cagr": 0.0757,
               "spy_cagr": 0.0502,
-              "worst": -0.332,
+              "worst": -0.333,
               "spy_worst": -0.547
             },
             "second": {
-              "gbp_from_10k": 103970,
-              "spy_gbp_from_10k": 72418,
-              "cagr": 0.1703,
-              "spy_cagr": 0.1422,
-              "worst": -0.334,
+              "gbp_from_10k": 67365,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1359,
+              "spy_cagr": 0.1441,
+              "worst": -0.302,
               "spy_worst": -0.317
             }
           },
-          "ok": true,
-          "trades_per_year": 36.2
+          "ok": false,
+          "trades_per_year": 38.0
+        },
+        {
+          "label": "random 80% #9",
+          "money": {
+            "all": {
+              "gbp_from_10k": 161581,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.0976,
+              "spy_cagr": 0.0965,
+              "worst": -0.351,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 45252,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.1067,
+              "spy_cagr": 0.0502,
+              "worst": -0.349,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 35616,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.0886,
+              "spy_cagr": 0.1441,
+              "worst": -0.348,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 38.7
+        },
+        {
+          "label": "random 80% #10",
+          "money": {
+            "all": {
+              "gbp_from_10k": 237432,
+              "spy_gbp_from_10k": 157080,
+              "cagr": 0.1118,
+              "spy_cagr": 0.0965,
+              "worst": -0.334,
+              "spy_worst": -0.547
+            },
+            "first": {
+              "gbp_from_10k": 31523,
+              "spy_gbp_from_10k": 20735,
+              "cagr": 0.0801,
+              "spy_cagr": 0.0502,
+              "worst": -0.334,
+              "spy_worst": -0.547
+            },
+            "second": {
+              "gbp_from_10k": 75150,
+              "spy_gbp_from_10k": 75040,
+              "cagr": 0.1442,
+              "spy_cagr": 0.1441,
+              "worst": -0.305,
+              "spy_worst": -0.317
+            }
+          },
+          "ok": false,
+          "trades_per_year": 37.9
         }
       ],
       "clean": {
         "money": {
           "all": {
-            "gbp_from_10k": 198766,
-            "spy_gbp_from_10k": 151592,
-            "cagr": 0.1055,
-            "spy_cagr": 0.0955,
-            "worst": -0.488,
+            "gbp_from_10k": 207880,
+            "spy_gbp_from_10k": 157080,
+            "cagr": 0.1069,
+            "spy_cagr": 0.0965,
+            "worst": -0.526,
             "spy_worst": -0.547
           },
           "first": {
-            "gbp_from_10k": 29317,
+            "gbp_from_10k": 29681,
             "spy_gbp_from_10k": 20735,
-            "cagr": 0.0749,
+            "cagr": 0.0758,
             "spy_cagr": 0.0502,
-            "worst": -0.364,
+            "worst": -0.36,
             "spy_worst": -0.547
           },
           "second": {
-            "gbp_from_10k": 67650,
-            "spy_gbp_from_10k": 72418,
-            "cagr": 0.137,
-            "spy_cagr": 0.1422,
-            "worst": -0.488,
+            "gbp_from_10k": 69883,
+            "spy_gbp_from_10k": 75040,
+            "cagr": 0.1387,
+            "spy_cagr": 0.1441,
+            "worst": -0.526,
             "spy_worst": -0.317
           }
         },
         "ok": false,
-        "trades_per_year": 38.2
+        "trades_per_year": 38.5
       },
-      "passed": 3,
+      "passed": 2,
       "runs": 20,
-      "share": 0.15,
+      "share": 0.1,
       "robust": false
     }
   },
-  "clean_removed": 82,
+  "clean_removed": 84,
   "from": "1997-02-03",
-  "to": "2026-12-01"
+  "to": "2026-12-31"
 }
