@@ -1,12 +1,12 @@
 # Real fills check
 
-_Sat 26 Dec 2026. 135 filled orders from your Trading 212 account._
+_Sat 02 Jan 2027. 137 filled orders from your Trading 212 account._
 
 | | Backtest assumes | Real |
 |---|---|---|
 | Charges on US shares | 0.15% | 0.150% |
 | Charges on London funds | 0% | 0.000% |
-| Price gap vs the plan's price (previous close) | about 0% on average | +0.70% |
+| Price gap vs the plan's price (previous close) | about 0% on average | +0.71% |
 
 ✅ Real costs match the backtest.
 
