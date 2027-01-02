@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T22:24:08.267401+00:00",
+  "generated": "2027-01-02T02:47:32.719509+00:00",
   "as_of": "2026-12-31",
   "holding_ranks": [],
   "market": {
@@ -7,7 +7,7 @@
     "spy": 723.4099731445312,
     "ma200": 734.2945855712891,
     "vs200": -0.014823223050581924,
-    "ret_12m": 0.06466757829661973
+    "ret_12m": 0.06466767393311801
   },
   "rebalance_day": false,
   "holdings": [],
@@ -190,11 +190,11 @@
   "top_industries": [
     [
       "Biotechnology",
-      0.6106261576372582
+      0.6106261482340603
     ],
     [
       "Oil & Gas Refining & Marketing",
-      0.5466066411383624
+      0.546606573820469
     ],
     [
       "SECTOR:Information Technology",
@@ -202,35 +202,35 @@
     ],
     [
       "Systems Software",
-      0.29045222960895833
+      0.2904522251161815
     ],
     [
       "Life Sciences Tools & Services",
-      0.2536698942638794
+      0.25366989219113034
     ],
     [
       "Technology Hardware, Storage & Peripherals",
-      0.25287569944676896
+      0.25287569913252084
     ],
     [
       "SECTOR:Energy",
-      0.2370252191148013
+      0.23702523410079065
     ],
     [
       "Oil & Gas Storage & Transportation",
-      0.2199089626371559
+      0.21990898890465224
     ],
     [
       "Communications Equipment",
-      0.2189962843992406
+      0.21899626789915064
     ],
     [
       "Internet Services & Infrastructure",
-      0.200532307287313
+      0.20053229723893776
     ],
     [
       "Consumer Staples Merchandise Retail",
-      0.19957703584826375
+      0.19957703471154062
     ],
     [
       "Health Care Distributors",
@@ -238,15 +238,15 @@
     ],
     [
       "Telecom Tower REITs",
-      0.14732575964713246
+      0.14732575100620363
     ],
     [
       "SECTOR:Health Care",
-      0.13725634065092476
+      0.1372563514480898
     ],
     [
       "Restaurants",
-      0.13378344387634714
+      0.1337834247241547
     ]
   ],
   "universe": "S&P 500 only",
@@ -256,9 +256,9 @@
   "themes_total": 32,
   "themes": [
     {
-      "score": 1.2649332715293142,
+      "score": 1.2649336173890442,
       "n": 18,
-      "mom": 0.3476393078938712,
+      "mom": 0.3476394140991671,
       "leaders": "Marathon Petroleum, Phillips 66, Valero Energy, APA Corporation",
       "labels": "Oil & Gas Exploration & Production (6), Oil & Gas Refining & Marketing (3), Agricultural Products & Services (2)",
       "pct": 1.0,
@@ -276,9 +276,9 @@
       "of": 32
     },
     {
-      "score": 1.0522332859897428,
+      "score": 1.0522335409877956,
       "n": 12,
-      "mom": 0.3482022335426783,
+      "mom": 0.34820238335907483,
       "leaders": "Quest Diagnostics, Labcorp, Charles River Laboratories, Revvity",
       "labels": "Life Sciences Tools & Services (8), Health Care Services (2), Health Care Equipment (1)",
       "pct": 0.9375,
@@ -286,9 +286,9 @@
       "of": 32
     },
     {
-      "score": 0.8722181432038449,
+      "score": 0.8722180650571068,
       "n": 12,
-      "mom": 0.24944476801579563,
+      "mom": 0.2494448130669138,
       "leaders": "Cheniere Energy, Targa Resources, Nucor, Oneok",
       "labels": "Oil & Gas Storage & Transportation (5), Oil & Gas Exploration & Production (3), Oil & Gas Equipment & Services (2)",
       "pct": 0.90625,
@@ -298,7 +298,7 @@
     {
       "score": 0.8260392597042261,
       "n": 9,
-      "mom": 0.7671685108509387,
+      "mom": 0.7671683334574735,
       "leaders": "Dell Technologies, Hewlett Packard Enterprise, NetApp, Cisco",
       "labels": "Technology Hardware, Storage & Peripherals (4), Communications Equipment (2), Construction Machinery & Heavy Transportation Equipment (1)",
       "pct": 0.875,
@@ -306,9 +306,9 @@
       "of": 32
     },
     {
-      "score": 0.8079291953742171,
+      "score": 0.8079291603940821,
       "n": 15,
-      "mom": 0.129374534802005,
+      "mom": 0.12937453110854225,
       "leaders": "Nordson Corporation, Wabtec, Deere & Company, DuPont",
       "labels": "Industrial Machinery & Supplies & Components (6), Construction Machinery & Heavy Transportation Equipment (2), Automotive Parts & Equipment (1)",
       "pct": 0.84375,
@@ -316,7 +316,7 @@
       "of": 32
     },
     {
-      "score": 0.7530337394612051,
+      "score": 0.7530338126832288,
       "n": 26,
       "mom": 0.1368689233100081,
       "leaders": "Travelers Companies (The), Assurant, Altria, Centene Corporation",
@@ -326,9 +326,9 @@
       "of": 32
     },
     {
-      "score": 0.6713675529089729,
+      "score": 0.6713667890029705,
       "n": 13,
-      "mom": 0.09266701147376044,
+      "mom": 0.09266691313741915,
       "leaders": "Consolidated Edison, Dominion Energy, Ameren, Duke Energy",
       "labels": "Electric Utilities (6), Multi-Utilities (6), Gas Utilities (1)",
       "pct": 0.78125,
@@ -336,7 +336,7 @@
       "of": 32
     },
     {
-      "score": 0.6602522748463224,
+      "score": 0.6602522986872725,
       "n": 17,
       "mom": 0.15104761496451513,
       "leaders": "CSX Corporation, Expeditors International, Fastenal, Union Pacific Corporation",
@@ -346,7 +346,7 @@
       "of": 32
     },
     {
-      "score": 0.580329801094437,
+      "score": 0.5803297623504853,
       "n": 14,
       "mom": 0.1216115391679291,
       "leaders": "Darden Restaurants, Apple Inc., Visa Inc., McKesson",
@@ -366,7 +366,7 @@
       "of": 32
     },
     {
-      "score": 0.5227760102203347,
+      "score": 0.5227770755940027,
       "n": 13,
       "mom": 0.04866185656849331,
       "leaders": "Evergy, Pinnacle West Capital, Entergy, American Electric Power",
@@ -376,9 +376,9 @@
       "of": 32
     },
     {
-      "score": 0.515014606912243,
+      "score": 0.515014419968465,
       "n": 22,
-      "mom": 0.08203305237918879,
+      "mom": 0.08203311372148658,
       "leaders": "Kimco Realty, Simon Property Group, Healthpeak Properties, Welltower",
       "labels": "Multi-Family Residential REITs (5), Retail REITs (5), Health Care REITs (3)",
       "pct": 0.625,
@@ -396,9 +396,9 @@
       "of": 32
     },
     {
-      "score": 0.5057396924289913,
+      "score": 0.5057394381343249,
       "n": 7,
-      "mom": 0.21046374355010178,
+      "mom": 0.21046365814434442,
       "leaders": "Equinix, Iron Mountain, Skyworks Solutions, NXP Semiconductors",
       "labels": "Semiconductors (3), Data Center REITs (2), Other Specialized REITs (1)",
       "pct": 0.5625,
@@ -879,11 +879,11 @@
       "invested": 10000.0,
       "charges": 0.0,
       "deposit": 10000.0,
-      "usd_per_gbp": 1.2677003145217896
+      "usd_per_gbp": 1.2700831890106201
     },
-    "usd_per_gbp": 1.2677003145217896,
+    "usd_per_gbp": 1.2700831890106201,
     "fx_source": "Yahoo Finance",
-    "fx_date": "2027-01-01",
+    "fx_date": "2026-12-31",
     "broker": "Trading 212",
     "deal": 0.0,
     "recent": [
@@ -1021,16 +1021,16 @@
       }
     ],
     "replay_from": "2026-09-11",
-    "replay_vs_spy": -0.33036920245812673,
+    "replay_vs_spy": -0.3284659221883023,
     "replay_value_start": 10000.0,
     "replay_value_now": 6840.880364818719,
-    "spy_since_replay": 0.014457238939998618
+    "spy_since_replay": 0.01255395867017417
   },
   "strategy_md": [
     "## \u25b6 THE STRATEGY \u2014 what to do\n",
     "_Momentum stocks held under commit rules, with the market switch. The only stock picker to beat the S&P 500 in both halves of 1997\u20132026 after HL costs and survive the stress tests (20 of 20 variations at a \u00a3100k pot; 15 of 20 at \u00a310k). Rules are checked on the last trading day of each week; nothing happens between checks except the market switch._\n",
     "**Market switch: ON \u2014 invested** (S&P 500 -1.5% vs its 200-day average)\n",
-    "**Exchange rate: \u00a31 = $1.2677** (Yahoo Finance, rate of 2027-01-01). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
+    "**Exchange rate: \u00a31 = $1.2701** (Yahoo Finance, rate of 2026-12-31). All \u00a3 figures convert US prices at each day's rate, so gains include the pound's moves against the dollar.\n",
     "### Last check: 2026-12-24. Actions from that check (nothing new until the next weekly check):\n",
     "**No trades. HOLD everything.**\n",
     "### Holdings (\u00a310,000 pot, as the rules would hold it today)\n",
